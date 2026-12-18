@@ -33,8 +33,8 @@ deep_minutes: 9
 related: [context.history.dslr-video, context.history.edison-kinetoscope, formats.documentary.documentary]
 deep_minutes: 8
 source_kind: sourced
+content_type: media-literacy
 ---
-
 <p>Before filming an interview with a vulnerable contributor, get written consent, agree on how the footage will be edited, and show a 30-second clip before broadcast.</p>
 <!-- DEEP_DIVE_START -->
 <p>Consent with a real person is not a signature. They need to know who will see the film, what trouble it may bring, and whether they can watch it before the cut. Be extra careful with people who cannot carry the consequences.</p>
@@ -61,16 +61,8 @@ Conclusion:Ask three things: does he know the consequence, can he withdraw, and 
 2. State in writing that they can withdraw at any time
 3. Predict possible harm after release; if unclear, do not shoot
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>Ask whether they can carry being seen</strong></p>
 <p>Judge "good for the audience" separately from "safe for the subject." When they conflict, protect the person first.</p>
-
-<p><strong>Use it today</strong></p>
-<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -123,11 +115,7 @@ Conditions: Ask three things: does he know the consequence
 
 <a href="../../../assets/templates/documentary-ethics-record.en.md" download>Download the Documentary Ethics: Filming Vulnerable People work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage", with "Explain in plain language who will see the film after release" as the first action and "[ ] Release scope and consequences are explained in plain language" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -141,10 +129,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>Release scope and consequences are explained in plain language.</li><li>Withdrawal is written and available at any time.</li><li>At least one potential harm and response are written; if unclear, no shoot.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-400.webp 640w, /assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-800.webp" alt="Licensed stock context photo related to Documentary Ethics: Filming Vulnerable People (not a test of this page)" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -165,5 +149,6 @@ Read [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org
 
 - [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask whether they can carry being seen" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

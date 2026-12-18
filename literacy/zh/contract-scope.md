@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.data-security, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -124,8 +125,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“合同只写总价，交付物没有数量、时长、比例、语言”，优先动作是“把交付物四项写进第一行，附上修改轮次与超范围单价”，验证时看“交付物四项都能在合同里指到”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是““感觉不对”：没有审片表，客户用主观感受反复推翻。解决：把脚本、参考片、分镜、样片作为阶段验收物。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“交付物有数量、时长、比例、语言。”作为第一项，配合“交付物有数量、时长、比例、语言——看到「交付物有数量、时长、比例、语言」才算通过。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -139,8 +138,6 @@ source_kind: sourced
 <a href="../../assets/templates/contract-scope-record.zh.md" download>下载contract scope工作记录模板（Markdown）</a>
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
-
-
 
 <figure class="article-photo" data-media-id="photo-context-souleymane-ciss-with-film-reel" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-souleymane-ciss-with-film-reel-400.webp 640w, /assets/media/derived/photo-context-souleymane-ciss-with-film-reel-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-souleymane-ciss-with-film-reel-800.webp" alt="合同范围：把“再改一版”写进价格之前 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -160,5 +157,6 @@ source_kind: sourced
 - [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「适用边界」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
 - [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对「关键条款：八个必须写清」一节的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「执行流程：从报价到变更单」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

@@ -32,6 +32,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.video-tape, context.history.16mm, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>特效从玻璃绘景、模型和光学合成，走到数字绘景、CG 和实时引擎。工具变了，但核心没变：先拍一个可信的板，再让合成遵守同一套光、影、雾和镜头。</p>
@@ -73,8 +74,6 @@ source_kind: sourced
 | 旧问题与新用法 | 今天怎么用：拍板时记录镜头、高度、光圈、白平衡和现场光，合成才有依据 | 不要用更多特效层掩盖一个错误的板。板不对，合成越精细越假 |
 | 现场条件 | 玻璃绘景、微缩、光学合成到 CG；看《星球大战》的光学打印机痕迹 | 别把特效史写成软件版本史；问题没变，只是工具换了 |
 | 来源边界 | 文末来源块与原始链接 | 二手叙述只能当线索，不能当证据 |
-
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
 
 ## 怎么做
 
@@ -121,8 +120,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“把特效史从 CG 讲起，漏掉绘景、微缩和光学”，优先动作是“按玻璃绘景、微缩、光学合成、CG 四段排时间线。”，验证时看“[ ] 时间线覆盖玻璃绘景、微缩、光学合成、CG 四段”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“时间线覆盖玻璃绘景、微缩、光学合成、CG 四段”作为第一项，配合“按玻璃绘景、微缩、光学合成、CG 四段排时间线。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -134,8 +131,6 @@ source_kind: sourced
 - [ ] 来源边界与适用条件已写明
 
 <ul><li>时间线覆盖玻璃绘景、微缩、光学合成、CG 四段。</li><li>能指出《星球大战》里一处光学打印痕迹。</li><li>每段都写了一个当时未解、后来才解的问题。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-graetz-dg-5-microphone-case-opened-0030" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-400.webp 640w, /assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-800.webp" alt="特效史：从玻璃绘景到 CG 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -153,5 +148,6 @@ source_kind: sourced
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「不要误用」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+
 <!-- SOURCES_END -->
 

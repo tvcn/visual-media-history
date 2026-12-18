@@ -34,8 +34,8 @@ sources:
 - S-CH03
 related: [context.history.china.left-wing, context.history.china.tv-1958, context.history.china.fifth-generation]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-china-cinema-new-era-1949">
   <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
@@ -81,6 +81,5 @@ For example, The White-Haired Girl (1950), Battle on Shangganling Mountain (1956
 - [S-CH04] [上海电影博物馆：馆讯与馆藏展陈](http://www.shfilmmuseum.com/newListType.aspx?type=GNXX) — Used for Shanghai film industry, Shanghai Film Studio and museum exhibition context. Accessed 18 December 2026.
 - [S-CH03] [中国电影资料馆（中国电影艺术研究中心）](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the role of the national film archive and academic screenings; not a substitute for prints or period press. Accessed 18 December 2026.
 
-This page separates verifiable facts, museum context and editorial judgement: dates, people and attributions are checked across the institutional pages and surveys listed below; evaluative passages (such as “why it matters”) are TVCN analysis rather than primary evidence. Exact titles, release dates and surviving prints should still be checked against film credits, archive catalogues and period press.
 <!-- SOURCES_END -->
 

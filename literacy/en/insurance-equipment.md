@@ -33,6 +33,7 @@ depth: deep
 deep_minutes: 9
 related: [context.law.invoice-tax-cross-border, context.law.location-release, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -164,10 +165,6 @@ Download and duplicate the [equipment insurance and claim record](../../../asset
 
 Experience page. An AI-assisted desk review of the page Equipment and Production Insurance: Check the Policy, Do Not Guess Payout checked the conclusion and limits sections, 0 boundary bullets, 43 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra-400.webp 640w, /assets/media/derived/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra-800.webp" alt="Licensed stock context photo related to Equipment and Production Insurance: Check the Policy, Do Not Guess Payout (not a test of this page)" width="1280" height="823" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Equipment and Production Insurance: Check the Policy, Do Not Guess Payout. <span class="media-credit">Photo: E Photos · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -186,5 +183,5 @@ Experience page. An AI-assisted desk review of the page Equipment and Production
 - [S79] [UNESCO: Media and Information Literacy](https://www.unesco.org/en/media-information-literacy). Official entry registered on 2026-12-16. Checks Checks media literacy framework and verification; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
 - [S75] [Creative Commons: Creative Commons Licenses](https://creativecommons.org/licenses/). Official entry registered on 2026-12-16. Checks Checks CC licence types and attribution; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215214557/https://creativecommons.org/licenses/)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

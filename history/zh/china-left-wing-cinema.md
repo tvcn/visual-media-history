@@ -33,8 +33,8 @@ sources:
 - S-CH03
 related: [context.history.china.shanghai-silent, context.history.china.new-era-1949, context.history.china.documentary]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-china-left-wing-cinema">
   <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
@@ -80,6 +80,5 @@ source_kind: sourced
 - [S-CH02] [中国电影博物馆：本馆介绍与展陈资料](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — 用于核对博物馆馆藏、展陈与中国电影通史背景；不是单部影片的原始档案。 2026-12-18 访问。
 - [S-CH03] [中国电影资料馆（中国电影艺术研究中心）](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — 用于核对国家级电影档案机构与学术放映定位，不替代影片拷贝或当年报刊。 2026-12-18 访问。
 
-本页把可核史实、机构展陈与编辑判断分开：年份、人物与作品归属优先依据来源块中的机构页面和综述交叉核对；评价性段落（如“为什么重要”）属于 TVCN 编辑分析，不作为原始史料。具体片名、上映日期与拷贝存世情况仍以影片片头、资料馆目录与当年报刊为准。
 <!-- SOURCES_END -->
 

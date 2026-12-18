@@ -32,6 +32,7 @@ depth: deep
 deep_minutes: 9
 related: [context.deep.deep-ai-regulation, context.deep.deep-copyright-chain, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>把素材分三级：可公开、仅客户、含个人信息。含个人信息的素材单独加密盘、单独权限、单独归档；不要和宣传素材混在一个共享文件夹。</p>
@@ -63,9 +64,6 @@ source_kind: sourced
 <p><strong>项目数据先分级，再谈加密</strong></p>
 <p>交付用加密链接或硬盘，设置有效期；项目结束撤销共享权限，保留一份归档清单。</p>
 
-<p><strong>今天怎么用</strong></p>
-<p>把这条历史放回一个今天的工作：做档案、修复、教学或短片时，先问它解决了什么，再问它今天还缺什么。</p><ul><li>找一条今天的同类作品，标出一个它继承的旧限制。</li><li>找一个它已经不再需要的条件，说明为什么。</li><li>写一句今天仍不能做的事。</li></ul>
-
 ## 适用条件
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
@@ -75,8 +73,6 @@ source_kind: sourced
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
 <p>加密不是万能。弱密码、重复密码、把密钥和文件放一起，等于没加密；权限和流程比算法更重要。</p>
-
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
 
 ## 怎么做
 
@@ -123,8 +119,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“加密不是万能。弱密码、重复密码、把密钥和文件放一起”，优先动作是“移动硬盘加密，云盘按项目设权限。”，验证时看“[ ] 移动硬盘加密，云盘按项目分级授权”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“移动硬盘加密，云盘按项目分级授权”作为第一项，配合“移动硬盘加密，云盘按项目设权限。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -136,8 +130,6 @@ source_kind: sourced
 - [ ] 来源边界与适用条件已写明
 
 <ul><li>移动硬盘加密，云盘按项目分级授权。</li><li>聊天里没有直接转发原片，只用受控链接。</li><li>废片和备份与正片执行同一套隐私规则。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-opening-of-the-new-nitrate-film-preservation-centre" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-opening-of-the-new-nitrate-film-preservation-centre-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-opening-of-the-new-nitrate-film-preservation-centre-400.webp" alt="素材安全：客户隐私与泄露 相关场景与器材的图库示意照片（非本页实测）" width="640" height="436" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -155,5 +147,6 @@ source_kind: sourced
 - [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「项目数据先分级，再谈加密」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
 - [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

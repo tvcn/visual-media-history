@@ -33,6 +33,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [context.literacy.source-check, context.literacy.sponsorship-disclosure, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <p>有声片让对白成为叙事核心，也把摄影棚、录音设备和演员台词训练绑在一起。镜头不再能随意移动，因为早期麦克风会收到机器噪声；声音先限制了画面，后来才被画面驯服。</p>
 <!-- DIAGRAM_START -->
@@ -71,8 +72,6 @@ source_kind: sourced
 <p>只放三个节点，每个节点都要有“替代/新增”两句话。</p><ul><li>1927：回到页面正文，找出它替代的旧办法和新增的限制各一条。</li></ul>
 
 ## 适用条件
-
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
 
 ## 怎么做
 
@@ -143,8 +142,6 @@ source_kind: sourced
 </section>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-context-kaohsiung-film-archive-interior-2015" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-kaohsiung-film-archive-interior-2015-400.webp 640w, /assets/media/derived/photo-context-kaohsiung-film-archive-interior-2015-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-kaohsiung-film-archive-interior-2015-800.webp" alt="有声片：观众第一次听见对白 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：有声片：观众第一次听见对白。 <span class="media-credit">摄影：Wpcpey · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -158,5 +155,6 @@ source_kind: sourced
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「不要误用」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「有声片不是“给默片加声音”，是重写拍摄方式」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+
 <!-- SOURCES_END -->
 

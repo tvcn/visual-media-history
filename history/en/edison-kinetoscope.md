@@ -33,8 +33,8 @@ depth: deep
 deep_minutes: 9
 related: [context.literacy.edit-manipulation, context.law.insurance-equipment, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <p>In 1894, Edison Kinetoscope showed a 50-foot film loop frame by frame inside a wooden cabinet to one viewer at a time; the first public parlour in New York had 10 machines.</p>
 <!-- DEEP_DIVE_START -->
 <p>The Kinetoscope made cinema a coin-operated machine for one viewer, not a crowd in a theater. It established a private "lens-box-audience" relationship and exposed early cinema&#x27;s reliance on repeated action and short duration.</p>
@@ -61,8 +61,6 @@ Conclusion:The Kinetoscope put moving images in a box for one viewer; cinema had
 2. Keep the film around twenty seconds and loop it
 3. Admit one viewer at a time and record the reaction
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>What changed</strong></p>
 <p>The Kinetoscope made cinema a coin-operated machine for one viewer, not a crowd in a theater. It established a private "lens-box-audience" relationship and exposed early cinema's reliance on repeated action and short duration.</p>
 
@@ -71,9 +69,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 <p><strong>Do not misread</strong></p>
 <p>Do not force a modern short into a loop cabinet for "retro" effect; ask whether the viewing situation actually needs it.</p>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -124,11 +119,7 @@ Conditions: The Kinetoscope put moving images in a box for one viewer
 
 <a href="../../../assets/templates/edison-kinetoscope-record.en.md" download>Download the Edison's Kinetoscope: Cinema for One work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not force a modern short into a loop cabinet for "retro" effect", with "Build a box model with a peephole." as the first action and "[ ] The model has a peephole and admits one viewer at a time" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -142,10 +133,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>The model has a peephole and admits one viewer at a time.</li><li>The film runs about twenty seconds and loops.</li><li>It differs from projection: no screen and no collective audience.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-400.webp 640w, /assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-800.webp" alt="Licensed stock context photo related to Edison&#x27;&#x27;s Kinetoscope: Cinema for One (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -167,5 +154,6 @@ Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) u
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "What changed" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+
 <!-- SOURCES_END -->
 

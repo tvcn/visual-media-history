@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S43
 - S44
+content_type: historical-analysis
 ---
 <p>一段老影像被修复、调色、加字幕、配上音乐，放进新片，观众会以为看到的是“当时的画面”。但修复本身已经是一次编辑：去掉了划痕，也去掉了时间；改了速度，也改了动作。档案伦理不是不修，是让观众知道你修了什么。</p>
 <!-- DIAGRAM_START -->
@@ -135,6 +136,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：档案伦理：修复、删改与署名。 <span class="media-credit">摄影：Rudolf H. Boettcher · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [一个人怎么拍](https://tvcn.org/article/method-shoot-alone/)，下游读 [纪录片：模板、拆解、伦理](https://formats.tvcn.org/article/deep-documentary/)，横向读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
 
@@ -142,4 +144,6 @@ sources:
 
 - [S43] [BFI：BFI 国家电影档案](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - [S44] [奥斯卡电影档案馆：电影档案与修复](https://www.oscars.org/film-archive) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
+
 <!-- SOURCES_END -->
+

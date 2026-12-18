@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：校园媒体小组要在 7 天内发布 1 条 3 分钟视频，按 4 个合规关卡推进，并在发布前拿到 1 份完整的授权与核实文件包。</p>
@@ -76,8 +77,6 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“7 天校园媒体项目合规路径第 3 天场地授权没拿到”，优先动作是“场地联系人临时换人，改拍 1 个已书面许可的室内场地”，验证时看“场地授权签字页在开拍前拍照存档”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“7 天按 2/2/2/1 推进且每日有记录”作为第一项，配合“第 1–2 天确定选题并核实 2 个关键事实，每个事实记 2 个独立来源，产出核实表。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -103,8 +102,6 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 | 观测结果 | 7 天按 2/2/2/1 推进且每日有记录 |
 | 失效条件 | 症状：授权书缺日期；原因：签字页空白处未填；修复：补日期并由本人重签。 |
 
-
-
 <figure class="article-photo" data-media-id="photo-context-boite-film-8-mm-kodak-verso" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-400.webp 640w, /assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-800.webp" alt="7 天校园媒体项目合规路径 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="894" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：7 天校园媒体项目合规路径。 <span class="media-credit">摄影：Lionel Allorge · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -112,4 +109,6 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

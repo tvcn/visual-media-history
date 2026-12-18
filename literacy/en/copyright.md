@@ -41,6 +41,7 @@ deep_minutes: 9
 related: [context.law.data-security, context.deep.deep-ai-regulation, formats.documentary.documentary-template]
 deep_minutes: 9
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -245,6 +246,7 @@ Download the [copyright and related-rights release checklist](../../../assets/te
 <figcaption>Stock/documentary context photo, not a test of this page: Rights Check: Put Territory, Dates and Evidence into the Release Decision. <span class="media-credit">Photo: Roger Davies · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) upstream, [Brand Film Template: Stance, Evidence, Landing](https://formats.tvcn.org/en/article/brand-film-template/) downstream and [Archive Ethics: Restoration, Alteration, Credit](https://context.tvcn.org/en/article/deep-archive-ethics/) sideways.
 
@@ -254,4 +256,6 @@ Read [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/en
 - [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Registry access date 2026-11-26; workflow reviewed 2026-11-28. Used for personal-data processing, sensitive data, notice and consent. Effective 1 November 2021; it is not a content copyright licence. · No public snapshot (checked 2026-12-16)
 - [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Registry access date 2026-11-26; workflow reviewed 2026-11-28. Used for likeness, privacy, contract and location-related rights. Effective 1 January 2021; specific disputes still depend on facts. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 - The audit sequence, tables and 45-second example are production working models, not legal advice or a TVCN client retrospective. No real permission, client, complaint or detection data is claimed.
+
 <!-- SOURCES_END -->
+

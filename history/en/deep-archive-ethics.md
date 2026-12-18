@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S43
 - S44
+content_type: historical-analysis
 ---
 <p>Old footage is restored, graded, subtitled and scored, then placed in a new film, and the audience assumes they are seeing "the image of the time". But restoration is already an edit: scratches removed, time removed; speed changed, motion changed. Archive ethics is not refusing to restore; it is letting the audience know what was restored.</p>
 <!-- DIAGRAM_START -->
@@ -109,8 +110,6 @@ Failure contrast: If step 4 shrinks the note to 1 second of end-credit text, 0 v
 
 <a href="../../assets/templates/deep-archive-ethics-record.en.md" download>Download the Archive Ethics: Restoration, Alteration, Credit work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>Original, restoration copy and restoration log all exist.</li><li>The film has one clear on-screen note for restoration or alteration.</li><li>Credit includes shooter, archive, restorer and licence number.</li><li>Alteration has written approval from at least two parties, traceable to a date.</li><li>Apply the Archive Ethics: Restoration, Alteration, Credit check to one new case and write down the evidence.</li></ul>
@@ -127,8 +126,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Original → restoration → alteration → credit.</strong> The original is evidence, restoration is editing, alteration is selection, credit is responsibility. Keep all four records and archive use is not "take and run".</p><p>For every archive use, write one A4 sheet: source, permission, restoration scope, alterations, credit and contact. The sheet travels with the film, not the project; if someone questions it three years later, you can produce the paper.</p>
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-context-cast-and-crew-at-the-2026-sundance-film-festival-09" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-09-400.webp 640w, /assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-09-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-09-800.webp" alt="Licensed stock context photo related to Archive Ethics: Restoration, Alteration, Credit (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -147,4 +144,6 @@ Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) u
 
 - [S43] [BFI: BFI National Archive](https://www.bfi.org.uk/bfi-national-archive) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - [S44] [Academy Film Archive: Film archive and restoration](https://www.oscars.org/film-archive) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
+
 <!-- SOURCES_END -->
+

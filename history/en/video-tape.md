@@ -33,6 +33,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.16mm, context.history.photography.1839, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>Video tape let television replay, archive and schedule programs; shooting no longer had to be live, and editing no longer had to happen on film. It turned a one-time event into reusable material.</p>
@@ -59,8 +60,6 @@ Conclusion:Video tape freed television from live-only and made recording, editin
 2. Log each hard cut
 3. Look for tape artifacts in old programs, such as wobble and color edges
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>How to use it now</strong></p>
 <ul><li>For multicam or live work, understand the tape-era record-replay-broadcast chain before designing backup recording.</li><li>For archive digitization, confirm tape speed, standard, track layout and timecode. Do not use one capture preset for every tape.</li><li>When studying TV history, include broadcast policy, advertising and domestic viewing, not only the machine.</li></ul>
 
@@ -73,9 +72,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>"Tape is always worse than film" is incomplete. Broadcast tape was sharp for its era; the difference was resolution, latitude and media life. Another misreading says tape lasts forever; binder shedding and dead machines kill archives.</p>
 <h3>One use today</h3>
 <p>On-set playback can save a scene, but do not use it as the final judge; monitor color and compression are not the film. Back up important media twice the same day.</p>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -126,11 +122,7 @@ Conditions: Video tape freed television from live-only and made recording
 
 <a href="../../../assets/templates/video-tape-record.en.md" download>Download the Video Tape: Television Could Replay work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not treat tape softness and noise as a "retro filter", with "Edit linearly, without jumping back." as the first action and "[ ] The edit proceeds linearly with no jump back" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -144,8 +136,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>The edit proceeds linearly with no jump back.</li><li>Every hard cut has a logged position.</li><li>At least one tape artifact is named, such as wobble or color edging.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-naxian-dream-of-my-old-camera-naxo99x" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-400.webp 640w, /assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-800.webp" alt="Licensed stock context photo related to Video Tape: Television Could Replay (not a test of this page)" width="1280" height="951" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -162,5 +152,6 @@ Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/reh
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Video tape is not "low definition"; it is instant playback and overwrite" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+
 <!-- SOURCES_END -->
 

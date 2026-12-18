@@ -36,6 +36,7 @@ known_failures: 'Known failures: public case data is incomplete; platform specs 
   length limits change; re-verify per project.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>The camera obscura proved an image could be projected before it was drawn or recorded. It turned viewing into a process that could be built as a device, laying the physical basis for lenses, framing and photography.</p>
@@ -62,8 +63,6 @@ Conclusion:The camera obscura already knew light could form an image; what chang
 2. Check that the image is inverted and measure its size
 3. Double the pinhole and observe the trade between brightness and sharpness
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>How to use it now</strong></p>
 <ul><li>To understand lens imaging, observe an inverted image through a pinhole or obscura before discussing focal length and perspective.</li><li>For an installation or projection, design ambient light, surface material and viewing distance.</li><li>When studying image history, keep the obscura separate from painting, science and photography; do not merge them into one invention story.</li></ul>
 
@@ -76,9 +75,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>Calling it "the first camera" is inaccurate. It is an optical device with no sensitive material. Daguerre and others fixed the image. Another misreading: "smaller hole, sharper image." Too small a hole diffracts and softens.</p>
 <h3>One use today</h3>
 <p>In a bright interior with strong backlight, the camera-obscura mindset says light from bright areas lands in dark areas. Blocking unwanted light matters more than adding a lamp. Block first, then decide where to fill.</p>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -95,8 +91,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>The camera obscura already knew light forms an image; the new thing was turning sight into reproducible evidence.</p><ol><li>Build one from a shoebox: 0.5 mm pinhole, screen 15 cm from the hole.</li><li>Check that the image is inverted and measure its size.</li><li>Double the pinhole and observe the trade between brightness and sharpness.</li></ol>
 
 ## Worked example
-
-Conditions: Windows 11 + Chrome; checked against public films, scripts and platform pages; not frame-by-frame testing.
 
 | Step | Operation | Observable result |
 |---|---|---|
@@ -129,11 +123,7 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 <a href="../../../assets/templates/camera-obscura-record.en.md" download>Download the Camera Obscura: The Image Learned to Stand Upside Down work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not treat the camera obscura as a "retro filter." It is an imaging principle, not a visual style", with "Build one from a shoebox: 0.5 mm pinhole, screen 15 cm from the hole" as the first action and "[ ] The shoebox projects an inverted image with a 0" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -148,8 +138,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <ul><li>The shoebox projects an inverted image with a 0.5 mm pinhole and 15 cm screen distance.</li><li>Image size is measured and related to hole distance.</li><li>Doubling the hole brightens but softens the image, and the trade is recorded.</li></ul>
 
-
-
 <figure class="article-photo" data-media-id="photo-context-periodical-shelves-1983-84-7133891349" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-400.webp 640w, /assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-800.webp" alt="Licensed stock context photo related to Camera Obscura: The Image Learned to Stand Upside Down (not a test of this page)" width="1280" height="1025" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Camera Obscura: The Image Learned to Stand Upside Down. <span class="media-credit">Photo: Mennonite Church USA Archives · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -163,5 +151,6 @@ Read [Career & Clients](https://tvcn.org/en/article/path-career/) upstream, [Cou
 ## References and further reading
 
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The camera obscura is not an ancient camera; it is projection geometry" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+
 <!-- SOURCES_END -->
 

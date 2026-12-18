@@ -33,8 +33,8 @@ sources:
 - S-AN02
 related: [animation.history.china-havoc-nezha, animation.history.china-tv-series, animation.history.china-sfm]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-animation-china-1980s">
   <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
@@ -80,6 +80,5 @@ source_kind: sourced
 - [S-AN06] [中国电影博物馆：本馆介绍与展陈资料](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — 用于核对馆藏展陈与中国电影/动画通史背景。 2026-12-18 访问。
 - [S-AN02] [央视网：童心回放《小蝌蚪找妈妈》节目页](https://www.cntv.cn/program/txhf/20051017/101805.shtml) — 用于核对 1960 年上海美术电影制片厂出品、彩色水墨及获奖信息。 2026-12-18 访问。
 
-本页把可核史实、机构资料与编辑判断分开：年份、片名与主创以机构片库、影片片头与公开资料交叉核对；评价性段落属于 TVCN 编辑分析。具体版本、修复情况与版权状态仍应以片头字幕、发行方与现行法律为准。
 <!-- SOURCES_END -->
 

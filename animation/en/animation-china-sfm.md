@@ -35,8 +35,8 @@ sources:
 - S-AN06
 related: [animation.history.china-ink, animation.history.china-havoc-nezha, animation.history.history-cel-to-digital]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-animation-china-sfm">
   <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
@@ -78,11 +78,10 @@ For example, a small Shanghai Animation Film Studio crew of 3 animators, 2 inbet
 ## Sources and further reading
 
 - [S-AN04] [上海美术电影制片厂官网](https://ani-sh.com/) — Used as an entry point to the Shanghai Animation Film Studio film library and institutional history; exact dates should be checked against credits and archive catalogues. Accessed 18 December 2026.
-- [S-AN01] [上海美术电影制片厂官网：影片资料《小蝌蚪找妈妈》](https://ani-sh.com/anime-detail.html?id=32) — Used for the ink-animation status, source story and visual references of Baby Tadpoles Look for Their Mother. Accessed 18 December 2026.
+- [S-AN01] [中工网：奇迹背后，中国动画百年路的文化觉醒与突围](https://www.workercn.cn/c/2025-02-18/8458338.shtml) — Checks the early-1960s development of ink-wash animation and the Qi Baishi reference behind *Baby Tadpoles Look for Their Mother*; a secondary survey report. Accessed 18 December 2026.
 - [S-AN02] [央视网：童心回放《小蝌蚪找妈妈》节目页](https://www.cntv.cn/program/txhf/20051017/101805.shtml) — Used for the 1960 Shanghai Animation Film Studio release, colour ink technique and award information. Accessed 18 December 2026.
 - [S-AN05] [中国电影资料馆（中国电影艺术研究中心）](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the national film archive and screening context; not a substitute for original prints. Accessed 18 December 2026.
 - [S-AN06] [中国电影博物馆：本馆介绍与展陈资料](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film and animation history context. Accessed 18 December 2026.
 
-This page separates verifiable facts, institutional materials and editorial judgement: dates, titles and credits are cross-checked across studio libraries, film credits and public materials; evaluative passages are TVCN analysis. Versions, restorations and rights status should still be checked against on-screen credits, distributors and current law.
 <!-- SOURCES_END -->
 

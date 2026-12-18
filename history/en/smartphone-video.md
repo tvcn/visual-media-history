@@ -32,6 +32,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.sound-era, context.literacy.source-check, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>The phone put camera, editing, upload and viewing into one device. The barrier dropped, and vertical framing, close distance and instant sharing became a new grammar that professional production had to answer.</p>
@@ -58,8 +59,6 @@ Conclusion:Smartphone video made the camera wearable; shooting moved from event 
 2. Watch HDR, stabilization, and night-mode algorithm traces
 3. Do not copy large-format lighting; phones cannot hold that contrast
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>How to use it now</strong></p>
 <ul><li>For vertical, compose around the subject's height; do not crop a horizontal frame into vertical.</li><li>For phone interviews, solve sound and exposure lock first; the image gap is usually smaller than the audio gap.</li><li>For social versions, design the first frame, captions and safe area separately; do not export the master as-is.</li></ul>
 
@@ -72,9 +71,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>"Phone image quality is worse, so it does not matter" ignores viewing context. Most viewers are on phones and read subtitles before sound; composition and audio decide completion more than resolution. Another misreading says phones need no stabilization; light cameras shake more.</p>
 <h3>One use today</h3>
 <p>Shoot a 30-second test on the phone at final platform ratio and subtitle position. Only move to a larger camera after it passes. Do not replace an audience test with camera specs.</p>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -125,11 +121,7 @@ Conditions: Smartphone video made the camera wearable;
 
 <a href="../../../assets/templates/smartphone-video-record.en.md" download>Download the Smartphone Video: Everyone Has a Camera work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not use "shot on phone" as an excuse for low cost", with "Shoot the same scene on a phone and a large-format camera" as the first action and "[ ] Phone and large-format footage cover the same scene" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -143,8 +135,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>Phone and large-format footage cover the same scene.</li><li>Specific HDR, stabilization, or night-mode artifacts are named.</li><li>Phone lighting stays within its contrast range instead of copying cinema.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-avenue-of-stars-film-reel-plaque" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-avenue-of-stars-film-reel-plaque-400.webp 640w, /assets/media/derived/photo-context-avenue-of-stars-film-reel-plaque-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-avenue-of-stars-film-reel-plaque-800.webp" alt="Licensed stock context photo related to Smartphone Video: Everyone Has a Camera (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -161,5 +151,6 @@ Read [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/en
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Smartphone video is not a small camera; it is a production system wired to platforms and viewers" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+
 <!-- SOURCES_END -->
 

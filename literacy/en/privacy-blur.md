@@ -34,6 +34,7 @@ deep_minutes: 9
 related: [context.viewing.screen-size, context.history.smartphone-video, formats.documentary.documentary-template]
 deep_minutes: 7
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>Blurring is not a static box. Track faces, plates, house numbers and screens frame by frame; check edges through motion, turns and occlusion. Use enough radius that the outline is not recognizable.</p>
@@ -60,16 +61,8 @@ Conclusion:Blurring is not politeness; addresses, plates, medical records, and m
 2. Cover reflections and water mirroring, not just the subject
 3. Play back after treatment to confirm nothing readable remains
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>The blur must track the face and the shadow</strong></p>
 <p>Zoom to 100% before export: check leaks and drift, and fix keys manually.</p>
-
-<p><strong>Use it today</strong></p>
-<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -122,11 +115,7 @@ Conditions: Blurring is not politeness;
 
 <a href="../../../assets/templates/privacy-blur-record.en.md" download>Download the Privacy and Blurring: When It Is Required work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Blurring is not consent.", with "Find house numbers, plates, medical records, and minors frame by frame" as the first action and "[ ] Addresses, plates, records, and minors are checked frame by frame" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -140,8 +129,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>Addresses, plates, records, and minors are checked frame by frame.</li><li>Reflections and mirrored surfaces are covered too.</li><li>Playback reveals no readable sensitive information.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-studio-lighting-equipment-wmde-img-3234-edit" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-studio-lighting-equipment-wmde-img-3234-edit-400.webp 640w, /assets/media/derived/photo-context-studio-lighting-equipment-wmde-img-3234-edit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-studio-lighting-equipment-wmde-img-3234-edit-800.webp" alt="Licensed stock context photo related to Privacy and Blurring: When It Is Required (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -158,5 +145,6 @@ Read [Interview case: question chain, privacy and two cameras](https://tvcn.org/
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The blur must track the face and the shadow" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
 - [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

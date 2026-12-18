@@ -34,8 +34,8 @@ sources:
 - S-AN06
 related: [animation.history.china-ink, animation.history.china-havoc-nezha, animation.history.history-cel-to-digital]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-animation-china-sfm">
   <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
@@ -77,11 +77,10 @@ source_kind: sourced
 ## 参考与延伸阅读
 
 - [S-AN04] [上海美术电影制片厂官网](https://ani-sh.com/) — 用于核对美影厂作品库与机构沿革入口；具体年份以影片片头与资料馆目录为准。 2026-12-18 访问。
-- [S-AN01] [上海美术电影制片厂官网：影片资料《小蝌蚪找妈妈》](https://ani-sh.com/anime-detail.html?id=32) — 用于核对《小蝌蚪找妈妈》的水墨动画身份、改编来源与美术取法。 2026-12-18 访问。
+- [S-AN01] [中工网：奇迹背后，中国动画百年路的文化觉醒与突围](https://www.workercn.cn/c/2025-02-18/8458338.shtml) — 用于核对《小蝌蚪找妈妈》与 1960 年代初水墨动画研制、齐白石造型蓝本等背景；属综述报道。 2026-12-18 访问。
 - [S-AN02] [央视网：童心回放《小蝌蚪找妈妈》节目页](https://www.cntv.cn/program/txhf/20051017/101805.shtml) — 用于核对 1960 年上海美术电影制片厂出品、彩色水墨及获奖信息。 2026-12-18 访问。
 - [S-AN05] [中国电影资料馆（中国电影艺术研究中心）](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — 用于核对国家级电影档案与学术放映定位，不替代单部影片的原始拷贝。 2026-12-18 访问。
 - [S-AN06] [中国电影博物馆：本馆介绍与展陈资料](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — 用于核对馆藏展陈与中国电影/动画通史背景。 2026-12-18 访问。
 
-本页把可核史实、机构资料与编辑判断分开：年份、片名与主创以机构片库、影片片头与公开资料交叉核对；评价性段落属于 TVCN 编辑分析。具体版本、修复情况与版权状态仍应以片头字幕、发行方与现行法律为准。
 <!-- SOURCES_END -->
 

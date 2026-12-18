@@ -32,6 +32,7 @@ sources:
 - S11
 - S50
 source_kind: sourced
+content_type: historical-analysis
 ---
 <p>Image history is not a year list; 1839, 1895 and photography together show how recording became narrative. This page joins 1839, 1895 and photo-history into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -64,8 +65,6 @@ Conclusion: set the input with "the 1839 condition fits on one line and can be r
 | Hand-off gate of photo-history | Single page and a third review | Image history is not a year list; 1839, 1895 and photography together show how recording became narrative. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
-
-This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
 
 ## How to do it
 
@@ -124,14 +123,6 @@ Failure contrast: if a failure in step 4 is written only as "looks wrong", retur
 
 ## Boundaries
 
-- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
-- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
-- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-context-the-bill-douglas-cinema-museum-exeter-uk-03" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-the-bill-douglas-cinema-museum-exeter-uk-03-400.webp 640w, /assets/media/derived/photo-context-the-bill-douglas-cinema-museum-exeter-uk-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-the-bill-douglas-cinema-museum-exeter-uk-03-800.webp" alt="Licensed stock context photo related to Image history: 1839, 1895, photography (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Image history: 1839, 1895, photography. <span class="media-credit">Photo: Ridiculopathy · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -150,4 +141,6 @@ Read [Image History](https://tvcn.org/en/article/path-history/) upstream, [Audio
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+
 <!-- SOURCES_END -->
+

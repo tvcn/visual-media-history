@@ -33,8 +33,8 @@ sources:
 - S-CH08
 related: [context.history.china.tv-1958, context.history.china.fifth-generation, context.history.streaming]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-china-spring-festival-gala">
   <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
@@ -80,6 +80,5 @@ source_kind: sourced
 - [S-CH05] [央视新闻：百年瞬间丨中央电视台正式开播](https://m.news.cctv.com/2021/09/01/ARTIVW0qykkmDb12WhokHqbB210901.shtml) — 用于核对 1958 年 9 月 2 日北京电视台正式播出、沈力播音与早期演播条件。 2026-12-18 访问。
 - [S-CH08] [中国新闻发布：中国电影 120 年——本土发展与国际传播协同共进](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — 用于核对 1905 年以来中国电影分期、产业与代表作品背景；属综述材料而非原始档案。 2026-12-18 访问。
 
-本页把可核史实、机构展陈与编辑判断分开：年份、人物与作品归属优先依据来源块中的机构页面和综述交叉核对；评价性段落（如“为什么重要”）属于 TVCN 编辑分析，不作为原始史料。具体片名、上映日期与拷贝存世情况仍以影片片头、资料馆目录与当年报刊为准。
 <!-- SOURCES_END -->
 

@@ -33,6 +33,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.edison-kinetoscope, context.literacy.edit-manipulation, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>DSLR video brought a large sensor, interchangeable lenses and shallow depth of field to low-budget production. Independent makers could shoot stills and video with one camera, and "cinematic" moved from an equipment threshold to a visual choice.</p>
@@ -59,16 +60,11 @@ Conclusion:DSLR video put big sensors and interchangeable lenses in ordinary han
 2. Whip pan to expose rolling shutter
 3. Shoot fine patterns for moiré and record audio separately
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>How to use it now</strong></p>
 <ul><li>For shallow depth, calculate subject distance, aperture and background distance; do not simply open the lens.</li><li>With a large sensor, test rolling shutter and readout speed before moving the camera; pan slower or use a global shutter.</li><li>When studying the DSLR era, look at the workflow change: small crews, available light, light tripods and single-camera storytelling.</li></ul>
 
 <p><strong>Do not misread</strong></p>
 <p>Do not mistake a blurred background for story depth. Depth of field is a visual tool, not content.</p>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -118,11 +114,7 @@ Recompute: shoot 3 clips on a 5D Mark II - 1 clip with shallow depth of field, 1
 
 <a href="../../../assets/templates/dslr-video-record.en.md" download>Download the DSLR Video: The Cinematic Look Went Downmarket work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not mistake a blurred background for story depth.", with "Shoot shallow depth and low light on a 5D Mark II" as the first action and "[ ] Shallow depth and low-light performance are visible" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -136,10 +128,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>Shallow depth and low-light performance are visible.</li><li>Rolling shutter appears in a whip pan and is recorded.</li><li>Fine patterns show moiré, and audio is recorded separately.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-national-film-archive-audiovisual-institute-warsaw-5" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-national-film-archive-audiovisual-institute-warsaw-5-400.webp 640w, /assets/media/derived/photo-context-national-film-archive-audiovisual-institute-warsaw-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-national-film-archive-audiovisual-institute-warsaw-5-800.webp" alt="Licensed stock context photo related to DSLR Video: The Cinematic Look Went Downmarket (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -161,5 +149,6 @@ Read [Performance Scale: Closer Camera, Smaller Action](https://story.tvcn.org/e
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+
 <!-- SOURCES_END -->
 

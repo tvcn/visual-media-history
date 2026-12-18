@@ -33,8 +33,8 @@ depth: deep
 deep_minutes: 9
 related: [context.history.vfx-history, context.history.video-tape, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <p>Technicolor three-strip camera split light into red, green and blue negatives; the 1935 feature Becky Sharp was the first film released in the process.</p>
 <!-- DEEP_DIVE_START -->
 <p>Technicolor turned color into a marketable spectacle: a red dress, a blue sky and skin tone could sell a poster. It depended on separation negatives and complex printing; expensive, but it moved color from experiment to mainstream storytelling.</p>
@@ -61,8 +61,6 @@ Conclusion:Technicolor was not natural color; it made color a spectacle worth bu
 2. Compare a red garment with skin tone
 3. Decide whether color serves spectacle or realism
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>How to use it now</strong></p>
 <ul><li>For stylized color, decide what emotion or information color serves; do not push every frame to high saturation.</li><li>When studying early color, note separation processes, stock and exhibition. Do not reduce it to a modern LUT.</li><li>For brand films, borrow the idea of color as a memory hook, but keep skin and product color accurate.</li></ul>
 
@@ -75,9 +73,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>"Technicolor means high saturation" is inaccurate. Early two-color leaned red-green; three-color was fuller. Processing and prints of different eras changed the look. Another misreading assumes every classic color film was Technicolor; MGM and others used other processes.</p>
 <h3>One use today</h3>
 <p>To evoke Technicolor, do not just raise saturation. Control costume and art-department hues first, use hard light for contrast, and keep the grade to a small curve.</p>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -128,11 +123,7 @@ Conditions: Technicolor was not natural color;
 
 <a href="../../../assets/templates/technicolor-record.en.md" download>Download the Technicolor: Color Became a Selling Point work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not equate high saturation with Technicolor.", with "See how a beam splitter records three colors at once." as the first action and "[ ] The three-strip beam-splitter process is described" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -146,8 +137,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>The three-strip beam-splitter process is described.</li><li>Red garment and skin tone are sampled separately.</li><li>A shot shows whether color serves spectacle or realism.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-1-tokyo-shaking-filmmaking-2020" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-1-tokyo-shaking-filmmaking-2020-400.webp 640w, /assets/media/derived/photo-context-1-tokyo-shaking-filmmaking-2020-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-1-tokyo-shaking-filmmaking-2020-800.webp" alt="Licensed stock context photo related to Technicolor: Color Became a Selling Point (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -164,5 +153,6 @@ Read [Product case: one claim, six shots](https://tvcn.org/en/article/case-brand
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Technicolor is not a filter; it is three-strip separation" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+
 <!-- SOURCES_END -->
 

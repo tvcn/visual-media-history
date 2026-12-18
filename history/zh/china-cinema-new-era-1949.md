@@ -33,8 +33,8 @@ sources:
 - S-CH03
 related: [context.history.china.left-wing, context.history.china.tv-1958, context.history.china.fifth-generation]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-china-cinema-new-era-1949">
   <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
@@ -80,6 +80,5 @@ source_kind: sourced
 - [S-CH04] [上海电影博物馆：馆讯与馆藏展陈](http://www.shfilmmuseum.com/newListType.aspx?type=GNXX) — 用于核对上海影业、上影厂与上海电影博物馆相关展陈背景。 2026-12-18 访问。
 - [S-CH03] [中国电影资料馆（中国电影艺术研究中心）](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — 用于核对国家级电影档案机构与学术放映定位，不替代影片拷贝或当年报刊。 2026-12-18 访问。
 
-本页把可核史实、机构展陈与编辑判断分开：年份、人物与作品归属优先依据来源块中的机构页面和综述交叉核对；评价性段落（如“为什么重要”）属于 TVCN 编辑分析，不作为原始史料。具体片名、上映日期与拷贝存世情况仍以影片片头、资料馆目录与当年报刊为准。
 <!-- SOURCES_END -->
 

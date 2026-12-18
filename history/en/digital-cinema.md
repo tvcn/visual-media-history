@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 related: [context.law.documentary-ethics, context.history.dslr-video, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>Digital cinema turned distribution from film prints and shipping into encrypted files and server keys. Projectors, color standards and sound channels converged on a repeatable spec, and film gradually left daily exhibition.</p>
@@ -57,8 +58,6 @@ Conclusion:Digital cinema removed film from projection; theaters began running f
 2. Confirm P3 gamut and the server key's validity window
 3. Note the absence of film weave but the presence of compression and key limits
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>How to use it now</strong></p>
 <ul><li>Before delivery, confirm the cinema or platform's color space, luminance, audio channels and packaging. Do not ship a master that merely "looks right."</li><li>Check DCP and streaming versions separately for black level, highlight, skin and subtitles; they are not the same deliverable.</li><li>When studying the film transition, look at exhibition standards and distribution cost, not a simple "digital is better" story.</li></ul>
 
@@ -71,9 +70,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>"Digital cinema means 4K" is inaccurate. 2K and 4K are both DCI; color space, luminance, frame rate and package format matter. Another misreading says digital has no cost; masters, encryption, keys and server maintenance all cost.</p>
 <h3>One use today</h3>
 <p>For a screening, ask for the delivery standard, not only resolution. Mismatched brightness, color and sound make 4K look bad.</p>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -123,11 +119,7 @@ Recompute: confirm 1 projector among 2 types (DCI 2K or 4K), log 1 line each for
 
 <a href="../../../assets/templates/digital-cinema-record.en.md" download>Download the Digital Cinema: Film Left the Projector work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not hide a digital master's color-management error under a film-grain preset", with "Check whether the projector is DCI 2K or 4K." as the first action and "[ ] Projection resolution is identified as DCI 2K or 4K" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -141,10 +133,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>Projection resolution is identified as DCI 2K or 4K.</li><li>P3 gamut and key validity are recorded.</li><li>One new digital failure point is named, such as key or compression.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-bangladesh-film-archive-theatre-lobby-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-400.webp 640w, /assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-800.webp" alt="Licensed stock context photo related to Digital Cinema: Film Left the Projector (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -164,5 +152,6 @@ Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/ar
 ## References and further reading
 
 - [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Digital cinema is not "film replaced by a sensor"; delivery standards changed" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
+
 <!-- SOURCES_END -->
 

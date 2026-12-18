@@ -37,6 +37,7 @@ known_failures: 'Known failures: public case data is incomplete; platform specs 
   length limits change; re-verify per project.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>Montage made two shots produce a third meaning: the viewer is not passively receiving images but building cause and effect across the cut. It moved cinema from recording toward argument and emotional construction.</p>
@@ -63,8 +64,6 @@ Conclusion:Montage cut unrelated shots together and let the audience build the c
 2. Pair opposite directions and see whether causality reads
 3. Do not watch only the violence; watch how editing organizes it
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>How to use it now</strong></p>
 <ul><li>When cutting a passage, write what each shot should make the viewer conclude before choosing order.</li><li>Run a Kuleshov-style test: the same face followed by food, a body, a child; does the meaning change?</li><li>For trailers and ads, build the claim through shot relationships, not just the fastest images.</li></ul>
 
@@ -77,9 +76,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>"Montage equals association" is incomplete. It also covers narrative ellipsis, parallel action, cross-cutting and conflict. Another misreading treats Soviet montage as the only origin; Griffith and others developed editing grammar in parallel.</p>
 <h3>One use today</h3>
 <p>When a scene feels wrong, do not add music first. Change one reaction shot or swap two shots; the meaning may change.</p>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -96,8 +92,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>Montage cuts two unrelated shots together and the audience constructs causality.</p><ol><li>Take the Odessa Steps sequence and log each shot's duration and direction.</li><li>Pair opposite directions and see whether causality reads.</li><li>Do not watch only the violence; watch how editing organizes it.</li></ol>
 
 ## Worked example
-
-Conditions: Windows 11 + Chrome; checked against public films, scripts and platform pages; not frame-by-frame testing.
 
 | Step | Operation | Observable result |
 |---|---|---|
@@ -130,11 +124,7 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 <a href="../../../assets/templates/montage-record.en.md" download>Download the Montage: Shots Learned to Mean work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not treat montage as "fast cutting." Switches without cause and point of view are just noise", with "Take the Odessa Steps sequence and log each shot's duration and direction" as the first action and "[ ] Each shot's duration and direction are logged, not just the total count" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -148,10 +138,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>Each shot's duration and direction are logged, not just the total count.</li><li>A pair of opposing directions is identified and causality explained.</li><li>Analysis focuses on edit organization, not just violence.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-library-of-tibetan-works-and-archives" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-library-of-tibetan-works-and-archives-400.webp 640w, /assets/media/derived/photo-context-library-of-tibetan-works-and-archives-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-library-of-tibetan-works-and-archives-800.webp" alt="Licensed stock context photo related to Montage: Shots Learned to Mean (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -173,5 +159,6 @@ Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/a
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Montage is not fast cutting; it is a third meaning born between two shots" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+
 <!-- SOURCES_END -->
 

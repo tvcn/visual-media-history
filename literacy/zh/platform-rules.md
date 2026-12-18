@@ -35,6 +35,7 @@ test_context: 复核环境：Windows 11 + Chrome；按公开影片、剧本与�
 known_failures: 已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。
 verified: 2026-11-22
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>平台规则不是玄学算法，首先看四类硬线：画面与标题是否误导、版权与音乐是否授权、敏感类别是否允许、未成年人是否被消费。每条硬线都能在社区规范里找到原文。</p>
@@ -66,9 +67,6 @@ source_kind: sourced
 <p><strong>先读社区规范，再谈流量</strong></p>
 <p>发布前做一张检查表：标题承诺、封面画面、音乐来源、人物授权、敏感词、商业披露。任何一项写“应该没事”，就还没检查完。</p>
 
-<p><strong>今天怎么用</strong></p>
-<p>把这条历史放回一个今天的工作：做档案、修复、教学或短片时，先问它解决了什么，再问它今天还缺什么。</p><ul><li>找一条今天的同类作品，标出一个它继承的旧限制。</li><li>找一个它已经不再需要的条件，说明为什么。</li><li>写一句今天仍不能做的事。</li></ul>
-
 ## 适用条件
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
@@ -78,8 +76,6 @@ source_kind: sourced
 | 来源边界 | 文末来源块与原始链接 | 二手叙述只能当线索，不能当证据 |
 
 <p>规则会变，平台也会执行不一。不要用“别人也发了”当许可；用自己的账号和内容做一次小范围测试，保留申诉记录。</p>
-
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
 
 ## 怎么做
 
@@ -126,8 +122,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“规则会变，平台也会执行不一。不要用“别人也发了”当许可”，优先动作是“查重复搬运或二次剪辑，加自己的解说、实拍或可核查素材。”，验证时看“[ ] 搬运或二剪加了自述、实拍或可核查素材”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“搬运或二剪加了自述、实拍或可核查素材”作为第一项，配合“查重复搬运或二次剪辑，加自己的解说、实拍或可核查素材。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -139,8 +133,6 @@ source_kind: sourced
 - [ ] 来源边界与适用条件已写明
 
 <ul><li>搬运或二剪加了自述、实拍或可核查素材。</li><li>绝对化和承诺性用语删了，改成可验证说法。</li><li>诱导互动去掉，敏感画面做了遮挡或说明。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-studio-lighting-equipment-wmde-img-3259-edit" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-studio-lighting-equipment-wmde-img-3259-edit-400.webp 640w, /assets/media/derived/photo-context-studio-lighting-equipment-wmde-img-3259-edit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-studio-lighting-equipment-wmde-img-3259-edit-800.webp" alt="平台规则：什么会被限流 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -158,5 +150,6 @@ source_kind: sourced
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「先读社区规范，再谈流量」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-26 访问。用于核对「来源边界」一节的术语/方法/规则（路透社信任原则，不是一般创作建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+
 <!-- SOURCES_END -->
 

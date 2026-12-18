@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: when a 30-second voice clip or video sounds synthetic, use three clues for a first read and run one verification by calling the person or finding the original source before sharing.</p>
@@ -77,8 +78,6 @@ Conditions: 30-second clip, 3 clues, 1 verification. Recalc: 30 seconds / 5 seco
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In synthetic voice recognition a 30-second clip has identical pauses", with "All 6 pauses are evenly spaced" as the first action and "Log the clue and continue with one callback" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Six pauses checked across 30 seconds" and note the date, conditions and observed result while running "Listen to prosody: natural speech speeds up and slows down, while synthetic voice often spaces pauses evenly; mark one odd pause.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Six pauses checked across 30 seconds |
 | Failure condition | Symptom: Accent treated as proof of synthesis; Cause: Dialect pauses misread; Fix: Rely on the 3 clues plus verification. |
 
-
-
 <figure class="article-photo" data-media-id="photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-400.webp 640w, /assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-800.webp" alt="Licensed stock context photo related to Recognizing synthetic voice: 3 clues and 1 verification step (not a test of this page)" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Recognizing synthetic voice: 3 clues and 1 verification step. <span class="media-credit">Photo: Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

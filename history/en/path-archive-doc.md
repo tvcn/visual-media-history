@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: a first-time archive filmmaker has 10 days for a 3-minute film, handing off one file for each of five stages, topic, rights, narration, rough cut and delivery, and logging every asset license.</p>
@@ -77,8 +78,6 @@ Conditions: 3-minute film, 24fps, 400-character narration, 8-12 assets. Recalc: 
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "On day 4 of the 10-day archive path an asset lacks a license", with "One news photo has no clearance" as the first action and "Every ledger row has 3 fields" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Ten days split 2 per stage with daily notes" and note the date, conditions and observed result while running "Days 1-2: define one theme line and 3 time points, list changes public archive can show, deliver a topic sheet.". If any of the three items does not match, return to step one and write down why.
@@ -104,8 +103,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 | Observed result | Ten days split 2 per stage with daily notes |
 | Failure condition | Symptom: Asset source is unknown; Cause: Link was not saved on download; Fix: Return to the original site for a link or delete it. |
 
-
-
 <figure class="article-photo" data-media-id="photo-context-old-cameras-from-berlin-museum-6082060868" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-400.webp 640w, /assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-800.webp" alt="Licensed stock context photo related to 10-day archive documentary learning path (not a test of this page)" width="1280" height="834" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: 10-day archive documentary learning path. <span class="media-credit">Photo: Berit from Redhill/Surrey, UK · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -113,4 +110,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

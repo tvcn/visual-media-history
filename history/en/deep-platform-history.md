@@ -32,8 +32,8 @@ source_kind: sourced
 sources:
 - S10
 - S14
+content_type: historical-analysis
 ---
-
 <p>Compare a 1990s television schedule with a 2020s recommendation feed: record how many slots the broadcaster fixed and how many a viewer click now orders.</p>
 <p>The same three-minute film should open differently on a TV channel, a video site and a feed. The audience did not change; the entry did. A channel relies on a schedule, a site on search and lists, a feed on the first three seconds. Platform history is not interface history; it is the history of viewing conditions.</p>
 <!-- DIAGRAM_START -->
@@ -110,8 +110,6 @@ Worked example: a 90 second clip at 8 Mbps is 90 MB; at 4 Mbps it is 45 MB, savi
 
 <a href="../../assets/templates/deep-platform-history-record.en.md" download>Download the Platform History: From Channels to Feeds work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>Can name the entry for each of the three stages.</li><li>The same subject has three different openings, driven by entry, not showing off.</li><li>Platform rules are written as conditions, not as style.</li><li>At least one long-tail version exists, not only the feed cut.</li><li>Apply the Platform History: From Channels to Feeds check to one new case and write down the evidence.</li></ul>
@@ -128,8 +126,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Entry → attention → duration → feedback.</strong> Entry decides how the viewer arrives; attention decides what the first seconds give; duration decides how the story closes; feedback decides whether the ending loops. The four change by platform stage, not by director preference.</p><p>Make a platform version sheet: one row each for channel, site and feed, with entry, first three seconds, duration, ending and subtitle position. One film can have three versions but only one core change. Versions change the entry, not the theme.</p>
 <!-- DEEP_DIVE_END -->
-
-
 
 <figure class="article-photo" data-media-id="photo-context-diversity-sounds-recording-studio-in-ratingen-german" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-400.webp 640w, /assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-800.webp" alt="Licensed stock context photo related to Platform History: From Channels to Feeds (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -148,4 +144,6 @@ To see how distribution changes structure, read [Structural Turns](https://story
 
 - [S10] [Film history and moving-image research: Film history and moving-image research](https://www.bfi.org.uk/) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S14] [YouTube Community Guidelines: YouTube Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
+

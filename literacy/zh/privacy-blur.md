@@ -33,6 +33,7 @@ deep_minutes: 9
 related: [context.viewing.screen-size, context.history.smartphone-video, formats.documentary.documentary-template]
 deep_minutes: 7
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>打码不是画一个静态方块。逐帧跟踪人脸、车牌、门牌和屏幕；运动、转身、遮挡时检查边缘。模糊半径要够大，别让轮廓仍可辨认。</p>
@@ -64,9 +65,6 @@ source_kind: sourced
 <p><strong>模糊要跟住脸，也要跟住影子</strong></p>
 <p>导出前放大看 100%：边缘有没有漏出、跟踪有没有漂移；关键帧之间要手动修。</p>
 
-<p><strong>今天怎么用</strong></p>
-<p>把这条历史放回一个今天的工作：做档案、修复、教学或短片时，先问它解决了什么，再问它今天还缺什么。</p><ul><li>找一条今天的同类作品，标出一个它继承的旧限制。</li><li>找一个它已经不再需要的条件，说明为什么。</li><li>写一句今天仍不能做的事。</li></ul>
-
 ## 适用条件
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
@@ -76,8 +74,6 @@ source_kind: sourced
 | 来源边界 | 文末来源块与原始链接 | 二手叙述只能当线索，不能当证据 |
 
 <p>打码不等于同意。公共场所拍到的人，如果可识别且用于商业内容，仍可能需要肖像授权；模糊只降低识别，不自动获得许可。</p>
-
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
 
 ## 怎么做
 
@@ -124,8 +120,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“打码不等于同意。公共场所拍到的人”，优先动作是“逐帧找出住址门牌、车牌、病历、未成年人。”，验证时看“[ ] 住址、车牌、病历、未成年人四类都逐帧查过”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“住址、车牌、病历、未成年人四类都逐帧查过”作为第一项，配合“逐帧找出住址门牌、车牌、病历、未成年人。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -137,8 +131,6 @@ source_kind: sourced
 - [ ] 来源边界与适用条件已写明
 
 <ul><li>住址、车牌、病历、未成年人四类都逐帧查过。</li><li>背景反光或倒影里的信息也被覆盖。</li><li>回放时没有任何可读的敏感信息。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-studio-lighting-equipment-wmde-img-3234-edit" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-studio-lighting-equipment-wmde-img-3234-edit-400.webp 640w, /assets/media/derived/photo-context-studio-lighting-equipment-wmde-img-3234-edit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-studio-lighting-equipment-wmde-img-3234-edit-800.webp" alt="隐私与打码：什么时候必须处理 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -156,5 +148,6 @@ source_kind: sourced
 - [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「模糊要跟住脸，也要跟住影子」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
 - [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

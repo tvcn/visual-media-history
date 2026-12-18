@@ -33,8 +33,8 @@ sources:
 - S-AN09
 related: [animation.history.principles, animation.history.history-cel-to-digital, animation.history.history-stop-motion-evolution]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-animation-3d-pipeline">
   <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
@@ -79,6 +79,5 @@ For example, a 90-second 3D short at 24 fps needs 2,160 frames; if a 12-frame te
 - [S-AN10] [ACM SIGGRAPH 官网](https://www.siggraph.org/) — Used to locate computer graphics and digital animation resources; not a substitute for specific papers or software documentation. Accessed 18 December 2026.
 - [S-AN09] [Walt Disney Animation Studios 官网](https://www.disneyanimation.com/) — Used for Disney animated features and studio tradition context. Accessed 18 December 2026.
 
-This page separates verifiable facts, institutional materials and editorial judgement: dates, titles and credits are cross-checked across studio libraries, film credits and public materials; evaluative passages are TVCN analysis. Versions, restorations and rights status should still be checked against on-screen credits, distributors and current law.
 <!-- SOURCES_END -->
 

@@ -35,6 +35,7 @@ test_context: 复核环境：Windows 11 + Chrome；按公开影片、剧本与�
 known_failures: 已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。
 verified: 2026-11-22
 source_kind: sourced
+content_type: media-literacy
 ---
 <p>深度伪造最容易露馅的地方不是五官，而是物理：影子方向不一致、眼镜反光不对、牙齿数量变化、头发穿过肩膀、说话时脖子不动。逐帧看这些关系，比看“像不像”可靠。</p>
 <!-- DIAGRAM_START -->
@@ -59,14 +60,9 @@ source_kind: sourced
 <p><strong>先看物理，再看脸</strong></p>
 <p>再用来源判断：原始视频在哪、谁拍的、有没有未压缩版本。没有来源链，单靠肉眼不能下结论。</p>
 
-<p><strong>今天怎么用</strong></p>
-<p>把这条历史放回一个今天的工作：做档案、修复、教学或短片时，先问它解决了什么，再问它今天还缺什么。</p><ul><li>找一条今天的同类作品，标出一个它继承的旧限制。</li><li>找一个它已经不再需要的条件，说明为什么。</li><li>写一句今天仍不能做的事。</li></ul>
-
 ## 适用条件
 
 <p>不要把“有 AI 痕迹”当成“必然是假”。压缩、美颜、低光也会造成类似瑕疵；结论要写概率和证据，不写“一眼假”。</p>
-
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
 
 ## 怎么做
 
@@ -137,8 +133,6 @@ source_kind: sourced
 </section>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-context-katsumi-nishikawa-film-museum-film-projector-ac-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-2-400.webp 640w, /assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-2-800.webp" alt="深伪识别：看脸之外看什么 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：深伪识别：看脸之外看什么。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -152,5 +146,6 @@ source_kind: sourced
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「先看物理，再看脸」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-26 访问。用于核对「来源边界」一节的术语/方法/规则（路透社信任原则，不是一般创作建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+
 <!-- SOURCES_END -->
 

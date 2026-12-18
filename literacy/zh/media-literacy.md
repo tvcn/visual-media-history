@@ -38,6 +38,7 @@ deep_minutes: 9
 related: [context.history.montage, context.law.music-license, formats.documentary.documentary-template]
 deep_minutes: 8
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -161,6 +162,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：媒介素养：一条视频的五个问题。 <span class="media-credit">摄影：Coyau · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [媒介素养](https://tvcn.org/article/path-literacy/)，下游读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)，横向读 [媒介素养：素养、来源、算法](https://context.tvcn.org/article/deep-media-literacy/)。
 
@@ -169,4 +171,6 @@ source_kind: sourced
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-28 访问。用于核对“适用条件”和“怎么做”中区分来源、信息与批判性提问的素养框架；它不证明本页任何具体视频、账号或事件的真实性，也不要求本页固定的八步流程。 · [存档快照](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 尝试访问时抓取失败，沿用 2026-11-26 来源登记，不声称当天完成复核。用于核对“怎么做”第 6–8 步对准确性、语境和编辑复核的强调；该准则不提供本页的情绪时间点记法，也不替代具体平台的社区规则。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-28 访问。用于核对“决策表”和“验收清单”对独立、准确与不带偏见的判断原则；它不能为某个来源的真实性背书，不能保证按表操作就得到完整事实，也不替代具体事件核查。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+
 <!-- SOURCES_END -->
+

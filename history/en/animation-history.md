@@ -37,6 +37,7 @@ sources:
 - S63
 related: [context.history.camera-obscura, context.literacy.clickbait, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -217,6 +218,7 @@ Download the [animation timeline and source-limits record (Markdown)](../../../a
 <figcaption>Stock/documentary context photo, not a test of this page: Animation History: From Cels to 3D. <span class="media-credit">Photo: Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 To connect historical conditions to scene organisation, read [Scene Sequence](https://story.tvcn.org/en/article/scene-sequence/) first.
 
@@ -227,4 +229,6 @@ To connect historical conditions to scene organisation, read [Scene Sequence](ht
 - [S62] [Blender Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-28. Used for current software entry points on animation, keys, timelines and playback. A software manual is not historical-date evidence. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S63] [Toon Boom Documentation](https://docs.toonboom.com/) — Retains the 2026-11-26 source registration as a 2D animation and production-pipeline documentation entry. No complete same-day documentation review is claimed. · No public snapshot (checked 2026-12-16)
 - The timeline, evidence tiers and 48-frame exercise are method synthesis and calculations, not a TVCN client project, measured animation, audience study or object examination. No communication-performance data is claimed.
+
 <!-- SOURCES_END -->
+

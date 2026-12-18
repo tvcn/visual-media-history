@@ -34,8 +34,8 @@ sources:
 - S-AN02
 related: [animation.history.china-sfm, animation.history.china-ink, animation.history.china-1980s]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-animation-china-havoc-nezha">
   <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
@@ -81,6 +81,5 @@ For example, Uproar in Heaven (1961/1964) runs about 110 minutes and Nezha Conqu
 - [S-AN06] [中国电影博物馆：本馆介绍与展陈资料](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film and animation history context. Accessed 18 December 2026.
 - [S-AN02] [央视网：童心回放《小蝌蚪找妈妈》节目页](https://www.cntv.cn/program/txhf/20051017/101805.shtml) — Used for the 1960 Shanghai Animation Film Studio release, colour ink technique and award information. Accessed 18 December 2026.
 
-This page separates verifiable facts, institutional materials and editorial judgement: dates, titles and credits are cross-checked across studio libraries, film credits and public materials; evaluative passages are TVCN analysis. Versions, restorations and rights status should still be checked against on-screen credits, distributors and current law.
 <!-- SOURCES_END -->
 

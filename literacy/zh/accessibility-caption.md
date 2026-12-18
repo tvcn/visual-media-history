@@ -34,6 +34,7 @@ test_context: 复核环境：Windows 11 + Chrome；按公开影片、剧本与�
 known_failures: 已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。
 verified: 2026-11-22
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>无障碍字幕要高对比、位置避开主体、速度可读。白字加黑边或半透明底，不要用细字体和低对比灰；移动端每行不超过两行，停留时间按每秒 12–15 字估算。</p>
@@ -65,9 +66,6 @@ source_kind: sourced
 <p><strong>字幕先保“能读”，再谈好看</strong></p>
 <p>重要画面信息用文字补充，但不要遮住画面关键动作；位置随构图调整。</p>
 
-<p><strong>今天怎么用</strong></p>
-<p>把这条历史放回一个今天的工作：做档案、修复、教学或短片时，先问它解决了什么，再问它今天还缺什么。</p><ul><li>找一条今天的同类作品，标出一个它继承的旧限制。</li><li>找一个它已经不再需要的条件，说明为什么。</li><li>写一句今天仍不能做的事。</li></ul>
-
 ## 适用条件
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
@@ -77,8 +75,6 @@ source_kind: sourced
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
 <p>自动字幕不能直接上线。专有名词、数字、否定句最容易错；至少人工校对一遍，再交付。</p>
-
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
 
 ## 怎么做
 
@@ -125,8 +121,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“自动字幕不能直接上线。专有名词、数字、否定句最容易错”，优先动作是“标说话人，换人时写名字。”，验证时看“[ ] 换人说话时有说话人标签”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“换人说话时有说话人标签”作为第一项，配合“标说话人，换人时写名字。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -138,10 +132,6 @@ source_kind: sourced
 - [ ] 来源边界与适用条件已写明
 
 <ul><li>换人说话时有说话人标签。</li><li>至少三个关键音效用方括号写出。</li><li>语速不超过每秒 9 字，语气有文字标注。</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-8-mm-kodak-safety-film-reel-01" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-01-400.webp 640w, /assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-01-800.webp" alt="无障碍字幕：让听不见的人也跟上 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -163,5 +153,6 @@ source_kind: sourced
 
 - [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-26 访问。用于核对「字幕先保“能读”，再谈好看」一节的术语/方法/规则（W3C 字幕/说明指南，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
 - [S39] [W3C：WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（WCAG 无障碍标准，不是平台审核清单）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215230119/https://www.w3.org/WAI/standards-guidelines/wcag/)
+
 <!-- SOURCES_END -->
 

@@ -33,6 +33,7 @@ deep_minutes: 9
 related: [context.literacy.sponsorship-disclosure, context.literacy.statistics-video, formats.documentary.documentary-template]
 deep_minutes: 8
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -228,6 +229,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：来源核查：这条视频最初是谁发的。 <span class="media-credit">摄影：Fangel · CC BY 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [课程视频：让观众学会，而不是看完](https://formats.tvcn.org/article/deep-course-video/)，横向读 [数据视频：图表有没有骗人](https://context.tvcn.org/article/statistics-video/)。
 
@@ -239,4 +241,6 @@ source_kind: sourced
 - [Google Search Help：以图搜图](https://support.google.com/websearch/answer/1325808?hl=en) — 2026-11-28 访问。用于支持上传图片、拖放图片和粘贴图片网址的反向搜索操作；搜索结果本身仍需人工核查。
 
 来源边界：本页没有引用无关法规或论文来替代核查证据。外部来源只支撑评估与搜索方法，不证明文中虚构案例；每个项目仍须保存自己的原始链接、文件、搜索日志和复核记录。
+
 <!-- SOURCES_END -->
+

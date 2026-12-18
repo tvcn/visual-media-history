@@ -33,6 +33,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.animation.animation-history, context.history.camera-obscura, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>The most stable recommendation signal is viewing behavior: completion, dwell, rewatch, comments. Do not treat it as magic; hold the first three seconds, first thirty and the middle before discussing tags.</p>
@@ -59,16 +60,8 @@ Conclusion:Feeds amplify what holds attention; the longer you stay, the more it 
 2. Mark repeated accounts, viewpoints, and emotions, then compare
 3. Search the opposite view and clear interest tags; watch how recommendations change
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>Watch completion before watching the algorithm</strong></p>
 <p>Change one variable at a time: title, cover or opening. Change three and you cannot tell which worked.</p>
-
-<p><strong>Use it today</strong></p>
-<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -120,11 +113,7 @@ Recompute: scroll 2 accounts for 10 minutes each on one topic, log the first 20 
 
 <a href="../../../assets/templates/algorithm-feed-record.en.md" download>Download the Algorithm Feed: Why the Same Thing Again? work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not trade content boundaries for the algorithm.", with "Use two accounts on the same topic for ten minutes each and log the first twenty posts" as the first action and "[ ] Two accounts watched the same topic for ten minutes each and logged twenty posts" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -138,8 +127,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>Two accounts watched the same topic for ten minutes each and logged twenty posts.</li><li>Repeated accounts, viewpoints, and emotions are marked.</li><li>The opposite view was searched, tags cleared, and feed changes observed.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-israel-film-archive-15" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-15-400.webp 640w, /assets/media/derived/photo-context-israel-film-archive-15-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-15-800.webp" alt="Licensed stock context photo related to Algorithm Feed: Why the Same Thing Again? (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -156,5 +143,6 @@ Read [Callback: Compare the Same Action](https://story.tvcn.org/en/article/casti
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Watch completion before watching the algorithm" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+
 <!-- SOURCES_END -->
 

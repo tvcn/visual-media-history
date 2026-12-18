@@ -36,6 +36,7 @@ last_verified: '2026-11-29'
 review_due: '2027-05-29'
 related: [context.literacy.source-check, context.literacy.sponsorship-disclosure, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <p>Sound film made dialogue central and tied the stage, recording gear and actor vocal training together. Cameras lost freedom because early microphones picked up machine noise; sound constrained the image before the image tamed sound.</p>
 <!-- DIAGRAM_START -->
@@ -72,9 +73,6 @@ Conclusion:Sound turned cinema from watching action to hearing people, and force
 
 <p><strong>Timeline</strong></p>
 <p>Three nodes only; each needs one "replaced" and one "added" line.</p><ul><li>1927: return to the text and name one old problem it replaced and one new limit it added.</li></ul><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -118,8 +116,6 @@ Failure contrast: If step 2 treats the word "sound" in the title as nonstop dial
 
 <a href="../../assets/templates/sound-era-record.en.md" download>Download the Sound Era: The Voice Arrived work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Check
 
 <ul><li>The Jazz Singer has only limited synchronized dialogue and song.</li><li>Remaining title-card passages are counted.</li><li>A specific microphone constraint on camera or blocking is named.</li><li>Apply the Sound Era: The Voice Arrived check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the Sound Era: The Voice Arrived exercise so another person can repeat it.</li></ul>
@@ -144,8 +140,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 </section>
 <!-- DEEP_DIVE_END -->
 
-
-
 <figure class="article-photo" data-media-id="photo-context-kaohsiung-film-archive-interior-2015" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-kaohsiung-film-archive-interior-2015-400.webp 640w, /assets/media/derived/photo-context-kaohsiung-film-archive-interior-2015-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-kaohsiung-film-archive-interior-2015-800.webp" alt="Licensed stock context photo related to Sound Era: The Voice Arrived (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Sound Era: The Voice Arrived. <span class="media-credit">Photo: Wpcpey · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -159,5 +153,6 @@ Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.o
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sound film did not add sound to silent film; it rewrote how films were shot" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+
 <!-- SOURCES_END -->
 

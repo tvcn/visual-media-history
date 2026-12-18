@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Personal data in footage: masking plates, door numbers and screens, Four kinds of personal data are masked by default in public cuts: plates, door numbers, screens and uninvolved bystander faces; anything without clear consent is cropped or blurred. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: 12 personal-data spots averaging 1.5 seconds in ten minutes. Recalc:
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Personal data in footage: masking plates, door numbers and screens step 1: Scan the footage: while viewing, mark frames with plates, door numbers drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Scan the footage: while viewing, mark frames with plates, door numbers, phone screens or clear bystander faces and write down timecodes." and note the date, conditions and observed result while running "Scan the footage: while viewing, mark frames with plates, door numbers, phone screens or clear bystander faces and write down timecodes.". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

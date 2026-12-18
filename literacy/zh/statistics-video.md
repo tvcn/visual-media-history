@@ -32,6 +32,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.streaming, context.history.technicolor, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>做数据视频，先把三件事写在画面上：时间范围、样本量、来源。轴从零开始还是截断，会改变观众对差距的判断；不说明，就等于误导。</p>
@@ -63,9 +64,6 @@ source_kind: sourced
 <p><strong>先看轴和样本，再看结论</strong></p>
 <p>动画不要制造不存在的趋势。两个时间点之间用直线连，观众会以为中间每天都一样；有缺口就画缺口。</p>
 
-<p><strong>今天怎么用</strong></p>
-<p>把这条历史放回一个今天的工作：做档案、修复、教学或短片时，先问它解决了什么，再问它今天还缺什么。</p><ul><li>找一条今天的同类作品，标出一个它继承的旧限制。</li><li>找一个它已经不再需要的条件，说明为什么。</li><li>写一句今天仍不能做的事。</li></ul>
-
 ## 适用条件
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
@@ -75,8 +73,6 @@ source_kind: sourced
 | 来源边界 | 文末来源块与原始链接 | 二手叙述只能当线索，不能当证据 |
 
 <p>图表不是装饰。不要为了好看换颜色、换比例、换 3D；每一处视觉选择都要能解释它对应哪个数据关系。</p>
-
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
 
 ## 怎么做
 
@@ -123,8 +119,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“图表不是装饰。不要为了好看换颜色、换比例、换 3D”，优先动作是“看纵轴是否从零开始，截断会放大差异。”，验证时看“[ ] 纵轴是否从零开始看过”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“纵轴是否从零开始看过”作为第一项，配合“看纵轴是否从零开始，截断会放大差异。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -136,8 +130,6 @@ source_kind: sourced
 - [ ] 来源边界与适用条件已写明
 
 <ul><li>纵轴是否从零开始看过。</li><li>分母、样本量和比较口径确认过。</li><li>自己重画过，数字对不上就标“无法核实”。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-2-400.webp 640w, /assets/media/derived/photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-2-800.webp" alt="数据视频：图表有没有骗人 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -155,5 +147,6 @@ source_kind: sourced
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「先看轴和样本，再看结论」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-26 访问。用于核对「来源边界」一节的术语/方法/规则（路透社信任原则，不是一般创作建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+
 <!-- SOURCES_END -->
 

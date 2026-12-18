@@ -26,6 +26,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：刷到强情绪标题或夸张缩略图时，需要在 60 秒内完成 3 步核查：缩略图来源、标题承诺和正文中是否有对应证据，避免被点击话术带走。</p>
@@ -71,8 +72,6 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“标题与缩略图证据核查中缩略图来自 2 年前旧闻”，优先动作是“裁掉了日期和角标”，验证时看“换回带日期的原图并标注旧闻”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“症状：反向图搜找不到；原因：图片是二次裁剪；修复：用原始页面截图再搜 1 次。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“缩略图有反向图搜记录和原图日期”作为第一项，配合“看缩略图：用反向图搜确认原图出处和拍摄时间，注意是否裁掉了关键背景或换了另一事件照片。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -98,8 +97,6 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 | 观测结果 | 缩略图有反向图搜记录和原图日期 |
 | 失效条件 | 症状：反向图搜找不到；原因：图片是二次裁剪；修复：用原始页面截图再搜 1 次。 |
 
-
-
 <figure class="article-photo" data-media-id="photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri-400.webp 640w, /assets/media/derived/photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri-800.webp" alt="标题与缩略图证据核查：3 步判断有没有夸大 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="898" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：标题与缩略图证据核查：3 步判断有没有夸大。 <span class="media-credit">摄影：Steve Knight from Halstead, United Kingdom · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -107,4 +104,6 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+
 <!-- SOURCES_END -->
+

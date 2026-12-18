@@ -38,6 +38,7 @@ depth: deep
 deep_minutes: 9
 related: [context.literacy.platform-rules, context.law.portrait-rights, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -59,8 +60,6 @@ Conclusion:In 1839 you sat still for dozens of seconds. In 1888 Kodak handed the
 1. 1. Giving the invention to one person. The 1839 announcement sits on different lines of work by Daguerre, Niépce and Talbot; one name turns technical competition into a hero story
 2. 2. Judging early processes by today's sharpness. Daguerreotype, calotype and wet plate each had material and exposure limits; modern pixel standards hide the real constraints
 3. 3. Listing dates without materials or circulation. A process works only through its sensitive material, exposure time, viewing method and reproduction cost; drop one and the timeline becomes an empty shell
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>1839: Make people believe the photograph</strong></p>
 Exposures ran for dozens of seconds; sitters used braces to stay still. A photograph was closer to a unique object than to today's infinite copy.
@@ -137,16 +136,12 @@ Conditions: In 1839 you sat still for dozens of seconds.
 
 <a href="../../assets/templates/photo-history-record.en.md" download>Download the From Daguerreotype to Phone: Five Turns in Photography work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="context-photo-history-deep-check">
   <img src="/images/diagrams/en/context-photo-history-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page only covers "From Daguerreotype to Phone: Five Turns in Photography"", with "Giving the invention to one person." as the first action and "[ ] From Daguerreotype to Phone: Five Turns in Photography" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -160,8 +155,6 @@ The typical failure on this page is "Photo history is told as a straight line, m
 - You can say what happened in 1839, 1888, 1925, 1975, and 2007.
 - You can explain why "photographs are evidence" was unstable from the start.
 - You know phones changed not only gear but publishing speed.
-
-
 
 <figure class="article-photo" data-media-id="photo-context-camera-and-film" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-camera-and-film-400.webp 640w, /assets/media/derived/photo-context-camera-and-film-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-camera-and-film-800.webp" alt="Licensed stock context photo related to From Daguerreotype to Phone: Five Turns in Photography (not a test of this page)" width="1280" height="768" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -181,5 +174,6 @@ Read [You Only Have a Phone](https://tvcn.org/en/article/method-phone-only/) ups
 - [S07] [Library of Congress: Daguerreotypes](https://www.loc.gov/pictures/collection/dag/background.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "1839: Make people believe the photograph" section against Library of Congress daguerreotype history, not a shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250808144835/https://www.loc.gov/pictures/collection/dag/background.html)
 - [S08] [The Met: Daguerre and the Invention of Photography](https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "1888: The camera leaves the studio" section against Met museum photography history, not current camera settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250221213129/https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm)
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "1925: A small camera that moves with people" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+
 <!-- SOURCES_END -->
 

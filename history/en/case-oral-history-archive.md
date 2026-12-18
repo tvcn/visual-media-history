@@ -36,6 +36,7 @@ related:
 - tools.deep.deep-one-light-kit
 source_kind: sourced
 translation_reviewed: '2026-12-17'
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 Six elders' oral histories must be recorded, consented and archived within five days while handling dialect and family privacy carefully. The field conditions are: recordings happen at home and sensitive family details must stay private. Available resources are about 17000 CNY, 5 schedule slots, 12 shots and 3 crew positions, with 90 minutes of audio, transcripts and a consent archive package as the final deliverable.
@@ -107,8 +108,6 @@ Recalculate: 12 shots, 5 checks, 3 positions, a at least 98 percent acceptance l
 
 <a href="../../assets/templates/case-oral-history-archive-record.en.md" download>Download the Community Oral History Capture and Archiving Review work record template (Markdown)</a>
 
-The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.
-
 <figure data-media-id="context-case-oral-history-archive-deep-check">
   <img src="/images/diagrams/en/case-oral-history-archive-check.svg" width="1280" height="720" alt="Community Oral History Capture and Archiving Review three-step check diagram">
   <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear speech, informed consent and word-level timecodes, and step 3 reaches alignment between interview timecodes and transcripts at at least 98 percent; if you see drift or a mismatch, stop and redo.</figcaption>
@@ -130,5 +129,5 @@ Further reading: <a href="https://story.tvcn.org/article/deep-scene-stitch/">Sce
 - [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)
 - [S105] [BAFTA: official site](https://www.bafta.org/). Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/
 
-Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.
 <!-- SOURCES_END -->
+

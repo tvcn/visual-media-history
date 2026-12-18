@@ -39,6 +39,7 @@ deep_minutes: 9
 related: [context.history.montage, context.law.music-license, formats.documentary.documentary-template]
 deep_minutes: 8
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -162,6 +163,7 @@ Download and duplicate the [media-literacy check record](../../../assets/templat
 <figcaption>Stock/documentary context photo, not a test of this page: Media Literacy: Five Questions for Any Video. <span class="media-credit">Photo: Coyau · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Media Literacy](https://tvcn.org/en/article/path-literacy/) upstream, [Tutorial Structure: One Problem, One Skill](https://formats.tvcn.org/en/article/tutorial-structure/) downstream and [Media literacy: literacy, sources, algorithms](https://context.tvcn.org/en/article/deep-media-literacy/) sideways.
 
@@ -170,4 +172,6 @@ Read [Media Literacy](https://tvcn.org/en/article/path-literacy/) upstream, [Tut
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-28. Used to check the literacy framework in "When to use it" and "How to do it" that separates sources, information and critical questions. It does not verify any video, account or event here and does not prescribe this fixed eight-step workflow. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — A 2026-11-28 retrieval attempt failed; the 2026-11-26 registry entry is retained and no same-day review is claimed. Used to check the emphasis on accuracy, context and editorial review in steps 6–8. It does not supply the emotional-timestamp method here or replace any platform's community rules. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-28. Used to check the independence, accuracy and freedom-from-bias principles behind the decision table and checklist. It cannot authenticate a source or guarantee complete facts after this process. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+
 <!-- SOURCES_END -->
+

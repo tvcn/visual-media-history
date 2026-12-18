@@ -32,6 +32,7 @@ deep_minutes: 9
 related: [context.history.dslr-video, context.history.edison-kinetoscope, formats.documentary.documentary]
 deep_minutes: 8
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>拍真实人物， consent 不只是签一张纸。要让他知道片子上线后谁会看到、可能带来什么麻烦、他能不能在剪辑前看片。没有能力承担后果的人，尤其要谨慎。</p>
@@ -63,9 +64,6 @@ source_kind: sourced
 <p><strong>先问“他能不能承担被看见的后果”</strong></p>
 <p>把“对观众好看”与“对拍摄对象安全”分开评估；两者冲突时，先保人。</p>
 
-<p><strong>今天怎么用</strong></p>
-<p>把这条历史放回一个今天的工作：做档案、修复、教学或短片时，先问它解决了什么，再问它今天还缺什么。</p><ul><li>找一条今天的同类作品，标出一个它继承的旧限制。</li><li>找一个它已经不再需要的条件，说明为什么。</li><li>写一句今天仍不能做的事。</li></ul>
-
 ## 适用条件
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
@@ -75,8 +73,6 @@ source_kind: sourced
 | 来源边界 | 文末来源块与原始链接 | 二手叙述只能当线索，不能当证据 |
 
 <p>真实不是把镜头贴到脸上。可以拒绝拍、可以停机、可以删掉已经拍到的素材；纪录片的力量不靠伤害换。</p>
-
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
 
 ## 怎么做
 
@@ -123,8 +119,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“真实不是把镜头贴到脸上”，优先动作是“用他能听懂的话说明片子上线后谁能看到。”，验证时看“[ ] 用对方能懂的话说明了发布范围和后果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“用对方能懂的话说明了发布范围和后果”作为第一项，配合“用他能听懂的话说明片子上线后谁能看到。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -136,10 +130,6 @@ source_kind: sourced
 - [ ] 来源边界与适用条件已写明
 
 <ul><li>用对方能懂的话说明了发布范围和后果。</li><li>退出机制是书面的，且随时可用。</li><li>能写出至少一项潜在伤害及应对，答案不清就不拍。</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-400.webp 640w, /assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-800.webp" alt="纪录片伦理：拍脆弱的人 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -161,5 +151,6 @@ source_kind: sourced
 
 - [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先问“他能不能承担被看见的后果”」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+
 <!-- SOURCES_END -->
 

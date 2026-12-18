@@ -37,6 +37,7 @@ deep_minutes: 9
 related: [context.literacy.sponsorship-disclosure, context.literacy.statistics-video, formats.documentary.documentary-template]
 deep_minutes: 8
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -230,6 +231,7 @@ This page covers provenance and specific factual checks for public material. It 
 <figcaption>Stock/documentary context photo, not a test of this page: Source Check: Who Posted It First?. <span class="media-credit">Photo: Fangel · CC BY 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/statistics-video/) sideways.
 
@@ -241,4 +243,6 @@ Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/d
 - [Google Search Help: Search with an image](https://support.google.com/websearch/answer/1325808?hl=en) — Accessed 2026-11-28. Supports image upload, drag-and-drop and image-URL reverse search. Results still require human checking.
 
 Source boundary: no unrelated statute or paper is used as a substitute for evidence. External references support evaluation and search methods only, not the fictional cases. Every project still needs its own original links, files, search logs and review record.
+
 <!-- SOURCES_END -->
+

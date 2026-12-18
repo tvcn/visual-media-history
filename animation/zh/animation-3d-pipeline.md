@@ -32,8 +32,8 @@ sources:
 - S-AN09
 related: [animation.history.principles, animation.history.history-cel-to-digital, animation.history.history-stop-motion-evolution]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-animation-3d-pipeline">
   <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
@@ -78,6 +78,5 @@ source_kind: sourced
 - [S-AN10] [ACM SIGGRAPH 官网](https://www.siggraph.org/) — 用于检索计算机图形与数字动画技术资料；不替代具体论文或软件文档。 2026-12-18 访问。
 - [S-AN09] [Walt Disney Animation Studios 官网](https://www.disneyanimation.com/) — 用于核对迪士尼动画长片与制作传统背景。 2026-12-18 访问。
 
-本页把可核史实、机构资料与编辑判断分开：年份、片名与主创以机构片库、影片片头与公开资料交叉核对；评价性段落属于 TVCN 编辑分析。具体版本、修复情况与版权状态仍应以片头字幕、发行方与现行法律为准。
 <!-- SOURCES_END -->
 

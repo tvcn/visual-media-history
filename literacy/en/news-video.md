@@ -33,6 +33,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.photography.photo-history, context.literacy.platform-rules, formats.news.news-breakdown]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>A news video is not a newspaper story with pictures. The first frame shows what is happening; the first line states time and place. Verification, context and impact come later; do not open with history.</p>
@@ -59,16 +60,8 @@ Conclusion:Separate scene, secondhand source, and verification; an unverified sc
 2. Find a second independent source, the original uploader, and the time and place
 3. Mark unverified images as unverified and do not attach a definite conclusion
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>Put "happening now" in the first frame</strong></p>
 <p>Source every fact: who confirmed it, which document, when. Write "unknown" when it is unknown; do not hide behind "it is reported."</p>
-
-<p><strong>Use it today</strong></p>
-<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -121,11 +114,7 @@ Conditions: Separate scene
 
 <a href="../../../assets/templates/news-video-record.en.md" download>Download the News Video: Scene, Secondhand Source, Verification work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Unverified information does not get a certain tone or sentimental music", with "Label which part is the reporter on scene and which is a user repost" as the first action and "[ ] Reporter footage and user reposts are labeled" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -139,10 +128,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>Reporter footage and user reposts are labeled.</li><li>A second independent source, original uploader, time, and place were sought.</li><li>Unverified images are marked unverified with no definite conclusion.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-archives-and-the-port" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archives-and-the-port-400.webp 640w, /assets/media/derived/photo-context-archives-and-the-port-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archives-and-the-port-800.webp" alt="Licensed stock context photo related to News Video: Scene, Secondhand Source, Verification (not a test of this page)" width="1280" height="990" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -164,5 +149,6 @@ Read [News Case: Verify Before You Roll](https://tvcn.org/en/article/case-news/)
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Put "happening now" in the first frame" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+
 <!-- SOURCES_END -->
 

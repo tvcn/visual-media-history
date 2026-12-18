@@ -36,6 +36,7 @@ sources:
 - S63
 related: [context.history.camera-obscura, context.literacy.clickbait, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DIAGRAM_START -->
 ## 图解
@@ -216,6 +217,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：动画史：从赛璐珞到 3D。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 把历史条件接到段落组织上，读 [场景序列：三场戏推一个变化](https://story.tvcn.org/article/scene-sequence/)。
 
@@ -226,4 +228,6 @@ source_kind: sourced
 - [S62] [Blender Manual](https://docs.blender.org/manual/en/latest/) — 2026-11-28 访问。用于核对当代软件中动画、关键帧、时间线与回放的技术入口；软件手册不提供历史年代证据。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 - [S63] [Toon Boom Documentation](https://docs.toonboom.com/) — 沿用 2026-11-26 来源登记，作为 2D 动画与制作管线的文档入口；本文未声称在当天完成全部文档复核。 · 无公开快照（2026-12-16 查询）
 - 时间线、证据分级和 48 帧练习是方法整理与演算，不是 TVCN 客户项目、动画实测、观众研究或文物检测；没有可申报的传播效果数据。
+
 <!-- SOURCES_END -->
+

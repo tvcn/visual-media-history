@@ -33,6 +33,7 @@ test_context: 复核环境：Windows 11 + Chrome；按公开影片、剧本与�
 known_failures: 已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。
 verified: 2026-11-22
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>暗箱证明图像可以先被投影、再被描绘或记录。它把“观看”变成一个可以被装置化的过程，为镜头、取景和后来的摄影提供了物理基础。</p>
@@ -82,8 +83,6 @@ source_kind: sourced
 | 现场条件 | 用鞋盒做暗箱：针孔 0.5 毫米，屏幕距孔 15 厘米，像会倒置；这就是暗箱的基本关系 | 别把暗箱当成“发明了摄影”；它只成像，不能定影 |
 | 来源边界 | 文末来源块与原始链接 | 二手叙述只能当线索，不能当证据 |
 
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
-
 ## 怎么做
 
 <p>用鞋盒做暗箱：针孔 0.5 毫米，屏幕距孔 15 厘米，像会倒置；这就是暗箱的基本关系。</p>
@@ -129,8 +128,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“直接背成像原理，没做过一个能投倒像的暗箱”，优先动作是“用鞋盒做暗箱：针孔 0.5 毫米，屏幕距孔 15 厘米。”，验证时看“[ ] 鞋盒暗箱能投出倒像”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“鞋盒暗箱能投出倒像，针孔约 0.5 毫米、屏距约 15 厘米”作为第一项，配合“用鞋盒做暗箱：针孔 0.5 毫米，屏幕距孔 15 厘米。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -142,8 +139,6 @@ source_kind: sourced
 - [ ] 来源边界与适用条件已写明
 
 <ul><li>鞋盒暗箱能投出倒像，针孔约 0.5 毫米、屏距约 15 厘米。</li><li>能量出倒像的大小，并说清它与孔距的关系。</li><li>针孔扩大后画面变亮但变糊，这个交换被记录。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-periodical-shelves-1983-84-7133891349" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-400.webp 640w, /assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-800.webp" alt="暗箱：图像先学会倒过来 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1025" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -158,5 +153,6 @@ source_kind: sourced
 ## 参考与延伸阅读
 
 - [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「暗箱不是“古代相机”，是投影几何」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+
 <!-- SOURCES_END -->
 

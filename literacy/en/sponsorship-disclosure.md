@@ -33,8 +33,8 @@ depth: deep
 deep_minutes: 9
 related: [context.literacy.statistics-video, context.history.streaming, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
-
 <p>Put a 3-second on-screen label, a spoken disclosure and a pinned comment before the first paid scene so the ad is visible before viewers scroll.</p>
 <!-- DEEP_DIVE_START -->
 <p>Disclose a commercial relationship before the viewer forms a purchase judgment, not in small print at the end. Say at the top "this film is supported by X," or keep an "ad" label on screen so they can keep watching with that knowledge.</p>
@@ -61,16 +61,8 @@ Conclusion:Disclose sponsorship before the recommendation, not in the last line 
 2. Add an on-screen label and repeat it in the first line of the description
 3. State whether the sponsor reviewed or changed the content; do not hide the interest
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>The audience must know who paid</strong></p>
 <p>Be specific: who paid, what they paid, and whether they have final approval. "Partnership" is not disclosure.</p>
-
-<p><strong>Use it today</strong></p>
-<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -123,11 +115,7 @@ Conditions: Disclose sponsorship before the recommendation
 
 <a href="../../../assets/templates/sponsorship-disclosure-record.en.md" download>Download the Sponsorship Disclosure: Make the Ad Visible work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Disclosure does not automatically destroy trust; hiding the relationship and being caught does", with "Say "this video is sponsored by X" in the first three seconds or the first line of voice-over" as the first action and "[ ] The first three seconds or first voice-over line discloses the sponsor" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -141,8 +129,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>The first three seconds or first voice-over line discloses the sponsor.</li><li>An on-screen label and the first description line repeat it.</li><li>It states whether the sponsor reviewed or changed the content.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-editing-department-of-faculty-of-dramatic-arts-in-be" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-400.webp 640w, /assets/media/derived/photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-800.webp" alt="Licensed stock context photo related to Sponsorship Disclosure: Make the Ad Visible (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -159,5 +145,6 @@ Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/them
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The audience must know who paid" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+
 <!-- SOURCES_END -->
 

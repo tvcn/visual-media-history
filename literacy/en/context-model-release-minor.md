@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for Minors on camera: five fields every guardian consent needs, A minor's consent needs five fields: content filmed, use and media, territory, term and withdrawal method, signed and dated by the guardian, with use staying inside those limits. Read it to run four steps and recompute one numeric example.</p>
@@ -76,8 +77,6 @@ Conditions: one 12-year-old on camera, two-year term, two platforms. Recalc: the
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "Minors on camera: five fields every guardian consent needs step 1: Verify the guardian: check proof of relationship, record the name and drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Verify the guardian: check proof of relationship, record the name and last four digits of the ID, and keep full ID numbers out of shared documents." and note the date, conditions and observed result while running "Verify the guardian: check proof of relationship, record the name and last four digits of the ID, and keep full ID numbers out of shared doc". If any of the three items does not match, return to step one and write down why.
@@ -99,4 +98,6 @@ The typical failure on this page is "Skipping the input and scope check in step 
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

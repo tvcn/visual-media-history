@@ -34,6 +34,7 @@ depth: deep
 deep_minutes: 9
 related: [context.law.location-release, context.history.lumiere, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -57,8 +58,6 @@ Conclusion:Cross-border projects stall on "invoices": a proforma invoice is not 
 4. Transfer fees are in the quote
 5. Exemption/zero-rating has evidence
 6. PE/visa/ATA assessed
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Scope</strong></p>
 <p>This page covers general billing/invoicing for China mainland producers serving cross-border film/ad projects; it is not tax or legal advice. Rates, exemption/zero-rating, withholding, and permanent establishment depend on facts; a CPA/tax adviser must review.</p>
@@ -88,8 +87,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 Entity and place of service are written
 
 ## Worked example
-
-Conditions: current China mainland statutes, platform rules and public cases; not legal advice.
 
 | Step | Operation | Observable result |
 |---|---|---|
@@ -123,16 +120,12 @@ Worked example: a 50000 yuan invoice with 6% tax adds 3000 yuan; withholding 10%
 
 <a href="../../assets/templates/invoice-tax-cross-border-record.en.md" download>Download the Cross-border Production Invoices and Tax: Contract, Invoice, Withholding work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="context-invoice-tax-cross-border-deep-check">
   <img src="/images/diagrams/en/context-invoice-tax-cross-border-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page covers general billing/invoicing for China mainland producers serving cross-border film/ad projects", with "Entity and place of service are written" as the first action and "[ ] Entity and place of service are written" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -149,10 +142,6 @@ The typical failure on this page is "Parties and service place are unclear so ta
 - [ ] Source boundary and conditions are written down
 
 <ul><li>Entity and place of service are written.</li><li>Invoice type/rate confirmed.</li><li>Tax inclusive/exclusive and withholding are written.</li><li>Transfer fees are in the quote.</li><li>Exemption/zero-rating has evidence.</li><li>PE/visa/ATA assessed.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-nitrate-film-restoration-18000576702" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-nitrate-film-restoration-18000576702-400.webp 640w, /assets/media/derived/photo-context-nitrate-film-restoration-18000576702-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-nitrate-film-restoration-18000576702-800.webp" alt="Licensed stock context photo related to Cross-border Production Invoices and Tax: Contract, Invoice, Withholding (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -171,5 +160,6 @@ Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en
 
 - [S38] [State Taxation Administration: Official Site](https://www.chinatax.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: ask tax before quoting" section against tax authority site, not a quote; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213084331/https://www.chinatax.gov.cn/)
 - [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

@@ -30,6 +30,7 @@ depth: deep
 deep_minutes: 9
 related: [context.law.documentary-ethics, context.history.dslr-video, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>数字影院把发行从洗印和运输胶片，变成加密文件和服务器密钥。影院的放映机、色彩标准和声道被统一到一套可复制的规格，胶片逐渐退出日常放映。</p>
@@ -79,8 +80,6 @@ source_kind: sourced
 | 现场条件 | DCI 2K 或 4K、P3 色域；数字放映没有胶片抖动，但有压缩和服务器密钥 | 别以为数字放映没有限制；密钥过期，场次直接放不出来 |
 | 来源边界 | 文末来源块与原始链接 | 二手叙述只能当线索，不能当证据 |
 
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
-
 ## 怎么做
 
 <p>DCI 2K 或 4K、P3 色域；数字放映没有胶片抖动，但有压缩和服务器密钥。</p>
@@ -125,8 +124,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“把“数字放映”当统一规格，2K/4K 和 P3 没分清”，优先动作是“查放映机是 DCI 2K 还是 4K。”，验证时看“[ ] 放映分辨率明确是 DCI 2K 或 4K”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“放映分辨率明确是 DCI 2K 或 4K”作为第一项，配合“查放映机是 DCI 2K 还是 4K。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -138,10 +135,6 @@ source_kind: sourced
 - [ ] 来源边界与适用条件已写明
 
 <ul><li>放映分辨率明确是 DCI 2K 或 4K。</li><li>P3 色域和密钥有效期都有记录。</li><li>能说出一个数字放映的新失败点，如密钥或压缩。</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-bangladesh-film-archive-theatre-lobby-2" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-400.webp 640w, /assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-800.webp" alt="数字影院：胶片退场 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -161,5 +154,6 @@ source_kind: sourced
 ## 参考与延伸阅读
 
 - [S13] [DCI：数字电影系统规范](https://www.dcimovies.com/dci-specification/) — 2026-11-26 访问。用于核对「数字电影不是“把胶片换成传感器”，是交付标准变了」一节的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
+
 <!-- SOURCES_END -->
 

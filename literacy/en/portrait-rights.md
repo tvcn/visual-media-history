@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [context.law.privacy-blur, context.viewing.screen-size, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -58,8 +59,6 @@ Conclusion:Consent to be filmed is not consent to be used commercially. Likeness
 4. AI synthesis is separately cleared
 5. Paid media/recut are separately ticked
 6. Release archived in project legal folder
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Scope</strong></p>
 <p>This page covers personality and location clearances for commercial shoots in China mainland; it is not legal advice. News/public interest, public figures, minors, and AI face swaps are more complex; have a lawyer review. The Civil Code personality rights chapter governs likeness; check the current text.</p>
@@ -89,8 +88,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 Likeness media/territory/term are written
 
 ## Worked example
-
-Conditions: current China mainland statutes, platform rules and public cases; not legal advice.
 
 | Step | Operation | Observable result |
 |---|---|---|
@@ -124,16 +121,12 @@ Worked example: a 2 years portrait licence for 4 channels at 800 yuan per channe
 
 <a href="../../assets/templates/portrait-rights-record.en.md" download>Download the Likeness, Location, and Minors: What a Release Must Say work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="context-portrait-rights-deep-check">
   <img src="/images/diagrams/en/context-portrait-rights-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page covers personality and location clearances for commercial shoots in China mainland", with "Likeness media/territory/term are written" as the first action and "[ ] Likeness media/territory/term are written" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -150,8 +143,6 @@ The typical failure on this page is "An identifiable person in a street intervie
 - [ ] Source boundary and conditions are written down
 
 <ul><li>Likeness media/territory/term are written.</li><li>Location is signed by owner/manager.</li><li>Minor has written guardian consent.</li><li>AI synthesis is separately cleared.</li><li>Paid media/recut are separately ticked.</li><li>Release archived in project legal folder.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-archives-library-information-center-alic-at-archives" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-400.webp 640w, /assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-800.webp" alt="Licensed stock context photo related to Likeness, Location, and Minors: What a Release Must Say (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -171,5 +162,6 @@ Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
 - [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Key terms: four releases" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: collect before rolling" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

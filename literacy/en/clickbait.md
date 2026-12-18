@@ -33,6 +33,7 @@ depth: deep
 deep_minutes: 9
 related: [context.law.contract-scope, context.rights.copyright, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>A usable hook is not "you will never guess," but "at 0:37 he turns the camera around." It promises a moment that exists so the viewer can find it.</p>
@@ -59,16 +60,8 @@ Conclusion:Clickbait promises a strong result and delivers a weak example; summa
 2. Check whether they describe the same thing and whether the evidence supports the promise
 3. If the title promises A and the body gives B, it is clickbait
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>A hook points to a real moment in the film</strong></p>
 <p>Write the payoff at the same time: which second, what happens. If no payoff can be written, it is still a click trap.</p>
-
-<p><strong>Use it today</strong></p>
-<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -121,11 +114,7 @@ Conditions: Clickbait promises a strong result and delivers a weak example;
 
 <a href="../../../assets/templates/clickbait-record.en.md" download>Download the Clickbait: What the Title Promises, What the Body Gives work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A hook may create suspense, not false facts.", with "Rewrite the title as a promise and the body as evidence" as the first action and "[ ] The title is rewritten as a promise and the body as evidence" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -139,8 +128,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>The title is rewritten as a promise and the body as evidence.</li><li>They describe the same thing and the evidence supports the promise.</li><li>You can name where the title promises A and the body gives B.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-eye-film-institute-netherlands-nitrate-film-decay-1" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-eye-film-institute-netherlands-nitrate-film-decay-1-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-eye-film-institute-netherlands-nitrate-film-decay-1-400.webp" alt="Licensed stock context photo related to Clickbait: What the Title Promises, What the Body Gives (not a test of this page)" width="640" height="468" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -157,5 +144,6 @@ Read [The Title Says Nothing](https://tvcn.org/en/article/method-title-boring/) 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A hook points to a real moment in the film" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+
 <!-- SOURCES_END -->
 

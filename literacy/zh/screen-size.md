@@ -37,6 +37,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.smartphone-video, context.history.sound-era, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -175,6 +176,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：屏幕尺寸与观看距离：先算，再定景别。 <span class="media-credit">摄影：Daryag · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
@@ -184,4 +186,6 @@ source_kind: sourced
 - [S76] [Creative Commons：CC 常见问题](https://creativecommons.org/faq/)。官方入口登记于 2026-12-16。用于核对核对商用、改编与署名边界；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+
 <!-- SOURCES_END -->
+

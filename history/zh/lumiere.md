@@ -31,6 +31,7 @@ depth: deep
 deep_minutes: 9
 related: [context.literacy.media-literacy, context.history.montage, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>卢米埃尔的“火车进站”把观众带进一个真实空间：镜头固定、景深完整、动作从远到近。它证明电影可以记录“正在发生的事”，而不只是舞台表演。</p>
@@ -83,8 +84,6 @@ source_kind: sourced
 | 现场条件 | 《火车进站》是固定机位、斜向纵深；观众害怕的是火车朝镜头来，不是 3D | 别把观众反应说成 3D；那是一列火车朝镜头开来 |
 | 来源边界 | 文末来源块与原始链接 | 二手叙述只能当线索，不能当证据 |
 
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
-
 ## 怎么做
 
 <p>《火车进站》是固定机位、斜向纵深；观众害怕的是火车朝镜头来，不是 3D。</p>
@@ -130,8 +129,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“把火车进站讲成 3D，忽略固定机位和纵深入场”，优先动作是“用固定机位，让火车斜向纵深驶来。”，验证时看“[ ] 镜头是固定机位，火车沿斜向纵深进入”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“镜头是固定机位，火车沿斜向纵深进入”作为第一项，配合“用固定机位，让火车斜向纵深驶来。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -143,8 +140,6 @@ source_kind: sourced
 - [ ] 来源边界与适用条件已写明
 
 <ul><li>镜头是固定机位，火车沿斜向纵深进入。</li><li>全片没有剪切，靠一个长镜头完成。</li><li>能说清恐惧来自朝向镜头的运动，而非立体技术。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv-400.webp 640w, /assets/media/derived/photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv-800.webp" alt="卢米埃尔：火车进站吓到观众 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="803" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -161,5 +156,6 @@ source_kind: sourced
 
 - [S09] [卢米埃尔研究院：电影机与博物馆](https://www.institut-lumiere.org/en/lumiere-museum) — 2026-11-26 访问。用于核对「卢米埃尔的价值不是“第一次放映”，是“把摄影机搬到街上”」一节的术语/方法/规则（卢米埃尔电影机史料，不是现代拍摄规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261029072932/https://www.institut-lumiere.org/en/lumiere-museum)
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+
 <!-- SOURCES_END -->
 

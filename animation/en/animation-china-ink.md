@@ -34,8 +34,8 @@ sources:
 - S-AN04
 related: [animation.history.china-sfm, animation.history.china-paper-puppet, animation.history.china-havoc-nezha]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-animation-china-ink">
   <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
@@ -69,7 +69,6 @@ Ink-wash animation was not made by placing a whole sheet of rice paper under the
 - [ ] Export foreground, character, background and mist as separate layers with alpha and a high-resolution master.
 - [ ] Before mobile release, check the lightest ink gradations on both bright and dark screens.
 
-
 ## Decision table
 
 | Approach | Best for | Main limit |
@@ -78,7 +77,6 @@ Ink-wash animation was not made by placing a whole sheet of rice paper under the
 | Digital ink simulation | Series shorts and ads | Easy to look like a filter; rework whitespace and ink texture |
 | Live action plus compositing | Low-budget experiments | Ink and actor interaction needs frame checks |
 
-
 ## A concrete example
 
 For example, *Where Is Mama* (1960) and *Three Monks* (1981) both used layered ink painting and frame-by-frame shooting, running about 15 and 20 minutes. To test a remake, shoot 1 short passage on 3 transparent layers at 24 fps, check whether ink edges stay stable, then decide whether to scale up.
@@ -86,11 +84,10 @@ For example, *Where Is Mama* (1960) and *Three Monks* (1981) both used layered i
 <!-- SOURCES_START -->
 ## Sources and further reading
 
-- [S-AN01] [上海美术电影制片厂官网：影片资料《小蝌蚪找妈妈》](https://ani-sh.com/anime-detail.html?id=32) — Used for the ink-animation status, source story and visual references of Baby Tadpoles Look for Their Mother. Accessed 18 December 2026.
+- [S-AN01] [中工网：奇迹背后，中国动画百年路的文化觉醒与突围](https://www.workercn.cn/c/2025-02-18/8458338.shtml) — Checks the early-1960s development of ink-wash animation and the Qi Baishi reference behind *Baby Tadpoles Look for Their Mother*; a secondary survey report. Accessed 18 December 2026.
 - [S-AN02] [央视网：童心回放《小蝌蚪找妈妈》节目页](https://www.cntv.cn/program/txhf/20051017/101805.shtml) — Used for the 1960 Shanghai Animation Film Studio release, colour ink technique and award information. Accessed 18 December 2026.
 - [S-AN03] [人民日报：从《小蝌蚪找妈妈》说中国水墨动画片](http://paper.people.com.cn/fcyym/pc/attachement/202602/06/71a588e4-6a17-4f3e-89f8-72dbd8d29e2f.pdf) — Used for the origin and technique of “China’s first ink-wash animation”; a retrospective feature. Accessed 18 December 2026.
 - [S-AN04] [上海美术电影制片厂官网](https://ani-sh.com/) — Used as an entry point to the Shanghai Animation Film Studio film library and institutional history; exact dates should be checked against credits and archive catalogues. Accessed 18 December 2026.
 
-This page separates verifiable facts, institutional materials and editorial judgement: dates, titles and credits are cross-checked across studio libraries, film credits and public materials; evaluative passages are TVCN analysis. Versions, restorations and rights status should still be checked against on-screen credits, distributors and current law.
 <!-- SOURCES_END -->
 

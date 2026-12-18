@@ -37,6 +37,7 @@ known_failures: 'Known failures: public case data is incomplete; platform specs 
   length limits change; re-verify per project.'
 verified: 2026-11-22
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>Accessible captions need contrast, placement off the subject and readable speed. White with a black edge or translucent box; no thin or low-contrast gray. Two lines max on mobile, timing at roughly 12–15 characters per second.</p>
@@ -63,16 +64,8 @@ Conclusion:Accessible captions tell Deaf viewers who speaks, what happens, and h
 2. Write key sounds as [door slam], [footsteps approaching]
 3. Keep under nine characters per second and mark tone in words
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>Captions must be readable before pretty</strong></p>
 <p>Describe important visual information in text, but do not cover the key action; move the block with the composition.</p>
-
-<p><strong>Use it today</strong></p>
-<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -91,8 +84,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>Accessible captions tell deaf viewers who speaks, what happens, and what tone; dialogue alone is not enough.</p><ol><li>Label speakers and name them when voices change.</li><li>Write key sounds as [door slam], [footsteps approaching].</li><li>Keep under nine characters per second and mark tone in words.</li></ol>
 
 ## Worked example
-
-Conditions: Windows 11 + Chrome; checked against public films, scripts and platform pages; not frame-by-frame testing.
 
 | Step | Operation | Observable result |
 |---|---|---|
@@ -125,11 +116,7 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 <a href="../../assets/templates/accessibility-caption-record.en.md" download>Download the Accessible Captions: Let People Who Cannot Hear Follow work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Auto captions do not go live unchecked.", with "Label speakers and name them when voices change." as the first action and "[ ] Speaker labels appear when voices change" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -143,10 +130,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>Speaker labels appear when voices change.</li><li>At least three key sounds are bracketed.</li><li>Rate stays under nine characters per second and tone is written.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-8-mm-kodak-safety-film-reel-01" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-01-400.webp 640w, /assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-01-800.webp" alt="Licensed stock context photo related to Accessible Captions: Let People Who Cannot Hear Follow (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -167,5 +150,6 @@ Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibili
 
 - [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Captions must be readable before pretty" section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
 - [S39] [W3C: WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against WCAG accessibility standard, not a platform review checklist; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215230119/https://www.w3.org/WAI/standards-guidelines/wcag/)
+
 <!-- SOURCES_END -->
 

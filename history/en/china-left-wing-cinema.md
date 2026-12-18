@@ -34,8 +34,8 @@ sources:
 - S-CH03
 related: [context.history.china.shanghai-silent, context.history.china.new-era-1949, context.history.china.documentary]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-china-left-wing-cinema">
   <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
@@ -81,6 +81,5 @@ For example, key left-wing films appeared in a 4-year run: The Goddess (1934), C
 - [S-CH02] [中国电影博物馆：本馆介绍与展陈资料](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film-history context; not a primary archive for a single film. Accessed 18 December 2026.
 - [S-CH03] [中国电影资料馆（中国电影艺术研究中心）](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the role of the national film archive and academic screenings; not a substitute for prints or period press. Accessed 18 December 2026.
 
-This page separates verifiable facts, museum context and editorial judgement: dates, people and attributions are checked across the institutional pages and surveys listed below; evaluative passages (such as “why it matters”) are TVCN analysis rather than primary evidence. Exact titles, release dates and surviving prints should still be checked against film credits, archive catalogues and period press.
 <!-- SOURCES_END -->
 

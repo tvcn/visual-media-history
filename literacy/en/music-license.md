@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.muybridge, context.literacy.news-video, formats.music-video.music-video-breakdown]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -58,8 +59,6 @@ Conclusion:"I bought the song" does not mean "I can use it commercially." Film p
 4. Adaptation/paid/overseas checked separately
 5. Credit matches contract
 6. License archived with delivery
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Scope</strong></p>
 <p>This page covers music clearance for commercial video in China mainland; it is not legal advice. Confirm by territory, platform, duration, and paid media; overseas distribution involves local collecting societies.</p>
@@ -86,8 +85,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 Use, media, territory, term are written
 
 ## Worked example
-
-Conditions: current China mainland statutes, platform rules and public cases; not legal advice.
 
 | Step | Operation | Observable result |
 |---|---|---|
@@ -121,16 +118,12 @@ Worked example: a 60 second track used in 3 videos for 12 months at 500 yuan per
 
 <a href="../../assets/templates/music-license-record.en.md" download>Download the Music Licensing: Sync, Performance, and Platform Libraries work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 <figure data-media-id="context-music-license-deep-check">
   <img src="/images/diagrams/en/context-music-license-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
   <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "This page covers music clearance for commercial video in China mainland", with "Use, media, territory, term are written" as the first action and "[ ] Music Licensing: Sync, Performance, and Platform Libraries" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -144,10 +137,6 @@ The typical failure on this page is "Only the recording was licensed and the fil
 <p>Title/version/ISRC; writer and composition holder; master holder; use (sync/ad/paid/overseas); media and territory; term; exclusive/non-exclusive; adaptation; credit; fee/payment; liability; license ID. Do not start without these.</p>
 
 <ul><li>Use, media, territory, term are written.</li><li>Composition and master cleared separately.</li><li>Platform library scope is confirmed.</li><li>Adaptation/paid/overseas checked separately.</li><li>Credit matches contract.</li><li>License archived with delivery.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-film-reel-le-gendarme-et-les-gendarmettes" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-400.webp 640w, /assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-800.webp" alt="Licensed stock context photo related to Music Licensing: Sync, Performance, and Platform Libraries (not a test of this page)" width="1280" height="878" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -167,5 +156,6 @@ Read [Performance direction: rehearsal, notes, scale](https://story.tvcn.org/en/
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
 - [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Key terms: four rights" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 - [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: from track selection to archive" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+
 <!-- SOURCES_END -->
 

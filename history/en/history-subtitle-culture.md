@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: for readers wondering why automatic captions still need human review, compare production method and proofreading responsibility across cinema titles, TV closed captions and online automatic captions.</p>
@@ -72,8 +73,6 @@ Conditions: 60-second clip, 4 characters per second, 24fps, 2 proofing passes. R
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In the subtitle technology example a 60-second clip carries 300 characters", with "Above the 4-per-second ceiling" as the first action and "Cut to 240 or fewer and rebreak lines" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Symptom: Caption spills past 2 lines; Cause: One sentence was not broken; Fix: Split into 2 lines within 4 characters per second.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Three eras ordered and compared on production and proofreading" and note the date, conditions and observed result while running "Cinema hand-lettered era: titles burned into film, so changing one line meant remaking the section and checks were manual reads.". If any of the three items does not match, return to step one and write down why.
@@ -99,10 +98,6 @@ The typical failure on this page is "Symptom: Caption spills past 2 lines; Cause
 | Observed result | Three eras ordered and compared on production and proofreading |
 | Failure condition | Symptom: Caption spills past 2 lines; Cause: One sentence was not broken; Fix: Split into 2 lines within 4 characters per second. |
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-context-interior-of-the-national-museum-of-indian-cinema-bom" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-interior-of-the-national-museum-of-indian-cinema-bom-400.webp 640w, /assets/media/derived/photo-context-interior-of-the-national-museum-of-indian-cinema-bom-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-interior-of-the-national-museum-of-indian-cinema-bom-800.webp" alt="Licensed stock context photo related to Subtitle technology evolution: from cinema titles to automatic captions (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Subtitle technology evolution: from cinema titles to automatic captions. <span class="media-credit">Photo: Khushi Vaishya · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -115,4 +110,6 @@ The typical failure on this page is "Symptom: Caption spills past 2 lines; Cause
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

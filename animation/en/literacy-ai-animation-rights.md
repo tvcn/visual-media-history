@@ -27,6 +27,7 @@ source_kind: experience
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task: before delivering a 15-second commercial short made with AI animation, a team must check three layers of evidence: input asset rights, tool terms for commercial use and whether output too closely resembles an existing character.</p>
@@ -72,8 +73,6 @@ Conditions: 15 seconds, 24fps, 3 evidence layers, 1 reverse search. Recalc: 15 s
 
 ## Deep read: limits and re-check
 
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
-
 The first decision-table row describes "In the AI animation rights check the terms screenshot is missing", with "Team only remembers commercial use is allowed" as the first action and "Reopen the terms and save a dated screenshot" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
 The typical failure on this page is "Symptom: Terms screenshot has no date; Cause: Date was not marked when saved; Fix: Retake with system date and name the reviewer.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Input list is complete with source and rights scope per item" and note the date, conditions and observed result while running "List every input asset with source, rights scope and whether it contains faces or existing characters; replace anything lacking rights.". If any of the three items does not match, return to step one and write down why.
@@ -99,8 +98,6 @@ The typical failure on this page is "Symptom: Terms screenshot has no date; Caus
 | Observed result | Input list is complete with source and rights scope per item |
 | Failure condition | Symptom: Terms screenshot has no date; Cause: Date was not marked when saved; Fix: Retake with system date and name the reviewer. |
 
-
-
 <figure class="article-photo" data-media-id="photo-animation-fuji-television-wangan-studio-telecom-center-2022121" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-fuji-television-wangan-studio-telecom-center-2022121-400.webp 640w, /assets/media/derived/photo-animation-fuji-television-wangan-studio-telecom-center-2022121-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-fuji-television-wangan-studio-telecom-center-2022121-800.webp" alt="Licensed stock context photo related to AI animation style and rights boundaries: 3 evidence layers before delivery (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: AI animation style and rights boundaries: 3 evidence layers before delivery. <span class="media-credit">Photo: Wikimedia Commons contributor · CC0-1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -108,4 +105,6 @@ The typical failure on this page is "Symptom: Terms screenshot has no date; Caus
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+
 <!-- SOURCES_END -->
+

@@ -32,6 +32,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.vfx-history, context.history.video-tape, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>特艺彩色把颜色变成可销售的奇观：红裙、蓝天、肤色都能成为海报卖点。它依赖分色底片和复杂洗印，成本高，却让“彩色”从技术实验变成主流叙事工具。</p>
@@ -81,8 +82,6 @@ source_kind: sourced
 | 现场条件 | 早期特艺彩色用分光棱镜同时拍三色；看红色衣服和肤色，颜色被当成奇观 | 别把特艺彩色当成“真实还原”；它的红是设计过的 |
 | 来源边界 | 文末来源块与原始链接 | 二手叙述只能当线索，不能当证据 |
 
-<p>这是解释，不是原始档案；关键年份、人物和法律条文回到 <a href="../../about/">SOURCES.md</a> 的原始链接复核。二手叙述只能当线索，不能当证据。</p>
-
 ## 怎么做
 
 <p>早期特艺彩色用分光棱镜同时拍三色；看红色衣服和肤色，颜色被当成奇观。</p>
@@ -128,8 +127,6 @@ source_kind: sourced
 
 ## 深读：边界条件与复核
 
-把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
-
 决策表第一行给的情形是“把特艺七彩当现代调色，忽略三色分光流程”，优先动作是“看分光棱镜如何同时记录三色。”，验证时看“[ ] 能说出三色分光同时记录的流程”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
 
 本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“能说出三色分光同时记录的流程”作为第一项，配合“看分光棱镜如何同时记录三色。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
@@ -141,8 +138,6 @@ source_kind: sourced
 - [ ] 来源边界与适用条件已写明
 
 <ul><li>能说出三色分光同时记录的流程。</li><li>红色衣服和肤色被分别取样对比。</li><li>能判断该片把颜色当奇观还是当真实，并举一个镜头。</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-1-tokyo-shaking-filmmaking-2020" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-1-tokyo-shaking-filmmaking-2020-400.webp 640w, /assets/media/derived/photo-context-1-tokyo-shaking-filmmaking-2020-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-1-tokyo-shaking-filmmaking-2020-800.webp" alt="特艺彩色：颜色变成卖点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -160,5 +155,6 @@ source_kind: sourced
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「不要误用」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「特艺彩色不是“滤镜”，是三卷胶片的分光」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+
 <!-- SOURCES_END -->
 

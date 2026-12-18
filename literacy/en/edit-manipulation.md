@@ -33,6 +33,7 @@ depth: deep
 deep_minutes: 9
 related: [context.law.insurance-equipment, context.law.invoice-tax-cross-border, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <p>Look for three cuts first: picture jump, sound break, lip mismatch. Watch two seconds before and after each and ask what is missing.</p>
@@ -59,16 +60,8 @@ Conclusion:Editing manipulation often removes one sentence; cut the premise and 
 2. Mark the removed premise, the opposing view, and the time gap
 3. Ask whether the conclusion changes without that line; if it does, it is manipulation
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>Find the cuts, then ask what was removed</strong></p>
 <p>Then check speed: stretched audio waveform, unnatural motion, looping ambience. Editing can create cause and remove it.</p>
-
-<p><strong>Use it today</strong></p>
-<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -121,11 +114,7 @@ Conditions: Editing manipulation often removes one sentence;
 
 <a href="../../../assets/templates/edit-manipulation-record.en.md" download>Download the Edit Manipulation: Which Sentence Was Cut? work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "A cut is not automatically deception.", with "Find the unedited footage or full interview and watch ten seconds on each side" as the first action and "[ ] The unedited footage or full interview was found and ten seconds on each side watched" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -139,10 +128,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>The unedited footage or full interview was found and ten seconds on each side watched.</li><li>The removed premise, opposing view, and time gap are marked.</li><li>You can say whether the conclusion changes without that line.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp-400.webp 640w, /assets/media/derived/photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp-800.webp" alt="Licensed stock context photo related to Edit Manipulation: Which Sentence Was Cut? (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -164,5 +149,6 @@ Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/a
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the cuts, then ask what was removed" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+
 <!-- SOURCES_END -->
 

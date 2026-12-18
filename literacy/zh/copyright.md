@@ -40,6 +40,7 @@ deep_minutes: 9
 related: [context.law.data-security, context.deep.deep-ai-regulation, formats.documentary.documentary-template]
 deep_minutes: 9
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -244,6 +245,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：版权核查：把地区、期限和证据写进发布决定。 <span class="media-credit">摄影：Roger Davies · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [群戏：让每个人都有事做](https://story.tvcn.org/article/ensemble-scene/)，下游读 [品牌片模板：主张、证据、落点](https://formats.tvcn.org/article/brand-film-template/)，横向读 [档案伦理：修复、删改与署名](https://context.tvcn.org/article/deep-archive-ethics/)。
 
@@ -253,4 +255,6 @@ source_kind: sourced
 - [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。用于核对个人信息处理、敏感信息与告知同意的法律文本；该法于2021年11月1日施行，但它不是内容版权许可。 · 无公开快照（2026-12-16 查询）
 - [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。用于核对肖像、隐私、合同和场地相关权利的法律文本；该法于2021年1月1日施行，具体争议仍须结合事实判断。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 - 本页的核查顺序、表格和45秒示例是制作工作模型，不是律师意见或TVCN客户复盘；没有真实授权、客户、投诉或检测数据。
+
 <!-- SOURCES_END -->
+

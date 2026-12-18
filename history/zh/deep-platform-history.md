@@ -32,6 +32,7 @@ source_kind: sourced
 sources:
 - S10
 - S14
+content_type: historical-analysis
 ---
 <p>同一条 3 分钟片子，放在电视频道、视频网站和推荐流里，开头应该不一样。不是观众变了，是入口变了：频道靠节目单，网站靠搜索和列表，推荐流靠前三秒。平台史不是界面史，是观看条件的历史。</p>
 <!-- DIAGRAM_START -->
@@ -132,6 +133,7 @@ sources:
 <figcaption>图库/纪实示意，不是本页实测：平台史：从频道到推荐流。 <span class="media-credit">摄影：Carole Raddato from FRANKFURT, Germany · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 要知道分发变化怎样改写结构，读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)。
 
@@ -139,4 +141,6 @@ sources:
 
 - [S10] [BFI：BFI](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S14] [YouTube 社区准则：YouTube 社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+
 <!-- SOURCES_END -->
+

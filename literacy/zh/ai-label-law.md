@@ -35,6 +35,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.ai-video-history, context.literacy.algorithm-feed, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -173,6 +174,7 @@ source_kind: sourced
 <figcaption>图库/纪实示意，不是本页实测：AI 内容标识：技术标识、平台披露与地区法律。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 上游读 [平台不过审](https://tvcn.org/article/method-platform-reject/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/)。
 
@@ -181,4 +183,6 @@ source_kind: sourced
 - [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-28 访问。用于核对“适用条件”和“怎么做”第 2–3 步中中国大陆生成式 AI 服务提供者与内容责任的角色背景；它不提供本页全部显式/隐式标识细节，不适用于欧盟，也不判断本项目是否需备案。 · [存档快照](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
 - [S05] [欧盟委员会：AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — 2026-11-28 访问。用于核对“地区与时间必须写进记录”的欧盟分支，即第 50 条透明度、合成内容可识别性与可见披露的官方入口，以及官方页所述 2026-08-02 适用日期；它不替代正式法律文本、角色/例外分析，也不证明中国或其他地区有同样义务。 · [存档快照](https://web.archive.org/web/20261214224343/https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
 - [S85] [国家网信办等：《人工智能生成合成内容标识办法》](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm) — 2026-11-28 访问。用于核对“三层标识”的中国大陆术语、“地区与时间”的 2025-09-01 施行日，以及“怎么做”第 5–8 步对应的服务提供者、用户声明、传播平台和禁止恶意移除标识条款；它不决定每个项目是否适用，不提供平台界面操作，也不构成法律意见。 · 无公开快照（2026-12-16 查询）
+
 <!-- SOURCES_END -->
+

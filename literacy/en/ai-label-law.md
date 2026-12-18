@@ -36,6 +36,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.ai-video-history, context.literacy.algorithm-feed, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -174,6 +175,7 @@ Download and duplicate the [AI label and regional review record](../../../assets
 <figcaption>Stock/documentary context photo, not a test of this page: AI Content Labels: Technical Marks, Platform Disclosure and Regional Law. <span class="media-credit">Photo: Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
+
 <!-- SOURCES_START -->
 Read [The Platform Rejected It](https://tvcn.org/en/article/method-platform-reject/) upstream, [Master delivery: master, QC, platform](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) sideways.
 
@@ -182,4 +184,6 @@ Read [The Platform Rejected It](https://tvcn.org/en/article/method-platform-reje
 - [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-28. Used to check the China mainland provider and content-responsibility background in "When to use it" and steps 2–3. It does not supply all explicit/implicit label detail here, does not apply to the EU and does not determine whether this project requires filing. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
 - [S05] [European Commission: AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — Accessed 2026-11-28. Used to check the EU branch in "Record region and date": the official entry for Article 50 transparency, identifiability of synthetic content and visible disclosure, including the page's stated 2026-08-02 application date. It does not replace statutory text or role/exception analysis and does not establish duties in China or elsewhere. · [Archived snapshot](https://web.archive.org/web/20261214224343/https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
 - [S85] [CAC and partner authorities: Measures for Labeling AI-Generated and Synthetic Content](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm) — Accessed 2026-11-28. Used to check China mainland explicit/implicit terminology in "Three label layers," the 2025-09-01 effective date and the provider, user-declaration, dissemination-platform and malicious-removal provisions behind steps 5–8. It does not decide project applicability, provide platform-interface instructions or constitute legal advice. · No public snapshot (checked 2026-12-16)
+
 <!-- SOURCES_END -->
+

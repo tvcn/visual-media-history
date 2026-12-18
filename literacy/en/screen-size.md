@@ -37,6 +37,7 @@ depth: deep
 deep_minutes: 9
 related: [context.history.smartphone-video, context.history.sound-era, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: media-literacy
 ---
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -163,8 +164,6 @@ Download and duplicate the [screen-size and UI crop worksheet](../../../assets/t
 
 Experience page. An AI-assisted desk review of the page Screen Size and Viewing Distance: Calculate Before Framing checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
-
-
 <figure class="article-photo" data-media-id="photo-context-lrt-tv-studios" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-lrt-tv-studios-400.webp 640w, /assets/media/derived/photo-context-lrt-tv-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-lrt-tv-studios-800.webp" alt="Licensed stock context photo related to Screen Size and Viewing Distance: Calculate Before Framing (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Screen Size and Viewing Distance: Calculate Before Framing. <span class="media-credit">Photo: Erwin Verbruggen · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -183,5 +182,5 @@ Experience page. An AI-assisted desk review of the page Screen Size and Viewing 
 - [S79] [UNESCO: Media and Information Literacy](https://www.unesco.org/en/media-information-literacy). Official entry registered on 2026-12-16. Checks Checks media literacy framework and verification; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
 - [S76] [Creative Commons: Creative Commons FAQ](https://creativecommons.org/faq/). Official entry registered on 2026-12-16. Checks Checks commercial use, adaptation and attribution limits; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
-Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
+

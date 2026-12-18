@@ -33,6 +33,7 @@ depth: deep
 deep_minutes: 9
 related: [context.literacy.news-video, context.history.photography.photo-history, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>Muybridge used multiple cameras in sequence to break a galloping horse into comparable instants. For the first time motion could be inspected frame by frame, feeding later cinema, animation and motion study.</p>
@@ -59,16 +60,11 @@ Conclusion:Muybridge lined up cameras to split a horse's gait and showed a momen
 2. Put a grid behind the subject to compare positions frame by frame
 3. View the 24 frames in order, not as one continuous camera
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>How to use it now</strong></p>
 <ul><li>For animation or motion reference, shoot or find frame-by-frame reference; do not invent a cycle by feel.</li><li>When breaking down an action, mark contact, lift-off and weight transfer before choosing frame counts.</li><li>When studying early images, remember it was scientific observation, not narrative cinema.</li></ul>
 
 <p><strong>Do not misread</strong></p>
 <p>Do not treat frame-by-frame reference as a style filter. Its value is believable motion, not an aged look.</p>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -119,11 +115,7 @@ Conditions: Muybridge lined up cameras to split a horse's gait and showed a mome
 
 <a href="../../../assets/templates/muybridge-record.en.md" download>Download the Muybridge: The Second a Horse Ran work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not treat frame-by-frame reference as a style filter.", with "Place 24 cameras along the track, each firing once." as the first action and "[ ] Twenty-four cameras line the track and each fires once" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -137,10 +129,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>Twenty-four cameras line the track and each fires once.</li><li>The background grid aligns leg positions frame by frame.</li><li>Sequential playback identifies when all four hooves leave the ground.</li></ul>
-
-
-
-
 
 <figure class="article-photo" data-media-id="photo-context-upplandsmuseet-september-2012" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-upplandsmuseet-september-2012-400.webp 640w, /assets/media/derived/photo-context-upplandsmuseet-september-2012-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-upplandsmuseet-september-2012-800.webp" alt="Licensed stock context photo related to Muybridge: The Second a Horse Ran (not a test of this page)" width="1280" height="1024" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -162,5 +150,6 @@ Read [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Continuous motion broken into frames" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+
 <!-- SOURCES_END -->
 

@@ -34,8 +34,8 @@ sources:
 - S-CH08
 related: [context.history.china.shanghai-silent, context.history.lumiere, context.history.edison-kinetoscope]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-china-cinema-1905">
   <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
@@ -81,6 +81,5 @@ For example, Dingjunshan (1905) was a single-camera recording of a Peking opera 
 - [S-CH02] [中国电影博物馆：本馆介绍与展陈资料](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film-history context; not a primary archive for a single film. Accessed 18 December 2026.
 - [S-CH08] [中国新闻发布：中国电影 120 年——本土发展与国际传播协同共进](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — Used for periodisation, industry and representative works since 1905; a survey article rather than a primary archive. Accessed 18 December 2026.
 
-This page separates verifiable facts, museum context and editorial judgement: dates, people and attributions are checked across the institutional pages and surveys listed below; evaluative passages (such as “why it matters”) are TVCN analysis rather than primary evidence. Exact titles, release dates and surviving prints should still be checked against film credits, archive catalogues and period press.
 <!-- SOURCES_END -->
 

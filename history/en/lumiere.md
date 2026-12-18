@@ -32,6 +32,7 @@ depth: deep
 deep_minutes: 9
 related: [context.literacy.media-literacy, context.history.montage, formats.documentary.documentary-template]
 source_kind: sourced
+content_type: historical-analysis
 ---
 <!-- DEEP_DIVE_START -->
 <p>The Lumière train film brought the audience into a real space: fixed camera, full depth, movement from far to near. It proved cinema could record something happening, not only a stage performance.</p>
@@ -58,8 +59,6 @@ Conclusion:The Lumière brothers projected a train arriving, and the audience fl
 2. Do not cut; hold one long take
 3. Note that the fear comes from motion toward the lens, not 3D
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
 <p><strong>How to use it now</strong></p>
 <ul><li>For a real location, find the camera position where action happens naturally before designing complex movement.</li><li>For a documentary opening, establish space with one complete action, then cut to detail.</li><li>When studying early cinema, note how the fixed frame and deep staging create tension, not only the "audience panicked" legend.</li></ul>
 
@@ -75,9 +74,6 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 <p><strong>Timeline</strong></p>
 <p>Three nodes only; each needs one "replaced" and one "added" line.</p><ul><li>1895: return to the text and name one old problem it replaced and one new limit it added.</li></ul><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
-
-<p><strong>Source boundary</strong></p>
-<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -128,11 +124,7 @@ Conditions: The Lumière brothers projected a train arriving
 
 <a href="../../../assets/templates/lumiere-record.en.md" download>Download the Lumière: The Train That Made People Flinch work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
 ## Deep read: limits and re-check
-
-Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
 
 The first decision-table row describes "Do not treat a fixed camera as laziness.", with "Lock the camera and let the train approach on a diagonal into depth" as the first action and "[ ] The camera is locked and the train enters on a diagonal into depth" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
 
@@ -146,8 +138,6 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 - [ ] Source boundary and conditions are written down
 
 <ul><li>The camera is locked and the train enters on a diagonal into depth.</li><li>No cut occurs; one long take carries the shot.</li><li>The fear comes from motion toward the lens, not stereoscopy.</li></ul>
-
-
 
 <figure class="article-photo" data-media-id="photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv-400.webp 640w, /assets/media/derived/photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv-800.webp" alt="Licensed stock context photo related to Lumière: The Train That Made People Flinch (not a test of this page)" width="1280" height="803" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -163,5 +153,6 @@ Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.
 
 - [S09] [Institut Lumière: Cinematograph and Museum](https://www.institut-lumiere.org/en/lumiere-museum) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The Lumières' value is not "the first screening" but taking the camera into the street" section against Lumière cinematograph history, not modern shooting rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261029072932/https://www.institut-lumiere.org/en/lumiere-museum)
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+
 <!-- SOURCES_END -->
 

@@ -33,8 +33,8 @@ sources:
 - S-AN04
 related: [animation.history.china-sfm, animation.history.china-paper-puppet, animation.history.china-havoc-nezha]
 source_kind: sourced
+content_type: historical-analysis
 ---
-
 <figure class="article-diagram" data-media-id="reading-path-animation-china-ink">
   <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
@@ -68,7 +68,6 @@ source_kind: sourced
 - [ ] 把前景、角色、背景和雾气分层输出，保留透明通道与高分辨率母版。
 - [ ] 发布到手机端前，在亮屏与暗屏各看一遍最浅的墨色层次是否还在。
 
-
 ## 决策表
 
 | 方案 | 适合场景 | 主要限制 |
@@ -77,7 +76,6 @@ source_kind: sourced
 | 数字仿水墨 | 系列短片、广告 | 容易变成滤镜，需重做留白与墨韵 |
 | 实拍加合成 | 低预算实验片 | 墨色与人物互动需逐帧核对 |
 
-
 ## 一个具体例子
 
 例如：1960 年《小蝌蚪找妈妈》与 1981 年《三个和尚》都采用分层水墨与逐格拍摄，片长分别约 15 分钟与 20 分钟。复刻时先用 3 层透明片各拍 1 个段落测试，核对墨色在 24 帧/秒下是否稳定，再决定是否批量制作。
@@ -85,11 +83,10 @@ source_kind: sourced
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S-AN01] [上海美术电影制片厂官网：影片资料《小蝌蚪找妈妈》](https://ani-sh.com/anime-detail.html?id=32) — 用于核对《小蝌蚪找妈妈》的水墨动画身份、改编来源与美术取法。 2026-12-18 访问。
+- [S-AN01] [中工网：奇迹背后，中国动画百年路的文化觉醒与突围](https://www.workercn.cn/c/2025-02-18/8458338.shtml) — 用于核对《小蝌蚪找妈妈》与 1960 年代初水墨动画研制、齐白石造型蓝本等背景；属综述报道。 2026-12-18 访问。
 - [S-AN02] [央视网：童心回放《小蝌蚪找妈妈》节目页](https://www.cntv.cn/program/txhf/20051017/101805.shtml) — 用于核对 1960 年上海美术电影制片厂出品、彩色水墨及获奖信息。 2026-12-18 访问。
 - [S-AN03] [人民日报：从《小蝌蚪找妈妈》说中国水墨动画片](http://paper.people.com.cn/fcyym/pc/attachement/202602/06/71a588e4-6a17-4f3e-89f8-72dbd8d29e2f.pdf) — 用于核对“中国第一部水墨动画片”的创作缘起与工艺背景；属回顾报道。 2026-12-18 访问。
 - [S-AN04] [上海美术电影制片厂官网](https://ani-sh.com/) — 用于核对美影厂作品库与机构沿革入口；具体年份以影片片头与资料馆目录为准。 2026-12-18 访问。
 
-本页把可核史实、机构资料与编辑判断分开：年份、片名与主创以机构片库、影片片头与公开资料交叉核对；评价性段落属于 TVCN 编辑分析。具体版本、修复情况与版权状态仍应以片头字幕、发行方与现行法律为准。
 <!-- SOURCES_END -->
 
