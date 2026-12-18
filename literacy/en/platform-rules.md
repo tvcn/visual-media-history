@@ -39,6 +39,8 @@ known_failures: 'Known failures: public case data is incomplete; platform specs 
 verified: 2026-11-22
 source_kind: sourced
 ---
+
+<p>Before uploading, check platform rules on child safety, paid promotion and graphic content; a single strike can cut reach for 30 days.</p>
 <!-- DEEP_DIVE_START -->
 <p>Platform rules are not mystical algorithms. Start with four hard lines: whether image and title mislead, whether music and footage are licensed, whether the category is allowed, and whether minors are being exploited. Each line has text in the community guidelines.</p>
 <!-- DIAGRAM_START -->

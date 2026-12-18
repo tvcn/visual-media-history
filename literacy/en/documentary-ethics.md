@@ -34,6 +34,8 @@ related: [context.history.dslr-video, context.history.edison-kinetoscope, format
 deep_minutes: 8
 source_kind: sourced
 ---
+
+<p>Before filming an interview with a vulnerable contributor, get written consent, agree on how the footage will be edited, and show a 30-second clip before broadcast.</p>
 <!-- DEEP_DIVE_START -->
 <p>Consent with a real person is not a signature. They need to know who will see the film, what trouble it may bring, and whether they can watch it before the cut. Be extra careful with people who cannot carry the consequences.</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,8 @@ deep_minutes: 9
 related: [context.history.vfx-history, context.history.video-tape, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+
+<p>Technicolor three-strip camera split light into red, green and blue negatives; the 1935 feature Becky Sharp was the first film released in the process.</p>
 <!-- DEEP_DIVE_START -->
 <p>Technicolor turned color into a marketable spectacle: a red dress, a blue sky and skin tone could sell a poster. It depended on separation negatives and complex printing; expensive, but it moved color from experiment to mainstream storytelling.</p>
 <!-- DIAGRAM_START -->

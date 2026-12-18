@@ -8,6 +8,11 @@
 - 主站入口：<https://tvcn.org/>
 - 姊妹内容仓：[视频制作开放课程](https://github.com/tvcn/video-production-course) · [免费可商用视频资源](https://github.com/tvcn/free-video-resources)
 
+
+<figure class="article-diagram" data-media-id="reading-path-README">
+  <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
+</figure>
+
 ## 目录结构
 
 ```text

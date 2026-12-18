@@ -34,6 +34,8 @@ deep_minutes: 9
 related: [context.literacy.statistics-video, context.history.streaming, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+
+<p>Put a 3-second on-screen label, a spoken disclosure and a pinned comment before the first paid scene so the ad is visible before viewers scroll.</p>
 <!-- DEEP_DIVE_START -->
 <p>Disclose a commercial relationship before the viewer forms a purchase judgment, not in small print at the end. Say at the top "this film is supported by X," or keep an "ad" label on screen so they can keep watching with that knowledge.</p>
 <!-- DIAGRAM_START -->

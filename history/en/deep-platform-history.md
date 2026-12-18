@@ -33,6 +33,8 @@ sources:
 - S10
 - S14
 ---
+
+<p>Compare a 1990s television schedule with a 2020s recommendation feed: record how many slots the broadcaster fixed and how many a viewer click now orders.</p>
 <p>The same three-minute film should open differently on a TV channel, a video site and a feed. The audience did not change; the entry did. A channel relies on a schedule, a site on search and lists, a feed on the first three seconds. Platform history is not interface history; it is the history of viewing conditions.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
