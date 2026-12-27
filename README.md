@@ -12,9 +12,9 @@
 
 ```text
 visual-media-history/
-├─ history/{zh,en}/       影像史长廊（148 篇 / 74 对）
+├─ history/{zh,en}/       影像史长廊（142 篇 / 71 对）
 ├─ animation/{zh,en}/     动画史话（32 篇 / 16 对）
-├─ literacy/{zh,en}/      素养与合规（94 篇 / 47 对）
+├─ literacy/{zh,en}/      素养与合规（100 篇 / 50 对）
 ├─ images/diagrams/{zh,en}/  原创图解 SVG
 ├─ index.json             机器可读索引（274 条）
 ├─ README.md
@@ -25,9 +25,9 @@ visual-media-history/
 
 | 栏目 | 篇数 | 读什么 |
 | --- | ---: | --- |
-| **history · 影像史长廊** | 148（74 对） | 摄影术、电影、电视、数字与流媒体的技术—产业时间线；关键人物、代表作品与转折点 |
+| **history · 影像史长廊** | 142（71 对） | 摄影术、电影、电视、数字与流媒体的技术—产业时间线；关键人物、代表作品与转折点 |
 | **animation · 动画史话** | 32（16 对） | 从赛璐珞到数码上色、3D 与 AI 动画的制作流程迁移 |
-| **literacy · 素养与合规** | 94（47 对） | 版权链、授权合同、肖像与隐私、AI 披露、平台规则、媒介素养与事实核对 |
+| **literacy · 素养与合规** | 100（50 对） | 版权链、授权合同、肖像与隐私、AI 披露、平台规则、媒介素养与事实核对 |
 
 ## 怎么读
 
@@ -60,4 +60,4 @@ visual-media-history/
 
 ## English
 
-Open knowledge base on visual media history from TVCN: **274 bilingual articles (137 zh/en pairs)** across `history/` (74 pairs), `animation/` (16 pairs) and `literacy/` (47 pairs), with original SVG diagrams in `images/`. Paired Chinese and English pages share a `translation_key`; English pages are edited for English readers rather than translated word for word. All Markdown is licensed CC BY-SA 4.0.
+Open knowledge base on visual media history from TVCN: **274 bilingual articles (137 zh/en pairs)** across `history/` (71 pairs), `animation/` (16 pairs) and `literacy/` (50 pairs), with original SVG diagrams in `images/`. Paired Chinese and English pages share a `translation_key`; English pages are edited for English readers rather than translated word for word. All Markdown is licensed CC BY-SA 4.0.
