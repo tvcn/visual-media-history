@@ -35,7 +35,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-principles">
-  <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
+  <figcaption>「动画十二法则与时间节奏」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
 
 ## 先看结论
@@ -79,4 +79,3 @@ content_type: historical-analysis
 - [S-AN10] [ACM SIGGRAPH 官网](https://www.siggraph.org/) — 用于检索计算机图形与数字动画技术资料；不替代具体论文或软件文档。 2026-12-18 访问。
 
 <!-- SOURCES_END -->
-

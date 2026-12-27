@@ -48,8 +48,6 @@ content_type: media-literacy
 
 ## 先看结论
 
-任务：按顺序做，每一步都留下可复核的记录
-
 结论：影视合同最常见的争议不是付款，是范围。交付物、修改轮次、素材版权、验收标准、终止条件未明确，最后都会变成免费加班。
 
 <p><strong>执行步骤</strong></p>
@@ -59,8 +57,6 @@ content_type: media-literacy
 4. 素材/音乐/字体/AI 授权写明
 5. 付款节点覆盖成本
 6. 终止与不可抗力可执行
-
-按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。
 
 <p><strong>关键条款：八个必须写清</strong></p>
 <p><strong>1. 交付物</strong>：成片数量、时长、比例、字幕、封面、竖版/横版、源文件是否交付。不要写“一条片子”。<strong>2. 修改轮次</strong>：几轮、每轮范围、超出怎么计费、客户多久反馈。<strong>3. 验收</strong>：以什么为准（脚本/分镜/审片表），几日内视为通过。<strong>4. 版权</strong>：素材、音乐、字体、AI 生成内容的授权范围；客户能不能二次剪辑/投流。<strong>5. 付款</strong>：预付、开机、初稿、终稿的比例与逾期利息。<strong>6. 终止</strong>：客户取消、不可抗力、延期怎么结算。<strong>7. 违约</strong>：逾期、未付款、超范围使用的责任。<strong>8. 保密与署名</strong>：NDA、作品集使用权、署名方式。</p>
@@ -88,7 +84,7 @@ content_type: media-literacy
 
 ## 完整例子
 
-条件：现行中国大陆法律条文、平台规则与公开案例；不是法律意见。
+设定：现行中国大陆法律条文、平台规则与公开案例；不是法律意见。
 
 | 步骤 | 操作 | 可观察结果 |
 |---|---|---|
@@ -97,12 +93,9 @@ content_type: media-literacy
 | 3 | 验收标准与审片人唯一 | 验收标准与审片人唯一。 |
 | 4 | 素材/音乐/字体/AI 授权写明 | 素材/音乐/字体/AI 授权写明。 |
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、3、4 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
 算例：合同总额 10 万元，预付 30% 为 3 万元，尾款 7 万元；每轮修改留 3 天确认。
 
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -120,14 +113,7 @@ content_type: media-literacy
 
 <figure data-media-id="context-contract-scope-deep-check">
   <img src="/images/diagrams/zh/context-contract-scope-check-zh.svg" width="1280" height="720" alt="合同范围：把“再改一版”写进价格之前 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“合同只写总价，交付物没有数量、时长、比例、语言”，优先动作是“把交付物四项写进第一行，附上修改轮次与超范围单价”，验证时看“交付物四项都能在合同里指到”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是““感觉不对”：没有审片表，客户用主观感受反复推翻。解决：把脚本、参考片、分镜、样片作为阶段验收物。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“交付物有数量、时长、比例、语言。”作为第一项，配合“交付物有数量、时长、比例、语言——看到「交付物有数量、时长、比例、语言」才算通过。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 
@@ -136,8 +122,6 @@ content_type: media-literacy
 ## 可复用产出
 
 <a href="../../assets/templates/contract-scope-record.zh.md" download>下载contract scope工作记录模板（Markdown）</a>
-
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <figure class="article-photo" data-media-id="photo-context-souleymane-ciss-with-film-reel" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-souleymane-ciss-with-film-reel-400.webp 640w, /assets/media/derived/photo-context-souleymane-ciss-with-film-reel-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-souleymane-ciss-with-film-reel-800.webp" alt="合同范围：把“再改一版”写进价格之前 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
@@ -150,13 +134,10 @@ content_type: media-literacy
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [对白：让人物用嘴争，不用嘴解释](https://story.tvcn.org/article/dialogue/)，下游读 [二级校正：只改一块颜色](https://post.tvcn.org/article/secondary-correction/)，横向读 [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/)。
-
 ## 参考与延伸阅读
 
-- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「适用边界」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
-- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对「关键条款：八个必须写清」一节的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对「关键条款：八个必须写清」一节的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
 - [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「执行流程：从报价到变更单」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china-animation-school
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "The Chinese Animation School: three production shifts, 1957–1979"
 summary: "From the founding of Shanghai Animation Film Studio and the ink-wash/paper-cut experiments to Havoc in Heaven and Nezha Conquers the Dragon King: how a national animation style was built through institutions, craft workflows and industrial scale — and which claims still need archival checking."
@@ -60,6 +60,8 @@ The limits matter too. Reducing the school to ink-wash animation misses puppet, 
 
 The table deliberately places films beside production mechanisms. 1957 is an organisational milestone; 1961 is a craft milestone; 1979 is an industrial-format milestone. Read only as a list of titles, the style looks like a matter of personal taste. Put back into time, each breakthrough rests on testing, division of labour and equipment.
 
+For example, 1957 is the organisational milestone, 1961 the ink-wash craft breakthrough, and 1979 the widescreen feature milestone; each rests on a different part of the production system.
+
 ## Three milestones, three different production problems
 
 ### 1957: build the studio first
@@ -99,13 +101,12 @@ The last two layers are hardest to copy. Designs can be imitated; movement timin
 - [ ] Cross-check with two kinds of source: industry paper or institutional page plus film credits or archive catalogue.
 - [ ] Keep factual statements separate from aesthetic judgement; mark evaluative passages as TVCN analysis.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
 - [S-CH20] [Shanghai Animation Film Studio: About](https://ani-sh.com/about.html) — studio history, 1957 founding and the “Chinese school” description, accessed 2026-12-18.
-- [S-CH21] [China Film News: history of animation in New China (PDF)](https://www.chinafilmnews.cn/UploadFiles/file/20190904/201909041109405650.pdf) — 1957 founding, <em>Havoc in Heaven</em> production, and 1960s craft expansion, accessed 2026-12-18.
-- [S-CH22] [China News Service: 100 years of Chinese animation](https://m.chinanews.com/wap/detail/chs/zw/9798658.shtml) — <em>Havoc in Heaven</em> preparation, 1961 release and 1979 <em>Nezha</em>, accessed 2026-12-18.
-- [S-CH23] [The Paper: Shanghai Animation Film Studio beyond <em>Chinese Folktales</em>](https://m.thepaper.cn/newsDetail_forward_21446780) — paper-cut and ink-wash experiments around 1960–1961, accessed 2026-12-18.
+- [S-CH21] [China Film News: history of animation in New China (PDF)](https://www.chinafilmnews.cn/UploadFiles/file/20190904/201909041109405650.pdf) — 1957 founding, Havoc in Heaven production, and 1960s craft expansion, accessed 2026-12-18.
+- [S-CH22] [China News Service: 100 years of Chinese animation](https://m.chinanews.com/wap/detail/chs/zw/9798658.shtml) — Havoc in Heaven preparation, 1961 release and 1979 Nezha, accessed 2026-12-18.
+- [S-CH23] [The Paper: Shanghai Animation Film Studio beyond Chinese Folktales](https://m.thepaper.cn/newsDetail_forward_21446780) — paper-cut and ink-wash experiments around 1960–1961, accessed 2026-12-18.
 
 <!-- SOURCES_END -->

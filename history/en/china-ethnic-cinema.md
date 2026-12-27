@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china.ethnic-cinema
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Ethnic-minority and regional cinema in China: from the 1950s to the 2000s"
 summary: "From *Victory of the Mongolian People* to *Third Sister Liu*, *Serf* and new-century auteurs, how films about ethnic-minority life evolved — and what today’s filmmakers should avoid."
@@ -36,7 +36,6 @@ related: [context.history.china.postwar-classics.en, context.history.china.fifth
 source_kind: sourced
 content_type: historical-analysis
 ---
-
 Starting with *Victory of the Mongolian People* in 1950, films about ethnic-minority life became a distinct and durable genre in Chinese cinema. They carried the political narrative of ethnic unity while also bringing borderland landscapes, songs, costumes and folk tales to mass audiences. From the 1980s, directors such as Tian Zhuangzhuang, Xie Fei and Wang Quan’an rewrote the genre through more personal perspectives.
 
 <figure class="article-diagram" data-media-id="china-ethnic-cinema-timeline">
@@ -85,11 +84,6 @@ After reform and opening, filmmakers moved away from the formula of “song-and-
 - **Language and subtitles:** keep the local language on the soundtrack and provide accurate subtitles verified by someone who knows the context.
 - **Community review:** for religious, border, historical or sensitive customary scenes, ask community representatives and producers to review together before release.
 
-## Sources and further reading
-
-
-
-
 ## Checks before use
 
 - [ ] For example, for *Serf* (1963), check producer, shoot year and critical sources against two independent sources.
@@ -97,8 +91,11 @@ After reform and opening, filmmakers moved away from the formula of “song-and-
 - [ ] Separate industry-survey figures from archival figures and state the counting rule and access date.
 
 <!-- SOURCES_START -->
+## References and further reading
+
 - [S-CH20] [Guangming Daily: Breaking the dilemma of ethnic-minority cinema](https://epaper.gmw.cn/gmrb/html/2011-04/22/nw.D110000gmrb_20110422_4-14.htm) — checks the roughly 45 films of the 1949–66 period and titles such as *Five Golden Flowers*, *Third Sister Liu* and *Visitors on the Icy Mountain*; accessed 2026-12-18.
 - [S-CH21] [China Tibet Online: Tibetan-themed films, 1950–1966](http://m.tibet.cn/cn/news/yc/202109/t20210904_7056957.html) — checks *Serf* (1963) and its artistic assessment; accessed 2026-12-18.
 - [S-CH22] [CASS Institute of Ethnic Literature: Ethnic cinema from local to global](http://iel.cass.cn/xrda/zzyjry/L/ldx/ftmtbd/202503/t20250325_5860595.shtml) — checks *The Hunting Ground*, *The Horse Thief*, *A Mongolian Tale*, *Heroes of the East*, *Jroma’s Seventeen* and *Tuya’s Marriage*; accessed 2026-12-18.
 - [S-CH23] [Guangming Online via a syndicated page: Ethnic-minority culture through light and shadow](http://m.toutiao.com/group/7137120908087001604/) — checks the 1950 founding film, the 2010 Beijing Ethnic Film Exhibition, the 2013 Ethnic Film Project and the 2017 Film Industry Promotion Law; accessed 2026-12-18.
+
 <!-- SOURCES_END -->

@@ -35,7 +35,6 @@ related: [context.history.china.wartime-cinema, context.history.china.new-era-19
 source_kind: sourced
 content_type: historical-analysis
 ---
-
 1945 年抗战胜利后，上海影人从重庆等地返回，在通货膨胀、胶片短缺和审查压力中重新搭起制片公司。短短四年，却留下了《八千里路云和月》《一江春水向东流》《万家灯火》《小城之春》《生死恨》等一批在叙事、表演与镜头语言上都高度成熟的片子；这段时期也常被称为中国电影的“战后黄金时代”。
 
 <figure class="article-diagram" data-media-id="china-postwar-classics-timeline">
@@ -88,9 +87,6 @@ content_type: historical-analysis
 
 拍人物短片或家族史时，可以学战后电影“以小见大”的结构：用一个家庭或一间屋子承载时代变化，而不是靠旁白解释历史。拍长镜头前先问空间是否服务于人物关系，别把《小城之春》的运动镜头当炫技模板。引用战后电影剧照或片段时，核对版权方与资料馆来源；涉及票房、人次等数字时，标注为“行业回顾口径”并给出再次核对路径。
 
-
-
-
 ## 使用前核对清单
 
 - [ ] 例如，核对 1947 年《八千里路云和月》时，同时查资料馆片长、主创与当年评论，至少两个独立来源交叉验证。
@@ -98,8 +94,11 @@ content_type: historical-analysis
 - [ ] 把“行业回顾数字”和“原始档案数字”分开标注，注明口径与访问日期。
 
 <!-- SOURCES_START -->
+## 参考与延伸阅读
+
 - [S-CH20] [中国电影资料馆影片页：《八千里路云和月》](https://www.cfa.org.cn/eportal/ui?pageId=28667ecb5be14f238d70364a7ede7c69&articleKey=0bb7c6a1df744efc862f815429cbc0a4&columnId=c7b2b75d20ab487aba25f921317e5199) — 核对 1947 年、片长 126 分钟、黑白、1.33:1 与主创，2026-12-18 访问。
 - [S-CH21] [人民网：电影《八千里路云和月》深刻揭露当时社会现实](http://media.people.com.cn/n/2015/0713/c40606-27294325.html) — 核对史东山“抗战四部曲”、联华影艺社成立与昆仑背景，2026-12-18 访问。
 - [S-CH22] [电影数字节目管理中心：1948 年](http://www.dmcc.org.cn/mainSite/js/lszl/zgdydsj/1903n1950n/441971/index.html) — 核对 1948 年《一江春水向东流》《八千里路云和月》评选、7 月《万家灯火》、9 月《小城之春》与 11 月《生死恨》，2026-12-18 访问。
 - [S-CH23] [中国影史回眸：40 年代战时与战后电影（行业回顾）](https://xw.qianzhan.com/analyst/detail/329/190301-6cb7ef88.html) — 用于对照昆仑成立与《一江春水向东流》上映/人次口径，非原始档案，2026-12-18 访问。
+
 <!-- SOURCES_END -->

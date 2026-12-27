@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.viewing.screen-size
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Screen Size and Viewing Distance: Calculate Before Framing'
 summary: Calculate subject angle and UI crop risk from pixel density, physical dimensions, viewing distance and visible area; neither size nor PPI equals picture quality.
@@ -27,7 +27,7 @@ reviewers:
 - technical-reviewer
 diagram: /images/diagrams/en/screen-size.svg
 diagram_alt: Diagonal and resolution yield PPI and physical dimensions; distance and subject frame fraction yield viewing angle; UI overlays reduce the visible area.
-diagram_caption: Read the inputs on the left, the three calculations in the middle, then compare subject angle and visible area on the target devices. Higher PPI means denser pixels, not better picture quality.
+diagram_caption: 'This figure maps Screen Size and Viewing Distance: Calculate Before Framing in order — **Lock the delivery version:** record filename, pixel dimensions, aspect ratio, frame rate and actual publication size; then **Measure the target display:** record diagonal, active width/height and viewing distance.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 test_context: Geometric check for a 55-inch 3840×2160 display and a 6.1-inch 1080×2400 display at 250 cm and 35 cm, with an assumed 180+300 px UI overlay. No HDR, luminance, color or real-app test.
@@ -44,16 +44,15 @@ content_type: media-literacy
 ## Diagram
 
 <figure class="article-diagram" data-media-id="screen-size-core">
-  <img src="/images/diagrams/en/screen-size.svg" width="1280" height="720" alt="Diagonal and resolution yield PPI and physical dimensions; distance and subject frame fraction yield viewing angle; UI overlays reduce the visible area.">
-  <figcaption>Where to look: inputs on the left, three calculations in the middle and target-device comparisons on the right. Higher PPI means denser pixels, not better picture quality. What to do next: compare subject angle and visible area before cropping or re-editing. Original TVCN calculation diagram, not a device photograph.</figcaption>
+ <img src="/images/diagrams/en/screen-size.svg" width="1280" height="720" alt="Diagonal and resolution yield PPI and physical dimensions; distance and subject frame fraction yield viewing angle; UI overlays reduce the visible area.">
+ <figcaption>This figure maps Screen Size and Viewing Distance: Calculate Before Framing in order — **Lock the delivery version:** record filename, pixel dimensions, aspect ratio, frame rate and actual publication size; then **Measure the target display:** record diagonal, active width/height and viewing distance.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-screen-size-deep-check">
-  <img src="/images/diagrams/en/context-screen-size-check-en.svg" width="1280" height="720" alt="Screen Size and Viewing Distance: Calculate Before Framing three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Lock the delivery version; **Measure the target display. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-screen-size-check-en.svg" width="1280" height="720" alt="Screen Size and Viewing Distance: Calculate Before Framing three-step field check diagram">
 </figure>
 
-## Task and answer
+## Start with the answer
 
 The task is to frame one scene for different screens. **Measure diagonal, resolution and viewing distance; calculate subject angle and UI-visible area; only then choose shot size.** Size changes physical image dimensions, while PPI describes pixel density. Neither alone proves picture quality. A smaller screen does not automatically require a tighter shot: in this example, a face occupying 20% of a 55-inch screen is about 3.13°, while 20% of the phone screen at 35 cm is about 4.63°.
 
@@ -112,7 +111,7 @@ Conditions for this teaching calculation: A is a 55-inch 16:9 3840×2160 display
 
 Decision: keep 20% face height on A and start B near 13.5% of full-frame height while avoiding UI. If captions or hand action must also read on the phone, redistribute the frame rather than enlarging the face. At a 60 cm phone distance, the same 20% face height is about 2.70°, so shot size must be recalculated. Matching here means geometric angle only, not luminance, color, detail or perceived quality.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -158,12 +157,6 @@ Download and duplicate the [screen-size and UI crop worksheet](../../../assets/t
 - Angle matching does not judge quality; HDR, luminance, color accuracy, contrast, codec and motion need separate tests.
 - Final framing is accepted on the target device and app at actual distance with the delivery file, not ranked by inches or PPI.
 
-<!-- AI_DESK_RECHECK -->
-
-## Desktop recheck record (AI-assisted, 2026-12-16)
-
-Experience page. An AI-assisted desk review of the page Screen Size and Viewing Distance: Calculate Before Framing checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
-
 <figure class="article-photo" data-media-id="photo-context-lrt-tv-studios" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-lrt-tv-studios-400.webp 640w, /assets/media/derived/photo-context-lrt-tv-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-lrt-tv-studios-800.webp" alt="Licensed stock context photo related to Screen Size and Viewing Distance: Calculate Before Framing (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Screen Size and Viewing Distance: Calculate Before Framing. <span class="media-credit">Photo: Erwin Verbruggen · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -175,12 +168,11 @@ Experience page. An AI-assisted desk review of the page Screen Size and Viewing 
 </figure>
 
 <!-- SOURCES_START -->
-## Sources and method notes
+## References and further reading
 
-- [S74] [WIPO: Berne Convention](https://www.wipo.int/treaties/en/ip/berne/). Official entry registered on 2026-12-16. Checks Checks copyright scope and treaty text; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
-- [S78] [Electronic Frontier Foundation: Copyright](https://www.eff.org/issues/dmca). Official entry registered on 2026-12-16. Checks Checks digital copyright and enforcement context; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260907000918/https://www.eff.org/issues/copyright)
-- [S79] [UNESCO: Media and Information Literacy](https://www.unesco.org/en/media-information-literacy). Official entry registered on 2026-12-16. Checks Checks media literacy framework and verification; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
-- [S76] [Creative Commons: Creative Commons FAQ](https://creativecommons.org/faq/). Official entry registered on 2026-12-16. Checks Checks commercial use, adaptation and attribution limits; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S74] [WIPO: Berne Convention](https://www.wipo.int/treaties/en/ip/berne/). Reference checked 2026-12-16. Covers copyright scope and treaty text; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S78] [Electronic Frontier Foundation: Copyright](https://www.eff.org/issues/dmca). Reference checked 2026-12-16. Covers digital copyright and enforcement context; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S79] [UNESCO: Media and Information Literacy](https://www.unesco.org/en/media-information-literacy). Reference checked 2026-12-16. Covers media literacy framework and verification; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
+- [S76] [Creative Commons: Creative Commons FAQ](https://creativecommons.org/faq/). Reference checked 2026-12-16. Covers commercial use, adaptation and attribution limits; it does not replace a field test, and current specs or terms on the official site prevail.
 
 <!-- SOURCES_END -->
-

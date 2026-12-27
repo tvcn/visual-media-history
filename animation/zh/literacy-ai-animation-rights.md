@@ -55,9 +55,9 @@ content_type: historical-analysis
 <a href="../../assets/templates/literacy-ai-animation-rights-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：15 秒、24fps、3 层证据、1 次反向图搜。复算：15 秒 × 24fps = 360 帧；抽查第 1、180、360 帧共 3 帧做反向图搜；3 层证据每层至少 1 份文件，共 3 份。复测：把条款截图日期与项目启动日对照，必须不早于启动前 30 天。
+设定：15 秒、24fps、3 层证据、1 次反向图搜。复算：15 秒 × 24fps = 360 帧；抽查第 1、180、360 帧共 3 帧做反向图搜；3 层证据每层至少 1 份文件，共 3 份。复测：把条款截图日期与项目启动日对照，必须不早于启动前 30 天。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | AI 动画风格与授权边界检查中条款截图缺失 | 只记得工具允许商用 | 重新打开条款并保存带日期截图 |
@@ -66,15 +66,11 @@ content_type: historical-analysis
 | 交付包里没有反向图搜记录 | 只做了 1 次口头讨论 | 对 3 帧补做搜索并写结论 |
 
 ## 失败与修复
+
+下面逐条列出「AI 动画风格与授权边界」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：条款截图没有日期；原因：存图时未标日期；修复：补拍带系统日期截图并写明核验人。
 - 症状：输入清单漏了音乐；原因：只列了图片和模型；修复：补上音乐授权并把清单重新签字。
 - 症状：相似性结论只写不像；原因：没有列差异点；修复：补 3 个具体差异点再交付。
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“AI 动画风格与授权边界检查中条款截图缺失”，优先动作是“只记得工具允许商用”，验证时看“重新打开条款并保存带日期截图”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：条款截图没有日期；原因：存图时未标日期；修复：补拍带系统日期截图并写明核验人。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“输入素材清单齐全，每项有来源与授权范围”作为第一项，配合“列输入素材清单，逐项标出来源、授权范围和是否包含人脸或既有角色，缺授权就换掉。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 输入素材清单齐全，每项有来源与授权范围
@@ -86,24 +82,8 @@ content_type: historical-analysis
 
 ## 同站延伸
 <a href="../article-animation-sound-sync/">动画口型与音效同步：把 24fps 误差压到 1 帧</a> · <a href="../case-stop-motion-ad/">案例拆解：15 秒黏土定格广告的 24fps 交接</a>
-<p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 15 秒商业短片、1 套 AI 工具（确认方式：3 层证据表逐层核对） |
-| 设备与环境 | 列输入素材清单 |
-| 观测结果 | 输入素材清单齐全，每项有来源与授权范围 |
-| 失效条件 | 症状：条款截图没有日期；原因：存图时未标日期；修复：补拍带系统日期截图并写明核验人。 |
-
-<figure class="article-photo" data-media-id="photo-animation-fuji-television-wangan-studio-telecom-center-2022121" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-fuji-television-wangan-studio-telecom-center-2022121-400.webp 640w, /assets/media/derived/photo-animation-fuji-television-wangan-studio-telecom-center-2022121-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-fuji-television-wangan-studio-telecom-center-2022121-800.webp" alt="AI 动画风格与授权边界：交付前要查的 3 层证据 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：AI 动画风格与授权边界：交付前要查的 3 层证据。 <span class="media-credit">摄影：先従隗始 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+本页《AI 动画风格与授权边界：交付前要查的 3 层证据》是 TVCN 编辑部的经验整理，不是受控实测或行业标准；数字只作起点，先在自有机身与场地上试一次。
 
 <!-- SOURCES_END -->
-

@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china.tv-series-reform
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "1980–1999: how Chinese TV drama became a national narrative"
 summary: "From *Enemy Agent No. 18* to *Yearning* and *A Beijinger in New York*, how episode counts, advertising, bank loans and the separation of production from broadcasting built a mass-market industry."
@@ -36,7 +36,6 @@ related: [context.history.china.tv-1958.en, context.history.china.spring-gala.en
 source_kind: sourced
 content_type: historical-analysis
 ---
-
 Between the 1980s and 1990s Chinese TV drama changed from a self-produced, self-broadcast programme into a market product with costs, advertising and rights trading. Episodes grew longer; genres expanded from single plays to family melodrama, urban romance, historical epics and sitcom; and the evening drama slot became a fixed ritual in living rooms across the country.
 
 <figure class="article-diagram" data-media-id="china-tv-series-reform-timeline">
@@ -67,7 +66,7 @@ In 1990 *Yearning* ran for 50 episodes and made family ethics a national convers
 
 In the 1980s TV dramas were mostly made by stations and state bodies on fiscal budgets, and exchanges between provincial stations often took the form of trading one drama for another. The 1990s changed this: television advertising grew rapidly, and stations discovered that hit dramas could attract ad revenue, so they began to pay cash or hand over prime-time advertising time for broadcast rights.
 
-The year 1992 was pivotal. Research published by China Literature and Art Critics’ Network notes that CCTV bought *Love You No Discussion* for 3.5 million yuan, above its 1.5 million cost, treating it as the first TV drama formally traded for cash. *The Story of Beijing* pioneered bundled embedded advertising, offering 137 stations 90 seconds of ads per episode. In the same year Beijing TV Art Centre pledged US$3 million in fixed assets for a one-year US$1.5 million loan from Bank of China to shoot *A Beijinger in New York*; according to People’s Daily Online’s interview with Zheng Xiaolong, the crew also secured 500,000 yuan from Sanjiu Weitai as start-up sponsorship.
+The year 1992 was pivotal. Research published by China Literature and Art Critics’ Network notes that CCTV bought *Love You No Discussion* for 3.5 million yuan, above its 1.5 million cost, treating it as the first TV drama formally traded for cash. *The Story of Beijing* pioneered bundled embedded advertising, offering 137 stations 90 seconds of ads per episode. In the same year Beijing TV Art Centre pledged US million in fixed assets for a one-year US$1.5 million loan from Bank of China to shoot *A Beijinger in New York*; according to People’s Daily Online’s interview with Zheng Xiaolong, the crew also secured 500,000 yuan from Sanjiu Weitai as start-up sponsorship.
 
 These numbers meant TV drama had to be judged by cost recovery and advertising return. Producers began tracking cost per episode, ratings and ad slots, and genre production followed.
 
@@ -89,9 +88,6 @@ The 1997 Regulations required a licence for TV drama production. In August 2003 
 
 For short dramas or video series, take two lessons from 1990s TV drama: write the end-of-episode hook and the next-episode entrance into the structure before shooting, not after; and include both production cost and advertising/platform revenue in the budget model instead of counting only shooting costs. When citing TV-history figures, separate production cost, rights price, box office/ad revenue and ratings — do not mix accounting categories.
 
-
-
-
 ## Checks before use
 
 - [ ] For example, for the 1992 *Love You No Discussion* 3.5m yuan rights deal, separate production cost, rights price and ad revenue, and cross-check two independent sources.
@@ -99,8 +95,11 @@ For short dramas or video series, take two lessons from 1990s TV drama: write th
 - [ ] Separate industry-survey figures from archival figures and state the counting rule and access date.
 
 <!-- SOURCES_START -->
+## References and further reading
+
 - [S-CH20] [CCTV TV Criticism: the marketisation of Chinese TV drama (2002)](http://tvguide.cctv.com/tvguide/tvcomment/wtjj/xzlz/851.shtml) — checks advertising effects of *Yearning* and *Stories from the Editorial Office*, 1992 costs and embedded ads; accessed 2026-12-18.
 - [S-CH21] [China Federation of Literary and Art Circles: 61 years of TV drama](http://big5.xinhuanet.com/gate/big5/www.cflac.org.cn/ys/ysds/dsrdtj/201909/t20190930_458784.html) — checks *A Beijinger in New York*’s market mechanism and the 2003–04 private Class-A licences; accessed 2026-12-18.
 - [S-CH22] [China Literature and Art Critics’ Network: 61 years of TV drama (long version)](https://www.zgwypl.com/content/details13_28170.html) — checks 1990 *Yearning* (50 episodes), 1992 *Love You No Discussion* (41 episodes), the 3.5 million yuan price, *The Story of Beijing* ads and the 1999 separation proposal; accessed 2026-12-18.
 - [S-CH23] [People’s Daily Online: Zheng Xiaolong on *A Beijinger in New York* and *Stories from the Editorial Office*](http://culture.people.com.cn/n1/2018/1113/c1013-30397737.html) — checks the 500,000 yuan sponsorship and US$1.5 million collateralised loan; accessed 2026-12-18.
+
 <!-- SOURCES_END -->

@@ -43,7 +43,7 @@ content_type: historical-analysis
 
 <figure class="article-diagram" data-media-id="deepfake-core">
   <img src="/images/diagrams/zh/deepfake.svg" width="1280" height="720" alt="AI 影像前史与深伪识别观察点的对照示意图。">
-  <figcaption>对照<a href="https://context.tvcn.org/article/deepfake/">深伪识别</a>的观察点：看“生成痕迹是否落在具体部位”，再回本页年表核 2014 GAN 与 2020 DDPM 两步各自解决了什么；只说“更真”无法追溯。</figcaption>
+  <figcaption>对照<a href="https://his.tvcn.org/article/deepfake/">深伪识别</a>的观察点：看“生成痕迹是否落在具体部位”，再回本页年表核 2014 GAN 与 2020 DDPM 两步各自解决了什么；只说“更真”无法追溯。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -115,7 +115,7 @@ content_type: historical-analysis
 
 ## 完整例子
 
-条件：这是一个假设的24秒、1920×1080、24fps概念片计划，不是客户项目，也没有声称任何模型已通过测试。镜头1为自拍材质特写8秒；镜头2为虚构城市空镜8秒；镜头3为自拍产品8秒。只有镜头2计划生成，镜头1和镜头3保留原始素材。发布地区、平台和商用范围尚未确认，因此只能进入内部样片阶段。
+设定：这是一个假设的24秒、1920×1080、24fps概念片计划，不是客户项目，也没有声称任何模型已通过测试。镜头1为自拍材质特写8秒；镜头2为虚构城市空镜8秒；镜头3为自拍产品8秒。只有镜头2计划生成，镜头1和镜头3保留原始素材。发布地区、平台和商用范围尚未确认，因此只能进入内部样片阶段。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -127,10 +127,7 @@ content_type: historical-analysis
 
 最终决定：采用混合流程，但只在权利与披露核查完成后讨论公开。若镜头2无法跨候选保持同一建筑结构，就换成实拍空镜；若生成内容不是叙事必需，直接删除。改变的是方法，不是用更多候选掩盖问题。表中是计划结果，不是生成质量、速度或成本实测。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 24、1920、1080、2、1、8 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -179,22 +176,17 @@ content_type: historical-analysis
 - 版权、隐私、肖像和AI披露取决于发布地区、用途与平台；本文不代替当地法律意见。
 - 最终验收以项目原始素材、可追溯项目文件、目标屏幕回放和适用交付标准为准，不以一张精选输出代替全片。
 
-
-
 <figure class="article-photo" data-media-id="photo-context-israel-film-archive-7" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-7-400.webp 640w, /assets/media/derived/photo-context-israel-film-archive-7-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-7-800.webp" alt="AI 影像前史：从自动处理走到可追溯生成 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：AI 影像前史：从自动处理走到可追溯生成。 <span class="media-credit">摄影：Daryag · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-把这条谱系接到可拍的判断上，读 [场景描述：只写镜头拍得到的](https://story.tvcn.org/article/scene-description/)。
+## 参考与延伸阅读
 
-## 参考与延伸阅读 / 经验说明
-
+- [S-EXT1] [OpenAI：视频生成模型作为世界模拟器（技术报告）](https://openai.com/index/video-generation-models-as-world-simulators/) — 2026-12-27 核对。用于支撑《AI 影像前史：从自动处理走到可追溯生成》中视频生成模型的技术路线与时间线相关表述；具体条款与参数以官方现行页面为准。
 - [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-28 访问。用于核对时间线中的2014年节点、生成器与判别器关系；它是原始研究论文，不是具体视频产品评测。 · [存档快照](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
 - [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-28 访问。用于核对时间线中的2020年节点、加噪与去噪路径；它不证明某款现代视频模型的全部能力。 · [存档快照](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - 方法分支、迁移表和24秒计划是TVCN提供的可复用工作模型，不是项目复盘；未申报客户、生成次数、成功率或效果数据。
 
 <!-- SOURCES_END -->
-

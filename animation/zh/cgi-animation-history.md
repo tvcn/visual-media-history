@@ -1,0 +1,80 @@
+---
+id: animation.history.cgi-animation-history
+site: animation
+type: article
+lang: zh
+route_role: core
+translation_key: animation.history.cgi-animation-history
+translation_status: source
+title: "CGI 动画技术史：从像素实验到 3D 长片"
+summary: "CGI 动画从 1980 年代短片实验、1995 年《玩具总动员》到建模/渲染/动作捕捉的技术管线与表演争议。"
+slug: cgi-animation-history
+aliases: [cgi-animation-history]
+canonical_site: animation
+canonical_path: /article/cgi-animation-history/
+status: published
+diagram: /images/diagrams/zh/cgi-animation-history.svg
+diagram_alt: CGI 动画：从实验到 3D 长片工业
+diagram_caption: 1986《小台灯》—1995《玩具总动员》—2001 表演捕捉—2009 写实 CG。
+difficulty: intermediate
+stage: context
+format: short-film
+authors: [TVCN 编辑部]
+last_verified: '2026-12-27'
+review_due: '2027-06-25'
+sources: [S-DIS, S-GHIB, S-PIX]
+depth: deep
+deep_minutes: 10
+related: []
+source_kind: sourced
+content_type: historical-analysis
+---
+<!-- DEEP_DIVE_START -->
+<p>任务与结论：结论：CGI 动画不是“把 2D 换成软件”，而是把动画拆成建模、绑定、动画、模拟、灯光、渲染与合成组成的管线，每个环节都要返工。</p>
+<!-- DIAGRAM_START -->
+<h2>图解</h2>
+<figure class="article-diagram" data-media-id="cgi-animation-history-core">
+  <img src="/images/diagrams/zh/cgi-animation-history.svg" width="1280" height="720" alt="CGI 动画：从实验到 3D 长片工业">
+  <figcaption>1986《小台灯》—1995《玩具总动员》—2001 表演捕捉—2009 写实 CG。</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+1986 年皮克斯短片《小台灯》演示程序化光影与角色动作；1995 年《玩具总动员》首部全 CGI 长片；2001 年《最终幻想：灵魂深处》尝试写实 CG 但票房失利；2009 年《阿凡达》推进表演捕捉与立体拍摄。
+
+| 节点 | 作品/技术 | 管线影响 |
+| --- | --- | --- |
+| 1986 | 《小台灯》 | 证明 CG 角色可以有表演与光影 |
+| 1995 | 《玩具总动员》 | 全 CGI 长片管线成形：建模、绑定、动画、渲染 |
+| 2001 | 《最终幻想：灵魂深处》 | 写实 CG 面临“恐怖谷”与成本争议 |
+| 2009 | 《阿凡达》 | 表演捕捉与虚拟制作进入主流 |
+
+## 操作步骤
+
+1. **先建资产**：模型、材质、骨骼绑定决定后续动画能否自然动起来。
+2. **动画分层**：角色动画、毛发/布料模拟与特效分部门，修改会连锁返工。
+3. **灯光与渲染**：渲染把材质、灯光与镜头合成；1 帧可能需要数分钟到数小时。
+4. **用预览控制风险**：previs 与低模动画提前检查节奏，减少高成本返工。
+
+例如《玩具总动员》（1995）片长约 81 分钟，约 11.7 万帧画面，由约 27–30 名动画师完成（据公开纪录片与报道）；当年单帧渲染可达数小时，因此每个镜头都要先低模预览。
+
+- 以为软件会自动解决表演
+- 跳过绑定与预演直接进高模渲染
+- 把写实 CG 当目标，忽略风格化与恐怖谷
+
+- [ ] 能说出 4 个技术节点
+- [ ] 能复述 CGI 管线的主要阶段
+- [ ] 知道渲染与返工成本
+- [ ] 能区分风格化与写实 CG
+
+## 证据边界
+
+本文属于历史综述，依据文末公开来源梳理脉络与争议；具体年份、票房、奖项、人物归属与数据口径仍应以一手资料复核，不宜把综述中的概括当作唯一结论。
+
+<!-- SOURCES_START -->
+## 参考与延伸阅读
+
+- [1. 迪士尼动画研究公开资料](https://www.disneyanimation.com/（核对迪士尼动画片目、制作技术与公开访谈）) — 官方公开页面
+- [2. 吉卜力工作室官方资料](https://www.ghibli.jp/（核对日本动画作品年表与制作信息）) — 官方公开页面
+- [3. Pixar 官方技术资料](https://www.pixar.com/（核对皮克斯长片年表与公开技术说明）) — 官方公开页面
+
+<!-- SOURCES_END -->

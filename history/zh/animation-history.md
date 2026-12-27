@@ -48,7 +48,7 @@ content_type: historical-analysis
 
 <figure class="article-diagram" data-media-id="1895-core">
   <img src="/images/diagrams/zh/1895.svg" width="1280" height="720" alt="动画史与 1895 公共放映节点的对照示意图。">
-  <figcaption>对照<a href="https://context.tvcn.org/article/1895/">1895</a>的公共放映节点：看“技术条件变成哪一条可执行检查”，再回本页赛璐珞到 3D 的三段迁移；只记年份不能解释制作变化。</figcaption>
+  <figcaption>对照<a href="https://his.tvcn.org/article/1895/">1895</a>的公共放映节点：看“技术条件变成哪一条可执行检查”，再回本页赛璐珞到 3D 的三段迁移；只记年份不能解释制作变化。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -155,10 +155,7 @@ content_type: historical-analysis
 
 最终决定是先保留接触帧和停止姿势，再调整接触前的间距。如果正常速度观看时接触像滑入，应改接触位置与前一关键姿势；如果重量感不对，先检查启动、加速和停止，不先增加运动模糊。像素位置是示例坐标，未经过真实拍摄或观众测试。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 2、2、2、24、48、0 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -205,8 +202,6 @@ content_type: historical-analysis
 - 动画史判断不授予影片、音乐、肖像、专利文本或档案素材的使用权；实际引用与展示仍需遵守来源条款和项目所在地规则。
 - 最终以目标设备的正常速度回放、项目交付规格和可定位的史料验收；视觉风格与学术结论分别判断。
 
-
-
 <figure class="article-photo" data-media-id="photo-context-israel-film-archive-12" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-12-400.webp 640w, /assets/media/derived/photo-context-israel-film-archive-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-12-800.webp" alt="动画史：从赛璐珞到 3D 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：动画史：从赛璐珞到 3D。 <span class="media-credit">摄影：Daryag · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -217,17 +212,12 @@ content_type: historical-analysis
 <figcaption>图库/纪实示意，不是本页实测：动画史：从赛璐珞到 3D。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-把历史条件接到段落组织上，读 [场景序列：三场戏推一个变化](https://story.tvcn.org/article/scene-sequence/)。
-
-## 参考与延伸阅读 / 经验说明
+## 参考与延伸阅读
 
 - [S12] [Britannica：Animation](https://www.britannica.com/art/animation) — 资料入口登记于 2026-11-26；2026-11-28 直接访问返回 403，本文不声称当天完成逐条复核。用于动画原理、技术与产业史的查阅入口，不把百科概述当作某一“首次”命题的唯一证据。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 - [S43] [BFI National Archive](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-28 访问。用于说明机构收藏、保存、修复、检索与授权资料可以支持哪些版本和工艺判断；机构首页本身不证明某部影片的现场声音或观众反应。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - [S62] [Blender Manual](https://docs.blender.org/manual/en/latest/) — 2026-11-28 访问。用于核对当代软件中动画、关键帧、时间线与回放的技术入口；软件手册不提供历史年代证据。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S63] [Toon Boom Documentation](https://docs.toonboom.com/) — 沿用 2026-11-26 来源登记，作为 2D 动画与制作管线的文档入口；本文未声称在当天完成全部文档复核。 · 无公开快照（2026-12-16 查询）
-- 时间线、证据分级和 48 帧练习是方法整理与演算，不是 TVCN 客户项目、动画实测、观众研究或文物检测；没有可申报的传播效果数据。
+- [S63] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 沿用 2026-11-26 来源登记，作为 2D 动画与制作管线的文档入口；本文未声称在当天完成全部文档复核。
 
 <!-- SOURCES_END -->
-

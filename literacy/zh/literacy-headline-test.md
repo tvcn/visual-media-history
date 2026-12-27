@@ -55,9 +55,9 @@ content_type: media-literacy
 <a href="../../assets/templates/literacy-headline-test-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：1 条标题含 2 个数字、1 个缩略图、正文 800 字。复算：标题承诺 3 项中正文只对应 2 项，符合率为 2 ÷ 3 ≈ 66.7%；用 1 次反向图搜、1 次全文搜索核对 2 个数字，共 2 次核对。复测：把正文出现数字的段落截图与标题并排，确认缺少的 1 项。
+设定：1 条标题含 2 个数字、1 个缩略图、正文 800 字。复算：标题承诺 3 项中正文只对应 2 项，符合率为 2 ÷ 3 ≈ 66.7%；用 1 次反向图搜、1 次全文搜索核对 2 个数字，共 2 次核对。复测：把正文出现数字的段落截图与标题并排，确认缺少的 1 项。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 标题与缩略图证据核查中缩略图来自 2 年前旧闻 | 裁掉了日期和角标 | 换回带日期的原图并标注旧闻 |
@@ -70,12 +70,6 @@ content_type: media-literacy
 - 症状：标题数字单位写错；原因：把 10% 写成 10 倍；修复：对照正文和原始报告改正。
 - 症状：把评论当证据；原因：只看置顶热评；修复：回到正文和链接原文核对。
 
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“标题与缩略图证据核查中缩略图来自 2 年前旧闻”，优先动作是“裁掉了日期和角标”，验证时看“换回带日期的原图并标注旧闻”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：反向图搜找不到；原因：图片是二次裁剪；修复：用原始页面截图再搜 1 次。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“缩略图有反向图搜记录和原图日期”作为第一项，配合“看缩略图：用反向图搜确认原图出处和拍摄时间，注意是否裁掉了关键背景或换了另一事件照片。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
-
 ## 验收
 - [ ] 缩略图有反向图搜记录和原图日期
 - [ ] 标题中可核对对象、地点、数字不超过 3 项
@@ -86,24 +80,8 @@ content_type: media-literacy
 
 ## 同站延伸
 <a href="../literacy-synthetic-voice/">合成声音识别：3 个线索与 1 次求证</a> · <a href="../case-news-verify-video/">案例拆解：60 秒新闻短片的 3 信源核实流程</a>
-<p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 刷到强情绪标题和缩略图的普通用户（确认方式：3 步核查表） |
-| 设备与环境 | 看缩略图：用反向图搜确认原图出处和拍摄时间 |
-| 观测结果 | 缩略图有反向图搜记录和原图日期 |
-| 失效条件 | 症状：反向图搜找不到；原因：图片是二次裁剪；修复：用原始页面截图再搜 1 次。 |
-
-<figure class="article-photo" data-media-id="photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri-400.webp 640w, /assets/media/derived/photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri-800.webp" alt="标题与缩略图证据核查：3 步判断有没有夸大 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="898" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：标题与缩略图证据核查：3 步判断有没有夸大。 <span class="media-credit">摄影：Steve Knight from Halstead, United Kingdom · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+关于《标题与缩略图证据核查：3 步判断有没有夸大》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
 
 <!-- SOURCES_END -->
-

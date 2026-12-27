@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china.1905
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: '1905 Dingjunshan: where Chinese cinema began'
 summary: 'From Fengtai Photo Studio, Tan Xinpei’s opera excerpts and early Beijing screenings: separating evidence, legend and usable craft lessons behind “the first Chinese film”.'
@@ -37,7 +37,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-cinema-1905">
-  <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
+  <figcaption>Reading path for 1905 Dingjunshan: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
 
 ## The short version
@@ -74,12 +74,11 @@ A common misreading calls Dingjunshan “China’s first feature film”, or tre
 For example, Dingjunshan (1905) was a single-camera recording of a Peking opera scene, about 5 minutes long, made by Ren Qingtai in Beijing; it is the commonly cited starting point of Chinese film production.
 
 <!-- SOURCES_START -->
-## Sources and further reading
+## References and further reading
 
-- [S-CH01] [央视网：第一部中国电影《定军山》](https://www.cctv.com/movie/special/C15101/20051228/100839.shtml) — Used for the basic facts of the 1905 Dingjunshan, Tan Xinpei and Fengtai Photo Studio. Accessed 18 December 2026.
-- [S-CH07] [人民网：北京电影的早期足迹](http://culture.people.com.cn/n/2013/0420/c172318-21212804.html) — Used to cross-check the 1905 Dingjunshan and early Beijing screenings. Accessed 18 December 2026.
-- [S-CH02] [中国电影博物馆：本馆介绍与展陈资料](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film-history context; not a primary archive for a single film. Accessed 18 December 2026.
-- [S-CH08] [中国新闻发布：中国电影 120 年——本土发展与国际传播协同共进](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — Used for periodisation, industry and representative works since 1905; a survey article rather than a primary archive. Accessed 18 December 2026.
+- [S-CH01] [CCTV.com: "Dingjunshan", the first Chinese film](https://www.cctv.com/movie/special/C15101/20051228/100839.shtml) — Used for the basic facts of the 1905 Dingjunshan, Tan Xinpei and Fengtai Photo Studio. Accessed 18 December 2026.
+- [S-CH07] [People's Daily Online: early footprints of Beijing cinema](http://culture.people.com.cn/n/2013/0420/c172318-21212804.html) — Used to cross-check the 1905 Dingjunshan and early Beijing screenings. Accessed 18 December 2026.
+- [S-CH02] [China National Film Museum: about and exhibitions](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film-history context; not a primary archive for a single film. Accessed 18 December 2026.
+- [S-CH08] [China News Release: 120 years of Chinese cinema](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — Used for periodisation, industry and representative works since 1905; a survey article rather than a primary archive. Accessed 18 December 2026.
 
 <!-- SOURCES_END -->
-

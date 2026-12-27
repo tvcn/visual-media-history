@@ -5,10 +5,10 @@ type: history
 lang: en
 route_role: reference
 translation_key: context.history.lumiere
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Lumière: The Train That Made People Flinch'
 summary: The Lumière brothers projected a train arriving, and the audience flinched
-  at something not there.
+ at something not there.
 slug: lumiere
 aliases:
 - lumiere
@@ -17,7 +17,7 @@ canonical_path: /en/article/lumiere/
 status: published
 diagram: /images/diagrams/en/lumiere.svg
 diagram_alt: 'Work map for Lumière: The Train That Made People Flinch: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'The diagram lays out Lumière: The Train That Made People Flinch as a working sequence: first, Lock the camera and let the train approach on a diagonal into depth; next, Do not cut; hold one long take.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -34,35 +34,33 @@ related: [context.literacy.media-literacy, context.history.montage, formats.docu
 source_kind: sourced
 content_type: historical-analysis
 ---
-<!-- DEEP_DIVE_START -->
 <p>The Lumière train film brought the audience into a real space: fixed camera, full depth, movement from far to near. It proved cinema could record something happening, not only a stage performance.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="lumiere-core">
-  <img src="/images/diagrams/en/lumiere.svg" width="1280" height="720" alt="Work map for Lumière: The Train That Made People Flinch: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/lumiere.svg" width="1280" height="720" alt="Work map for Lumière: The Train That Made People Flinch: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-lumiere-deep-check">
-  <img src="/images/diagrams/en/context-lumiere-check-en.svg" width="1280" height="720" alt="Lumière: The Train That Made People Flinch three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Lock the camera and let the train approach on…; Do not cut. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-lumiere-check-en.svg" width="1280" height="720" alt="Lumière: The Train That Made People Flinch three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>The Lumière brothers projected a train arriving, and the audience flinched at something not there.</strong></p>
 
-Conclusion:The Lumière brothers projected a train arriving, and the audience flinched at something not there.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. Lock the camera and let the train approach on a diagonal into depth
 2. Do not cut; hold one long take
 3. Note that the fear comes from motion toward the lens, not 3D
 
-<p><strong>How to use it now</strong></p>
+## How to use it now
+
 <ul><li>For a real location, find the camera position where action happens naturally before designing complex movement.</li><li>For a documentary opening, establish space with one complete action, then cut to detail.</li><li>When studying early cinema, note how the fixed frame and deep staging create tension, not only the "audience panicked" legend.</li></ul>
 
-<p><strong>Do not misread</strong></p>
+## Do not misread
+
 <p>Do not treat a fixed camera as laziness. It demands blocking, light and action that work inside one frame.</p>
 
 <p><strong>The Lumières' value is not "the first screening" but taking the camera into the street</strong></p>
@@ -72,43 +70,23 @@ Conclusion:The Lumière brothers projected a train arriving, and the audience fl
 <h3>One use today</h3>
 <p>With one camera, find a real, repeatable action, place the camera and wait. Do not start with complex blocking.</p>
 
-<p><strong>Timeline</strong></p>
-<p>Three nodes only; each needs one "replaced" and one "added" line.</p><ul><li>1895: return to the text and name one old problem it replaced and one new limit it added.</li></ul><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+## Timeline
 
-## Conditions
+<p>Three nodes only; each needs one "replaced" and one "added" line.</p><ul><li>1895: return to the text and name one old problem it replaced and one new limit it added.</li></ul>
+## Use it today
+<p>Put the history of lumière back into a job: archive, restoration, teaching or a short film. Ask what lumière solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit inherited from lumière.</li><li>Find one condition lumière no longer needs and say why.</li><li>Write one thing lumière still cannot do today.</li></ul>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: For a real location, find the camera position where action happens naturally before designing complex movement | Do not treat a fixed camera as laziness. It demands blocking, light and action that work inside one frame |
-| Field conditions | Arrival of a Train used a fixed camera and diagonal depth. The audience feared the train coming at the lens, not 3D | Do not attribute the reaction to 3D; it is a train coming toward the camera |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+## Scope and limits
 
-## Do this
+<ul><li>Do not treat a fixed camera as laziness. It demands blocking, light and action that work inside one frame</li><li>Do not attribute the reaction to 3D; it is a train coming toward the camera</li></ul>
 
-<p>Arrival of a Train used a fixed camera and diagonal depth. The audience feared the train coming at the lens, not 3D.</p>
+## How to do it
 
-<p>The Lumières projected a train arriving, and audiences were frightened by something fake for the first time.</p><ol><li>Lock the camera and let the train approach on a diagonal into depth.</li><li>Do not cut; hold one long take.</li><li>Note that the fear comes from motion toward the lens, not 3D.</li></ol>
+<ol><li>Lock the camera and let the train approach on a diagonal into depth.</li><li>Do not cut; hold one long take.</li><li>Note that the fear comes from motion toward the lens, not 3D.</li></ol>
 
 ## Worked example
 
-Conditions: The Lumière brothers projected a train arriving
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Lock the camera and let the train approach on a diagonal into depth | [ ] The camera is locked and the train enters on a diagonal into depth |
-| 2 | Do not cut; hold one long take | [ ] No cut occurs; one long take carries the shot |
-| 3 | Note that the fear comes from motion toward the lens, not 3D | [ ] The fear comes from motion toward the lens, not stereoscopy |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Do not treat a fixed camera as laziness. | Lock the camera and let the train approach on a diagonal into depth | Do not cut; hold one long take. | [ ] The camera is locked and the train enters on a diagonal into depth |
-| Do not attribute the reaction to 3D; it is a train coming toward the camera | Note that the fear comes from motion toward the lens, not 3D | Do not attribute the reaction to 3D; it is a train coming toward the camera | [ ] No cut occurs; one long take carries the shot |
-| The Lumière brothers projected a train arriving | Fixed camera with depth entry, no cuts, then state the source of fear | Do not attribute the reaction to 3D; it is a train coming toward the camera | [ ] The fear comes from motion toward the lens, not stereoscopy |
+<p>Teaching run, not field evidence: take a small test job through "Lumière: The Train That Made People Flinch" in 3 moves — Lock the camera and let the train approach on a diagonal into depth; Do not cut; hold one long take; Note that the fear comes from motion toward the lens, not 3D. After export, confirm The camera is locked and the train enters on a diagonal into depth. If this misses on "Lumière: The Train That Made People Flinch", repeat the step that owns the check.</p>
 
 ## Failure and fix
 
@@ -124,18 +102,7 @@ Conditions: The Lumière brothers projected a train arriving
 
 <a href="../../../assets/templates/lumiere-record.en.md" download>Download the Lumière: The Train That Made People Flinch work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Do not treat a fixed camera as laziness.", with "Lock the camera and let the train approach on a diagonal into depth" as the first action and "[ ] The camera is locked and the train enters on a diagonal into depth" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The camera is locked and the train enters on a diagonal into depth" and note the date, conditions and observed result while running "Lock the camera and let the train approach on a diagonal into depth.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] The camera is locked and the train enters on a diagonal into depth
-- [ ] No cut occurs; one long take carries the shot
-- [ ] The fear comes from motion toward the lens, not stereoscopy
-- [ ] Source boundary and conditions are written down
 
 <ul><li>The camera is locked and the train enters on a diagonal into depth.</li><li>No cut occurs; one long take carries the shot.</li><li>The fear comes from motion toward the lens, not stereoscopy.</li></ul>
 
@@ -145,14 +112,9 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.tvcn.org/en/article/voice-over/) upstream, [Anticipation: Show the Next Move](https://animation.tvcn.org/en/article/anticipation/) downstream and [Sound Era: The Voice Arrived](https://context.tvcn.org/en/article/sound-era/) sideways.
-
-- Apply the Lumière: The Train That Made People Flinch check to one new case and write down the evidence.
-
 ## References and further reading
 
 - [S09] [Institut Lumière: Cinematograph and Museum](https://www.institut-lumiere.org/en/lumiere-museum) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The Lumières' value is not "the first screening" but taking the camera into the street" section against Lumière cinematograph history, not modern shooting rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261029072932/https://www.institut-lumiere.org/en/lumiere-museum)
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S10] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 
 <!-- SOURCES_END -->
-

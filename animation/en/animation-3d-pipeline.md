@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.history.3d-pipeline
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: 'The 3D animation pipeline: from Toy Story to real-time rendering'
 summary: 'Through modelling, rigging, animation, look development, lighting, rendering and compositing: how 3D animation since 1995 moved from technical breakthrough to everyday production.'
@@ -36,7 +36,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-3d-pipeline">
-  <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
+  <figcaption>Reading path for the 3D animation pipeline: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
 
 ## The short version
@@ -73,11 +73,10 @@ Do not equate 3D animation with rendering: rendering is the last step, while sto
 For example, a 90-second 3D short at 24 fps needs 2,160 frames; if a 12-frame test shot renders in 40 minutes, 180 shots of the same length would take about 120 hours on one machine, so render a test before committing the full shot list.
 
 <!-- SOURCES_START -->
-## Sources and further reading
+## References and further reading
 
-- [S-AN08] [Pixar Animation Studios 官网](https://www.pixar.com/) — Used for filmography and studio background such as Toy Story; not a technical white paper. Accessed 18 December 2026.
-- [S-AN10] [ACM SIGGRAPH 官网](https://www.siggraph.org/) — Used to locate computer graphics and digital animation resources; not a substitute for specific papers or software documentation. Accessed 18 December 2026.
-- [S-AN09] [Walt Disney Animation Studios 官网](https://www.disneyanimation.com/) — Used for Disney animated features and studio tradition context. Accessed 18 December 2026.
+- [S-AN08] [Pixar Animation Studios official site](https://www.pixar.com/) — Used for filmography and studio background such as Toy Story; not a technical white paper. Accessed 18 December 2026.
+- [S-AN10] [ACM SIGGRAPH official site](https://www.siggraph.org/) — Used to locate computer graphics and digital animation resources; not a substitute for specific papers or software documentation. Accessed 18 December 2026.
+- [S-AN09] [Walt Disney Animation Studios official site](https://www.disneyanimation.com/) — Used for Disney animated features and studio tradition context. Accessed 18 December 2026.
 
 <!-- SOURCES_END -->
-

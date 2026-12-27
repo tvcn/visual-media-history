@@ -55,9 +55,9 @@ content_type: historical-analysis
 <a href="../../assets/templates/history-newsreel-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：竖屏快讯 60 秒、电视条 90 秒、24fps。复算：60 秒 × 24fps = 1440 帧；90 秒 × 24fps = 2160 帧；两者相差 30 秒 = 720 帧，竖屏时长约为电视条的 66.7%。复测：抽查 1 条快讯的前 3 秒是否出现来源或时间地点说明。
+设定：竖屏快讯 60 秒、电视条 90 秒、24fps。复算：60 秒 × 24fps = 1440 帧；90 秒 × 24fps = 2160 帧；两者相差 30 秒 = 720 帧，竖屏时长约为电视条的 66.7%。复测：抽查 1 条快讯的前 3 秒是否出现来源或时间地点说明。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 新闻短片形态演变中竖屏快讯压缩到 30 秒 | 删掉背景和过渡 | 前 3 秒仍有时间地点与来源 2 项信息 |
@@ -66,20 +66,15 @@ content_type: historical-analysis
 | 权威信息只放在评论区 | 成片未出现来源 | 把来源移进标题和片头 3 秒内 |
 
 ## 失败与修复
+
+下面逐条列出「新闻短片形态演变」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：中文字幕挡人脸；原因：字幕放画面中间；修复：移到底部安全区并缩到 2 行。
 - 症状：快讯来源写错；原因：转引了未核对的二次截图；修复：回到原始账号截图并标时间。
 - 症状：画面比例被裁坏；原因：横屏直接裁成竖屏；修复：改用 1:1 留边或重新构图。
 
 <figure data-media-id="context-history-newsreel-deep-check">
   <img src="/images/diagrams/zh/context-history-newsreel-check-zh.svg" width="1280" height="720" alt="新闻短片形态演变：从影院新闻片到竖屏快讯 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“新闻短片形态演变中竖屏快讯压缩到 30 秒”，优先动作是“删掉背景和过渡”，验证时看“前 3 秒仍有时间地点与来源 2 项信息”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“页面并排比较 3 个阶段的时长、声音、核实方式”作为第一项，配合“影院新闻片阶段：单条 5–10 分钟，依赖旁白和现场画面，核实多靠记者现场记录。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 页面并排比较 3 个阶段的时长、声音、核实方式
@@ -91,24 +86,8 @@ content_type: historical-analysis
 
 ## 同站延伸
 <a href="../history-subtitle-culture/">字幕技术演变：从影院字幕到自动字幕的 3 个阶段</a> · <a href="../literacy-headline-test/">标题与缩略图证据核查：3 步判断有没有夸大</a>
-<p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 对新闻短片演变感兴趣的读者（确认方式：3 阶段对比表与时长换算） |
-| 设备与环境 | 影院新闻片阶段：单条 5–10 分钟 |
-| 观测结果 | 页面并排比较 3 个阶段的时长、声音、核实方式 |
-| 失效条件 | 症状：中文字幕挡人脸；原因：字幕放画面中间；修复：移到底部安全区并缩到 2 行。 |
-
-<figure class="article-photo" data-media-id="photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-400.webp 640w, /assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-800.webp" alt="新闻短片形态演变：从影院新闻片到竖屏快讯 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：新闻短片形态演变：从影院新闻片到竖屏快讯。 <span class="media-credit">摄影：CaseyJNewell · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+《新闻短片形态演变：从影院新闻片到竖屏快讯》为 TVCN 编辑部经验总结，不代表受控实测结果或行业标准；文中数字供起步参考，先在你的机身与场地上实测验证。
 
 <!-- SOURCES_END -->
-

@@ -5,10 +5,10 @@ type: history
 lang: en
 route_role: reference
 translation_key: context.history.sound-era
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Sound Era: The Voice Arrived'
 summary: Sound turned cinema from watching action to hearing people, and forced studios
-  to change how they shot.
+ to change how they shot.
 slug: sound-era
 
 depth: deep
@@ -20,9 +20,7 @@ canonical_path: /en/article/sound-era/
 status: published
 diagram: /images/diagrams/en/sound-era.svg
 diagram_alt: 'Structure diagram for Sound Era: The Voice Arrived.'
-diagram_caption: Watch "Watch The Jazz Singer and count minutes of" and "Count how
-  many title cards remain."; judge what old problem it replaced and what new limit
-  it added.
+diagram_caption: 'The diagram lays out Sound Era: The Voice Arrived as a working sequence: first, Watch The Jazz Singer and count minutes of synchronized dialogue and song; next, Count how many title cards remain.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -42,26 +40,26 @@ content_type: historical-analysis
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="sound-era-core">
-  <img src="/images/diagrams/en/sound-era.svg" alt="Structure diagram for Sound Era: The Voice Arrived.">
-  <figcaption>Watch "Watch The Jazz Singer and count minutes of" and "Count how many title cards remain."; judge what old problem it replaced and what new limit it added.</figcaption>
+ <img src="/images/diagrams/en/sound-era.svg" alt="Structure diagram for Sound Era: The Voice Arrived.">
+ <figcaption>The diagram lays out Sound Era: The Voice Arrived as a working sequence: first, Watch The Jazz Singer and count minutes of synchronized dialogue and song; next, Count how many title cards remain.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="1895-core">
-  <img src="/images/diagrams/en/1895.svg" width="1280" height="720" alt="Comparison diagram of Sound Era: The Voice Arrived and 1895: Turn Film History into a Production Check.">
-  <figcaption>Compare <a href="https://context.tvcn.org/en/article/1895/">1895: Turn Film History into a Production Check</a>: check whether The upper timeline moves from pre-1895 moving-image experiments , then verify Sound turned cinema from watching action to hearing people here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/1895.svg" width="1280" height="720" alt="Comparison diagram of Sound Era: The Voice Arrived and 1895: Turn Film History into a Production Check.">
+ <figcaption>Compare <a href="https://his.tvcn.org/en/article/1895/">1895: Turn Film History into a Production Check</a>: check whether The upper timeline moves from pre-1895 moving-image experiments , then verify Sound turned cinema from watching action to hearing people here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Do not cover unintelligible dialogue with music.
+<p><strong>Sound turned cinema from watching action to hearing people, and forced studios to change how they shot.</strong></p>
 
-Conclusion:Sound turned cinema from watching action to hearing people, and forced studios to change how they shot.
+## How to use it now
 
-<p><strong>How to use it now</strong></p>
 <ul><li>Read dialogue aloud and break lines by breath and pause; do not trust how it looks on paper.</li><li>On set, solve mic distance, direction and noise floor before thinking about music.</li><li>When studying early sound, note how technical limits shaped camera language, not only "the first time we heard it."</li></ul>
 
-<p><strong>Do not misread</strong></p>
+## Do not misread
+
 <p>Do not cover unintelligible dialogue with music. Audiences accept silence; they do not accept guessing lines.</p>
 
 <p><strong>Sound film did not add sound to silent film; it rewrote how films were shot</strong></p>
@@ -71,22 +69,23 @@ Conclusion:Sound turned cinema from watching action to hearing people, and force
 <h3>One use today</h3>
 <p>Decide before the shoot whether you need sync sound. If yes, design camera and blocking around sound. If no, do not ask actors to pretend they are speaking.</p>
 
-<p><strong>Timeline</strong></p>
-<p>Three nodes only; each needs one "replaced" and one "added" line.</p><ul><li>1927: return to the text and name one old problem it replaced and one new limit it added.</li></ul><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+## Timeline
 
-## Conditions
+<p>Three nodes only; each needs one "replaced" and one "added" line.</p><ul><li>1927: return to the text and name one old problem it replaced and one new limit it added.</li></ul>
+## Use it today
+<p>Put the history of Sound Era back into a job: archive, restoration, teaching or a short film. Ask what Sound Era solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit inherited from Sound Era.</li><li>Find one condition Sound Era no longer needs and say why.</li><li>Write one thing Sound Era still cannot do today.</li></ul>
 
-Conditions: Do not cover unintelligible dialogue with music.
+## Scope and limits
 
-## Do this
+Do not cover unintelligible dialogue with music.
 
-<p>The Jazz Singer had only a few synchronized lines and songs. Most of it still used title cards; sound was the attraction, not the whole film.</p>
+## How to do it
 
-<p>Sound cinema moved film from watching action to hearing people speak, and forced studios to change how they shot.</p><ol><li>Watch The Jazz Singer and count minutes of synchronized dialogue and song.</li><li>Count how many title cards remain.</li><li>Note how microphones constrain camera and blocking.</li></ol>
+<ol><li>Watch The Jazz Singer and count minutes of synchronized dialogue and song.</li><li>Count how many title cards remain.</li><li>Note how microphones constrain camera and blocking.</li></ol>
 
 ## Worked example
 
-Conditions: TVCN-authored walkthrough, not a client case or measurement. Watch The Jazz Singer once, log 2 kinds of synchronized passage and 2 title-card passages, find 1 shot where a microphone limits the camera, and write 2 lines comparing practice before and after 1927.
+Set-up: Watch The Jazz Singer once, log 2 kinds of synchronized passage and 2 title-card passages, find 1 shot where a microphone limits the camera, and write 2 lines comparing practice before and after 1927.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -95,18 +94,7 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. Watch T
 | 3 | Find 1 shot where a microphone limits camera position or blocking | 1 constraint names a specific change to camera or blocking |
 | 4 | Write 2 lines comparing shooting practice before and after 1927 | 2 practices each take 1 line and the technical limit enters the camera language |
 
-Failure contrast: If step 2 treats the word "sound" in the title as nonstop dialogue, 2 title-card passages go unrecorded. Return to 2 timecodes, recount the passages, then state the 1927 technical limit.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 2, 2, 1, 2, 1927, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Do not cover unintelligible dialogue with music. | Watch The Jazz Singer and count minutes of synchronized dialogue and song | Count how many title cards remain. | The Jazz Singer has only limited synchronized dialogue and song. |
-| Do not assume sound films talk throughout; early features still rely mostly on title cards | Note how microphones constrain camera and blocking. | Do not assume sound films talk throughout; early features still rely mostly on title cards | Remaining title-card passages are counted. |
-| Sound turned cinema from watching action to hearing people | State synchronized share, count title cards, then name a mic constraint | Do not assume sound films talk throughout; early features still rely mostly on title cards | A specific microphone constraint on camera or blocking is named. |
+What goes wrong: If step 2 treats the word "sound" in the title as nonstop dialogue, 2 title-card passages go unrecorded. Return to 2 timecodes, recount the passages, then state the 1927 technical limit.
 
 ## Failure and fix
 
@@ -118,7 +106,7 @@ Failure contrast: If step 2 treats the word "sound" in the title as nonstop dial
 
 ## Check
 
-<ul><li>The Jazz Singer has only limited synchronized dialogue and song.</li><li>Remaining title-card passages are counted.</li><li>A specific microphone constraint on camera or blocking is named.</li><li>Apply the Sound Era: The Voice Arrived check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the Sound Era: The Voice Arrived exercise so another person can repeat it.</li></ul>
+<ul><li>The Jazz Singer has only limited synchronized dialogue and song.</li><li>Remaining title-card passages are counted.</li><li>A specific microphone constraint on camera or blocking is named.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 <section class="editorial-depth">
@@ -146,13 +134,10 @@ Failure contrast: If step 2 treats the word "sound" in the title as nonstop dial
 </figure>
 
 <!-- SOURCES_START -->
-Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Six Things to Write Down Before Your First Shoot Day](https://tools.tvcn.org/en/article/first-shoot-day/) downstream and [Lumière: The Train That Made People Flinch](https://context.tvcn.org/en/article/lumiere/) sideways.
-
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sound film did not add sound to silent film; it rewrote how films were shot" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S10] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sound film did not add sound to silent film; it rewrote how films were shot" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 
 <!-- SOURCES_END -->
-

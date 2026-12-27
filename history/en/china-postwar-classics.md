@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china.postwar-classics
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "1945–1949: the classic years of postwar Chinese cinema"
 summary: "From *The Spring River Flows East* and *Myriads of Lights* to *Spring in a Small Town* and China’s first colour film, how postwar studios turned inflation and scarcity into narrative maturity."
@@ -36,7 +36,6 @@ related: [context.history.china.wartime-cinema.en, context.history.china.new-era
 source_kind: sourced
 content_type: historical-analysis
 ---
-
 After Japan’s surrender in 1945, Shanghai filmmakers returned from Chongqing and rebuilt production companies amid inflation, scarce film stock and censorship. In only four years they produced *Eight Thousand Li of Cloud and Moon*, *The Spring River Flows East*, *Myriads of Lights*, *Spring in a Small Town* and *Sing-Song Girl Red Peony* — films whose narrative craft, performance and camera language are still studied. This short period is often called the “postwar golden age” of Chinese cinema.
 
 <figure class="article-diagram" data-media-id="china-postwar-classics-timeline">
@@ -89,9 +88,6 @@ On the industry side, the Kunlun Film Company and Wenhua Film Company represente
 
 For a personal or family-history short, borrow the postwar method of “the small reveals the large”: let one household or one room carry historical change instead of explaining it with narration. Before shooting long takes, ask whether the space really serves the characters’ relationships rather than copying *Spring in a Small Town* as a style. When citing stills or clips, check the rights holder and archive source; when quoting admissions or box-office figures, label them as industry-survey estimates and cite a route for re-checking.
 
-
-
-
 ## Checks before use
 
 - [ ] For example, for *Eight Thousand Li of Cloud and Moon* (1947), check archive running time, credits and contemporary reviews against two independent sources.
@@ -99,8 +95,11 @@ For a personal or family-history short, borrow the postwar method of “the smal
 - [ ] Separate industry-survey figures from archival figures and state the counting rule and access date.
 
 <!-- SOURCES_START -->
+## References and further reading
+
 - [S-CH20] [China Film Archive film page: *Eight Thousand Li of Cloud and Moon*](https://www.cfa.org.cn/eportal/ui?pageId=28667ecb5be14f238d70364a7ede7c69&articleKey=0bb7c6a1df744efc862f815429cbc0a4&columnId=c7b2b75d20ab487aba25f921317e5199) — checks 1947, 126 minutes, black and white, 1.33:1 and main credits; accessed 2026-12-18.
 - [S-CH21] [People’s Daily Online: *Eight Thousand Li of Cloud and Moon* exposes social reality](http://media.people.com.cn/n/2015/0713/c40606-27294325.html) — checks Shi Dongshan’s wartime “quartet”, United Lianhua and Kunlun background; accessed 2026-12-18.
 - [S-CH22] [Digital Film Programme Management Centre: 1948](http://www.dmcc.org.cn/mainSite/js/lszl/zgdydsj/1903n1950n/441971/index.html) — checks the 1948 rankings, July *Myriads of Lights*, September *Spring in a Small Town* and November *Sing-Song Girl Red Peony*; accessed 2026-12-18.
 - [S-CH23] [Survey: Chinese films of the 1930s–40s (industry review)](https://xw.qianzhan.com/analyst/detail/329/190301-6cb7ef88.html) — used only to compare the Kunlun founding and *Spring River* release/admissions account, not as a primary archive; accessed 2026-12-18.
+
 <!-- SOURCES_END -->

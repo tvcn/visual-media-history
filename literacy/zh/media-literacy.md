@@ -46,12 +46,11 @@ content_type: media-literacy
 
 <figure class="article-diagram" data-media-id="media-literacy-core">
   <img src="/images/diagrams/zh/media-literacy.svg" width="1280" height="720" alt="视频核查从保存素材进入来源、证据、情绪框架与转发链四条分支，最后汇入采用、限定、披露或暂停的决定。">
-  <figcaption>看哪里：四条分支能否回到同一证据链；来源可追溯不等于事件被证明，情绪强也不等于证据多。据此做什么：先写下允许陈述的范围，再决定是否转发。图中为 TVCN 原创示意，不是真实案件记录。</figcaption>
+  <figcaption>看四条分支是否能回到同一证据链；来源可追溯不等于事件被证明，情绪强也不等于证据多。先写下允许陈述的范围，再决定是否转发。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-media-literacy-deep-check">
   <img src="/images/diagrams/zh/context-media-literacy-check-zh.svg" width="1280" height="720" alt="媒介素养：一条视频的五个问题 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**冻结命题**；**保存发现现场**。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 任务与结论
@@ -101,10 +100,7 @@ content_type: media-literacy
 
 最终决定：不采用“全城被淹”的结论。若节目讨论传播现象，可使用该视频并提前披露“原始发布者、地点和拍摄时间均未确认；转发数量不证明事件”。如果之后找到同日同地的第一手记录，也先逐项核对，不能一次性恢复原标题。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 42、2026、11、20、9、12 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -150,8 +146,6 @@ content_type: media-literacy
 - 教学例子为虚构；TVCN 未用真实案件验证十个以上账号的传播模型。
 - 最终采用以项目编辑规范、可复核证据和第二人审批为准；法律、医疗与安全指控需专业复核。
 
-
-
 <figure class="article-photo" data-media-id="photo-context-music-studio-music-studio-sound-edited-2020-taken-on" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-music-studio-music-studio-sound-edited-2020-taken-on-400.webp 640w, /assets/media/derived/photo-context-music-studio-music-studio-sound-edited-2020-taken-on-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-music-studio-music-studio-sound-edited-2020-taken-on-800.webp" alt="媒介素养：一条视频的五个问题 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="774" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：媒介素养：一条视频的五个问题。 <span class="media-credit">摄影：Mic JohnsonLP · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -162,10 +156,7 @@ content_type: media-literacy
 <figcaption>图库/纪实示意，不是本页实测：媒介素养：一条视频的五个问题。 <span class="media-credit">摄影：Coyau · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [媒介素养](https://tvcn.org/article/path-literacy/)，下游读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)，横向读 [媒介素养：素养、来源、算法](https://context.tvcn.org/article/deep-media-literacy/)。
-
 ## 参考与延伸阅读
 
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-28 访问。用于核对“适用条件”和“怎么做”中区分来源、信息与批判性提问的素养框架；它不证明本页任何具体视频、账号或事件的真实性，也不要求本页固定的八步流程。 · [存档快照](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
@@ -173,4 +164,3 @@ content_type: media-literacy
 - [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-28 访问。用于核对“决策表”和“验收清单”对独立、准确与不带偏见的判断原则；它不能为某个来源的真实性背书，不能保证按表操作就得到完整事实，也不替代具体事件核查。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 
 <!-- SOURCES_END -->
-

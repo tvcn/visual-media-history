@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china.left-wing
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: 'Left-wing and wartime cinema in 1930s China: reality inside genre'
 summary: 'From The Torrent, The Goddess and Street Angel to wartime documentary and propaganda: how Chinese cinema formed a realist tradition amid social crisis.'
@@ -37,7 +37,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-left-wing-cinema">
-  <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
+  <figcaption>Reading path for Left-wing and wartime cinema in 1930s China: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
 
 ## The short version
@@ -74,12 +74,11 @@ Do not collapse all 1930s progressive films into one kind of propaganda: they we
 For example, key left-wing films appeared in a 4-year run: The Goddess (1934), Children of Troubled Times (1935) and Street Angel (1937), each tying personal stories to social crisis.
 
 <!-- SOURCES_START -->
-## Sources and further reading
+## References and further reading
 
-- [S-CH08] [中国新闻发布：中国电影 120 年——本土发展与国际传播协同共进](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — Used for periodisation, industry and representative works since 1905; a survey article rather than a primary archive. Accessed 18 December 2026.
-- [S-CH04] [上海电影博物馆：馆讯与馆藏展陈](http://www.shfilmmuseum.com/newListType.aspx?type=GNXX) — Used for Shanghai film industry, Shanghai Film Studio and museum exhibition context. Accessed 18 December 2026.
-- [S-CH02] [中国电影博物馆：本馆介绍与展陈资料](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film-history context; not a primary archive for a single film. Accessed 18 December 2026.
-- [S-CH03] [中国电影资料馆（中国电影艺术研究中心）](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the role of the national film archive and academic screenings; not a substitute for prints or period press. Accessed 18 December 2026.
+- [S-CH08] [China News Release: 120 years of Chinese cinema](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — Used for periodisation, industry and representative works since 1905; a survey article rather than a primary archive. Accessed 18 December 2026.
+- [S-CH04] [Shanghai Film Museum: news and exhibitions](http://www.shfilmmuseum.com/newListType.aspx?type=GNXX) — Used for Shanghai film industry, Shanghai Film Studio and museum exhibition context. Accessed 18 December 2026.
+- [S-CH02] [China National Film Museum: about and exhibitions](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film-history context; not a primary archive for a single film. Accessed 18 December 2026.
+- [S-CH03] [China Film Archive (China Film Art Research Center)](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the role of the national film archive and academic screenings; not a substitute for prints or period press. Accessed 18 December 2026.
 
 <!-- SOURCES_END -->
-

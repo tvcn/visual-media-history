@@ -47,28 +47,25 @@ content_type: media-literacy
 
 <figure class="article-diagram" data-media-id="deep-ai-regulation-core">
   <img src="/images/diagrams/zh/deep-ai-regulation.svg" width="1280" height="720" alt="深伪识别：看脸之外看什么与AI 合规：标识、深伪、数据的对照示意图。">
-  <figcaption>对照<a href="https://context.tvcn.org/article/deep-ai-regulation/">AI 合规：标识、深伪、数据</a>：看标识、深伪与数据三项合规要求；再回本页核自己的识别点有没有覆盖牙齿、耳朵、眨眼、背景文字和光影方向，只看脸不算。</figcaption>
+  <figcaption>对照<a href="https://his.tvcn.org/article/deep-ai-regulation/">AI 合规：标识、深伪、数据</a>：看标识、深伪与数据三项合规要求；再回本页核自己的识别点有没有覆盖牙齿、耳朵、眨眼、背景文字和光影方向，只看脸不算。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：再用来源判断：原始视频在哪、谁拍的、有没有未压缩版本
+<p><strong>深伪识别别只看脸；看牙齿、耳朵、眨眼、背景文字和光影方向。</strong></p>
 
-结论：深伪识别别只看脸；看牙齿、耳朵、眨眼、背景文字和光影方向。
+## 先看物理，再看脸
 
-<p><strong>先看物理，再看脸</strong></p>
 <p>再用来源判断：原始视频在哪、谁拍的、有没有未压缩版本。没有来源链，单靠肉眼不能下结论。</p>
 
-## 适用条件
+## 适用范围与边界
 
 <p>不要把“有 AI 痕迹”当成“必然是假”。压缩、美颜、低光也会造成类似瑕疵；结论要写概率和证据，不写“一眼假”。</p>
 
-## 怎么做
+## 操作步骤
 
-<p>看牙齿、耳朵、眨眼、背景文字、光影方向；逐帧看 5 秒，找不自然。</p>
-
-<p>深伪别只看脸；看牙齿、耳朵、眨眼、背景文字和光影方向。</p><ol><li>逐帧看五秒：牙齿是否一排、耳朵是否对称、眨眼是否自然。</li><li>看背景文字、招牌和眼镜反光是否连贯。</li><li>找原始来源、本人回应或第二角度；三项对不上再判高风险。</li></ol>
+<ol><li>逐帧看五秒：牙齿是否一排、耳朵是否对称、眨眼是否自然。</li><li>看背景文字、招牌和眼镜反光是否连贯。</li><li>找原始来源、本人回应或第二角度；三项对不上再判高风险。</li></ol>
 
 ## 边界
 
@@ -77,7 +74,7 @@ content_type: media-literacy
 
 ## 完整例子
 
-条件：TVCN 编写的演练，不是客户案例或实测。逐帧看 5 秒，查牙齿、耳朵、眨眼 3 项物理现象与背景文字、招牌、眼镜反光 3 项连贯性，再查原始来源、本人回应、第二角度 3 项证据。
+设定：TVCN 编写的演练，不是客户案例或实测。逐帧看 5 秒，查牙齿、耳朵、眨眼 3 项物理现象与背景文字、招牌、眼镜反光 3 项连贯性，再查原始来源、本人回应、第二角度 3 项证据。
 
 | 步骤 | 输入与动作 | 可观察结果 |
 |---|---|---|
@@ -88,17 +85,6 @@ content_type: media-literacy
 
 失败对照：第 3 步若 3 项来源都缺却直接判高风险，结论只剩 1 句主观话；退回补 1 个时间码与 1 处部位现象，按 3 项证据分级再判。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 5、3、3、3、1、5 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
-
-| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
-|---|---|---|---|
-| 不要把“有 AI 痕迹”当成“必然是假” | 逐帧看五秒：牙齿是否一排、耳朵是否对称、眨眼是否自然。 | 看背景文字、招牌和眼镜反光是否连贯。 | 五秒逐帧看过牙齿、耳朵和眨眼。 |
-| 别用“看着假”当结论；说出哪几处对不上。 | 找原始来源、本人回应或第二角度；三项对不上再判高风险。 | 别用“看着假”当结论；说出哪几处对不上。 | 背景文字、招牌和眼镜反光的连续性看过。 |
-| 深伪识别别只看脸； | 再用来源判断：原始视频在哪、谁拍的、有没有未压缩版本 | 别用“看着假”当结论；说出哪几处对不上。 | 原始来源、本人回应或第二角度三项对不上。 |
-
 ## 失败与修复
 
 <p>别用「看着假」当结论。把「假」写成时间码与现象：脸、手、动作、声音、节奏各在哪一秒对不上，再由现象决定是重生成、修补还是改镜头。没有时间码和现象，就不要下修复结论。</p>
@@ -106,8 +92,6 @@ content_type: media-literacy
 ## 可复用产出
 
 <a href="../../assets/templates/deepfake-record.zh.md" download>下载深伪识别：看脸之外看什么工作记录模板（Markdown）</a>
-
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
 ## 验收
 
@@ -139,13 +123,10 @@ content_type: media-literacy
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/)，下游读 [平行剪辑：两条线什么时候交叉](https://post.tvcn.org/article/parallel-editing/)，横向读 [平台规则：什么会被限流](https://context.tvcn.org/article/platform-rules/)。
-
 ## 参考与延伸阅读
 
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「先看物理，再看脸」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-26 访问。用于核对「来源边界」一节的术语/方法/规则（路透社信任原则，不是一般创作建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（路透社信任原则，不是一般创作建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 
 <!-- SOURCES_END -->
-

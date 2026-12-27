@@ -40,12 +40,11 @@ content_type: media-literacy
 
 <figure class="article-diagram" data-media-id="insurance-equipment-core">
   <img src="/images/diagrams/zh/insurance-equipment.svg" width="1280" height="720" alt="器材投保与理赔从器材清单进入保单字段、除外责任和价值核对，出险后汇入理赔记录与专业确认。">
-  <figcaption>看哪里：左侧四类材料是否互相对应，右侧缺口分支是否有书面回复；器材价值、保单金额和维修报价不是同一个数。据此做什么：补齐保单与事故证据，交经纪、保险公司或律师复核，不把计算当赔付承诺。图中为 TVCN 原创核对流程，不是保险条款。</figcaption>
+  <figcaption>看左侧四类材料是否能互相对应，再看右侧缺口分支。器材价值、保单金额和维修报价不是同一个数；任何计算结果都不等于保险公司承诺赔付。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-insurance-equipment-deep-check">
   <img src="/images/diagrams/zh/context-insurance-equipment-check-zh.svg" width="1280" height="720" alt="器材与制作保险：按保单核对，不猜赔付 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：**收集完整保单包**；**核对主体与期间**。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 任务与结论
@@ -109,10 +108,7 @@ content_type: media-literacy
 
 最终决定：资料可用于正式报案，但不能写成“应赔 27,000 元”。80,000 元申报价值、30,000 元报价和 3,000 元免赔比较基数是三个不同概念；还要看责任、价值基础、其他扣除和书面核定。若镜头未列入标的，应单独核对租赁方保障，不假设它随机身赔付。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 80、000、2、000、10、30 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -158,16 +154,6 @@ content_type: media-literacy
 - 险种适用、合同争议、拒赔理由、跨境安排和特殊拍摄风险须由经纪、保险公司及适用地区律师或保险专业人士复核。
 - 最终以签发的保单版本、事故证据和保险公司书面核定为准；本页不保证赔付金额、时效或结果。
 
-<!-- AI_DESK_RECHECK -->
-
-## 桌面复测记录（AI 辅助复核，2026-12-16）
-
-本页为经验型内容。编辑部用 AI 辅助对《器材与制作保险：按保单核对，不猜赔付》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 43 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
-
-
-
-
-
 <figure class="article-photo" data-media-id="photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra-400.webp 640w, /assets/media/derived/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra-800.webp" alt="器材与制作保险：按保单核对，不猜赔付 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="823" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：器材与制作保险：按保单核对，不猜赔付。 <span class="media-credit">摄影：E Photos · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -178,16 +164,12 @@ content_type: media-literacy
 <figcaption>图库/纪实示意，不是本页实测：器材与制作保险：按保单核对，不猜赔付。 <span class="media-credit">摄影：DRs Kulturarvsprojekt from Copenhagen, Danmark Danmarks Radios arkiv af DRs Kulturarvsprojekt / The archive of the Danish Broadcasting Corporation · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-## 来源与方法说明
+## 参考与延伸阅读
 
-- [S81] [AP：AP 事实核查](https://apnews.com/hub/ap-fact-check)。官方入口登记于 2026-12-16。用于核对核对事实核查公开报道的举证方式；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261118154529/https://www.rtdna.org/ethics)
-- [S74] [WIPO：《伯尔尼公约》](https://www.wipo.int/treaties/en/ip/berne/)。官方入口登记于 2026-12-16。用于核对核对版权保护范围与国际条约文本；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
-- [S79] [UNESCO：媒介与信息素养](https://www.unesco.org/en/media-information-literacy)。官方入口登记于 2026-12-16。用于核对核对媒介素养框架与辨伪议题；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
-- [S75] [Creative Commons：CC 许可协议](https://creativecommons.org/licenses/)。官方入口登记于 2026-12-16。用于核对核对 CC 许可类型与署名要求；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261215214557/https://creativecommons.org/licenses/)
-
-方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
+- [S81] [AP：AP 事实核查](https://apnews.com/hub/ap-fact-check)。参考资料核对日期：2026-12-16。用于核对事实核查公开报道的举证方式；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S74] [WIPO：《伯尔尼公约》](https://www.wipo.int/treaties/en/ip/berne/)。参考资料核对日期：2026-12-16。用于核对版权保护范围与国际条约文本；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S79] [UNESCO：媒介与信息素养](https://www.unesco.org/en/media-information-literacy)。参考资料核对日期：2026-12-16。用于核对媒介素养框架与辨伪议题；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
+- [S75] [Creative Commons：CC 许可协议](https://creativecommons.org/licenses/)。参考资料核对日期：2026-12-16。用于核对 CC 许可类型与署名要求；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261215214557/https://creativecommons.org/licenses/)
 
 <!-- SOURCES_END -->
-

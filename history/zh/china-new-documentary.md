@@ -35,7 +35,6 @@ related: [context.history.china-documentary-1990s.zh, context.history.china.ethn
 source_kind: sourced
 content_type: historical-analysis
 ---
-
 1990 年代前后，中国纪录片出现了一次明显的语言转向：解说过多、画面配诗的“专题片”逐渐让位于带着摄影机进入现场的记录方式——长时间跟拍、同期声、平视普通人的生活、允许作者保留个人视角。这一转向后来被称为“新纪录片运动”，并与电视栏目的开播互相推动。
 
 <figure class="article-diagram" data-media-id="china-new-documentary-timeline">
@@ -83,9 +82,6 @@ content_type: historical-analysis
 
 拍人物纪录短片时，先决定“你要不要出现在片子里”：作者介入采访、旁白或完全不干预，是三套不同的方法，不能拍摄时随意混用。给被拍摄者留出沉默和日常动作的时间，别用音乐和解说把现场声盖掉。引用新纪录片作品时，核对片名、年份、导演、片长与版权方；若只找到片段或转载视频，不要把它当作完整版本分析。
 
-
-
-
 ## 使用前核对清单
 
 - [ ] 例如，核对 1993 年《生活空间》开播时间时，同时查栏目名、开播年月与播出机构，至少两个独立来源交叉验证。
@@ -93,8 +89,11 @@ content_type: historical-analysis
 - [ ] 把“行业回顾数字”和“原始档案数字”分开标注，注明口径与访问日期。
 
 <!-- SOURCES_START -->
+## 参考与延伸阅读
+
 - [S-CH20] [央视网纪实：张同道《多元共生的纪录时空——20 世纪 90 年代中国纪录片的文化形态与美学特质》](https://jishi.cntv.cn/program/gongzuofang/zhangtongdao/20120118/100505_4.shtml) — 核对《流浪北京》五位人物、《四海为家》与 1990 年代纪录片格局，2026-12-18 访问。
 - [S-CH21] [Chinese Independent Film Archive：《流浪北京》影片页](https://chinaindiefilm.com/films/%E6%B5%81%E6%B5%AA%E5%8C%97%E4%BA%AC/?lang=zh-hans) — 核对 1990 年、70 分钟与吴文光作品年表，2026-12-18 访问。
 - [S-CH22] [中国社会科学文库：时代性互文互动——改革开放 40 年与中国纪录片的发展谱系](https://www.sklib.cn/c/2019-10-08/592159.shtml) — 核对 1993 年 2 月《纪录片编辑室》、5 月《生活空间》开播与平民化时期，2026-12-18 访问。
 - [S-CH23] [Chinese Independent Film Archive：一个人的纪录片历史——中国独立纪录片之我见（PDF）](https://chinaindiefilm.org/wp-content/uploads/2022/09/One-Persons-Documentary-History-My-Views-on-Chinese-Independent-Documentaries.pdf) — 核对《远在北京的家》跟踪拍摄、同期声与北京广播学院背景，2026-12-18 访问。
+
 <!-- SOURCES_END -->

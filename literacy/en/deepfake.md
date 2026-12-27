@@ -5,7 +5,7 @@ type: literacy
 lang: en
 route_role: core
 translation_key: context.literacy.deepfake
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Deepfake Detection: Look Beyond the Face'
 summary: 'Look beyond the face: teeth, ears, blinks, background text, and light direction.'
 slug: deepfake
@@ -16,9 +16,7 @@ canonical_path: /en/article/deepfake/
 status: published
 diagram: /images/diagrams/en/deepfake.svg
 diagram_alt: 'Structure diagram for Deepfake Detection: Look Beyond the Face.'
-diagram_caption: 'Watch "Step through five seconds: are teeth a single" and "Check
-  background text, signs, and reflections in glasses"; judge what old problem it replaced
-  and what new limit it added.'
+diagram_caption: 'The diagram lays out Deepfake Detection: Look Beyond the Face as a working sequence: first, Step through five seconds: are teeth a single row, ears symmetric, blinks natural?; next, Check background text, signs, and reflections in glasses for continuity.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -34,9 +32,9 @@ related: [context.history.digital-cinema, context.law.documentary-ethics, format
 depth: deep
 deep_minutes: 8
 test_context: 'Review setup: Windows 11 + Chrome; checked against public films, scripts
-  and platform pages; not frame-by-frame testing.'
+ and platform pages; not frame-by-frame testing.'
 known_failures: 'Known failures: public case data is incomplete; platform specs and
-  length limits change; re-verify per project.'
+ length limits change; re-verify per project.'
 verified: 2026-11-22
 source_kind: sourced
 content_type: media-literacy
@@ -45,35 +43,32 @@ content_type: media-literacy
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="deepfake-core">
-  <img src="/images/diagrams/en/deepfake.svg" alt="Structure diagram for Deepfake Detection: Look Beyond the Face.">
-  <figcaption>Watch "Step through five seconds: are teeth a single" and "Check background text, signs, and reflections in glasses"; judge what old problem it replaced and what new limit it added.</figcaption>
+ <img src="/images/diagrams/en/deepfake.svg" alt="Structure diagram for Deepfake Detection: Look Beyond the Face.">
+ <figcaption>The diagram lays out Deepfake Detection: Look Beyond the Face as a working sequence: first, Step through five seconds: are teeth a single row, ears symmetric, blinks natural?; next, Check background text, signs, and reflections in glasses for continuity.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-ai-regulation-core">
-  <img src="/images/diagrams/en/deep-ai-regulation.svg" width="1280" height="720" alt="Comparison diagram of Deepfake Detection: Look Beyond the Face and AI compliance: labelling, deepfakes, data.">
-  <figcaption>Compare <a href="https://context.tvcn.org/en/article/deep-ai-regulation/">AI compliance: labelling, deepfakes, data</a>: see the labelling, deepfake and data requirements, then verify here that your detection covers teeth, ears, blinking, background text and light direction; looking at the face alone does not count.</figcaption>
+ <img src="/images/diagrams/en/deep-ai-regulation.svg" width="1280" height="720" alt="Comparison diagram of Deepfake Detection: Look Beyond the Face and AI compliance: labelling, deepfakes, data.">
+ <figcaption>Compare <a href="https://his.tvcn.org/en/article/deep-ai-regulation/">AI compliance: labelling, deepfakes, data</a>: see the labelling, deepfake and data requirements, then verify here that your detection covers teeth, ears, blinking, background text and light direction; looking at the face alone does not count.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Put the history back into a job: archive, restoration, teaching or a short film
+<p><strong>Look beyond the face: teeth, ears, blinks, background text, and light direction.</strong></p>
+<p>Put the history back into a job: archive, restoration, teaching or a short film</p>
 
-Conclusion:Look beyond the face: teeth, ears, blinks, background text, and light direction.
-
-## Conditions
+## Scope and limits
 
 <p>Do not treat an AI artifact as proof of a fake. Compression, beauty filters and low light create similar flaws. State probability and evidence, not "obviously fake."</p>
 
-## Do this
+## How to do it
 
-<p>Check teeth, ears, blinks, background text, and light direction. Watch five seconds frame by frame for anomalies.</p>
-
-<p>Deepfakes are not only about the face. Check teeth, ears, blinking, background text, and light direction.</p><ol><li>Step through five seconds: are teeth a single row, ears symmetric, blinks natural?</li><li>Check background text, signs, and reflections in glasses for continuity.</li><li>Find the original source, a response from the person, or a second angle; if all three fail, treat it as high risk.</li></ol>
+<ol><li>Step through five seconds: are teeth a single row, ears symmetric, blinks natural?</li><li>Check background text, signs, and reflections in glasses for continuity.</li><li>Find the original source, a response from the person, or a second angle; if all three fail, treat it as high risk.</li></ol>
 
 ## Worked example
 
-Conditions: TVCN-authored walkthrough, not a client case or measurement. Step through 5 seconds for 3 physical cues (teeth, ears, blinks) and 3 continuity cues (background text, signs, glasses reflections), then check 3 evidence sources (original, response, second angle).
+Set-up: Step through 5 seconds for 3 physical cues (teeth, ears, blinks) and 3 continuity cues (background text, signs, glasses reflections), then check 3 evidence sources (original, response, second angle).
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -82,28 +77,15 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. Step th
 | 3 | Look for 3 sources: original upload, the person's response and a second angle | Each of 3 sources is marked present or absent with 0 guesses |
 | 4 | Write 3 mismatches as a timecode plus a body part | Each piece of evidence has 1 timecode and 1 location, at least 2 entries |
 
-Failure contrast: If step 3 calls the clip high risk with all 3 sources missing, the verdict is 1 subjective sentence. Add 1 timecode and 1 located cue, then grade the 3 evidence sources before judging.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 5, 3, 3, 3, 1, 5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Do not treat an AI artifact as proof of a fake | Step through five seconds: are teeth a single row, ears symmetric, blinks natural | Check background text, signs, and reflections in glasses for continuity. | Five seconds were stepped through for teeth, ears, and blinking. |
-| Do not conclude "it looks fake"; name the specific mismatches. | Find the original source, a response from the person, or a second angle | Do not conclude "it looks fake"; name the specific mismatches. | Background text, signs, and glasses reflections were checked for continuity. |
-| Look beyond the face: teeth | Put the history back into a job: archive, restoration, teaching or a short film | This English page keeps mainland-China examples where they are part of the method | Original source, a response from the person, and a second angle all fail |
+What goes wrong: If step 3 calls the clip high risk with all 3 sources missing, the verdict is 1 subjective sentence. Add 1 timecode and 1 located cue, then grade the 3 evidence sources before judging.
 
 ## Failure and fix
 
-<p>Do not conclude "it looks fake"; name the specific mismatches.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law.</p></aside>
+<p>Do not conclude "it looks fake"; name the specific mismatches.</p><aside class="regional-note"><p><strong>Reading note for US / UK / EU audiences</strong></p><p>This guide on Deepfake Detection: Look Beyond the Face keeps mainland-China settings where they explain the method; swap in your own market whenever a local equivalent fits better. Platform names are examples, not a ranking: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest. RMB prices stay in RMB for comparison. Rules on contracts, tax, insurance and consent differ by country — confirm the local currency requirements and take local advice before committing.</p></aside>
 
 ## Check
 
-<p>Then check provenance: where is the original, who shot it, is there an uncompressed copy? Without a source chain, the eye alone cannot conclude.</p>
-
-<ul><li>Five seconds were stepped through for teeth, ears, and blinking.</li><li>Background text, signs, and glasses reflections were checked for continuity.</li><li>Original source, a response from the person, and a second angle all fail.</li><li>Apply the Deepfake Detection: Look Beyond the Face check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the Deepfake Detection: Look Beyond the Face exercise so another person can repeat it.</li></ul>
+<ul><li>Five seconds were stepped through for teeth, ears, and blinking.</li><li>Background text, signs, and glasses reflections were checked for continuity.</li><li>Original source, a response from the person, and a second angle all fail.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 <section class="editorial-depth">
@@ -131,13 +113,10 @@ Failure contrast: If step 3 calls the clip high risk with all 3 sources missing,
 </figure>
 
 <!-- SOURCES_START -->
-Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) upstream, [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) downstream and [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/platform-rules/) sideways.
-
 ## References and further reading
 
-- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Check physics before the face" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check terminology and method against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check terminology and method against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check terminology and method against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 
 <!-- SOURCES_END -->
-

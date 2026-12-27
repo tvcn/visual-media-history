@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china.new-documentary
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Since the 1990s: the field and method of China’s New Documentary movement"
 summary: "From *Bumming in Beijing* to *Documentary Editing Room* and *Life Space*, how 1990s documentary turned to sync sound, long observation and an equal gaze at ordinary people."
@@ -36,7 +36,6 @@ related: [context.history.china-documentary-1990s.en, context.history.china.ethn
 source_kind: sourced
 content_type: historical-analysis
 ---
-
 Around 1990 Chinese documentary underwent a visible shift in language: voice-over-heavy “special-topic” films gave way to cameras entering the field — long observation, sync sound, an equal gaze at ordinary life and room for the author’s own perspective. The shift was later called the “New Documentary movement”, and it fed on and was pushed by new TV slots.
 
 <figure class="article-diagram" data-media-id="china-new-documentary-timeline">
@@ -84,9 +83,6 @@ Independent filmmakers kept working in parallel: Wu Wenguang completed *Home Eve
 
 For a character-led documentary short, decide first whether you appear in the film: author-led interview, voice-over, or no intervention are three different methods and should not be mixed casually on location. Give subjects time to be silent and to do ordinary things; do not cover location sound with music and narration. When citing New Documentary works, check title, year, director, running time and rights holder; if you only find clips or reposts, do not analyse them as the complete film.
 
-
-
-
 ## Checks before use
 
 - [ ] For example, for the 1993 launch of *Life Space*, check slot name, launch month and broadcaster against two independent sources.
@@ -94,8 +90,11 @@ For a character-led documentary short, decide first whether you appear in the fi
 - [ ] Separate industry-survey figures from archival figures and state the counting rule and access date.
 
 <!-- SOURCES_START -->
+## References and further reading
+
 - [S-CH20] [CCTV Documentary: Zhang Tongdao, “A plural documentary space — cultural forms and aesthetics of 1990s Chinese documentary”](https://jishi.cntv.cn/program/gongzuofang/zhangtongdao/20120118/100505_4.shtml) — checks the five artists in *Bumming in Beijing*, *Home Everywhere* and the 1990s landscape; accessed 2026-12-18.
 - [S-CH21] [Chinese Independent Film Archive: *Bumming in Beijing* film page](https://chinaindiefilm.com/films/%E6%B5%81%E6%B5%AA%E5%8C%97%E4%BA%AC/?lang=zh-hans) — checks 1990, 70 minutes and Wu Wenguang’s filmography; accessed 2026-12-18.
 - [S-CH22] [CASS Library: Intertextual interaction with the era — 40 years of reform and Chinese documentary](https://www.sklib.cn/c/2019-10-08/592159.shtml) — checks the February 1993 launch of *Documentary Editing Room* and May 1993 launch of *Life Space*; accessed 2026-12-18.
 - [S-CH23] [Chinese Independent Film Archive: One person’s documentary history (PDF)](https://chinaindiefilm.org/wp-content/uploads/2022/09/One-Persons-Documentary-History-My-Views-on-Chinese-Independent-Documentaries.pdf) — checks *A Home Far From Home*, long-term observation, sync sound and the Beijing Broadcasting Institute background; accessed 2026-12-18.
+
 <!-- SOURCES_END -->

@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china.spring-gala
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: 'The 1983 Spring Festival Gala: how a live show became a family ritual'
 summary: 'From the first live CCTV Spring Festival Gala on 12 February 1983 and Li Guyi’s “Xianglian” to the golden age of TV drama: how Chinese television created shared national time.'
@@ -37,7 +37,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-spring-festival-gala">
-  <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
+  <figcaption>Reading path for The 1983 Spring Festival Gala: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
 
 ## The short version
@@ -74,12 +74,11 @@ Do not picture the first Gala as a modern arena concert: the studio, lighting an
 For example, the first CCTV Spring Festival Gala aired on 12 February 1983 and ran about 4 hours; the yearly broadcast still starts at 20:00 on New Year Eve, 40 years later.
 
 <!-- SOURCES_START -->
-## Sources and further reading
+## References and further reading
 
-- [S-CH06] [央视新闻：春晚初印象丨35 年前的那一朵朵芳华](https://m.news.cctv.com/2018/02/03/ARTIP5rPBXkcrR5nUXIVbZh7180203.shtml) — Used for the background of the first live CCTV Spring Festival Gala on 12 February 1983. Accessed 18 December 2026.
-- [S-CH09] [光明网：央视第一届春节联欢晚会](https://news.gmw.cn/2018-10/19/content_31778721.htm) — Used to cross-check the broadcast and programme context of the first 1983 Gala. Accessed 18 December 2026.
-- [S-CH05] [央视新闻：百年瞬间丨中央电视台正式开播](https://m.news.cctv.com/2021/09/01/ARTIVW0qykkmDb12WhokHqbB210901.shtml) — Used for the 2 September 1958 launch of Beijing Television, Shen Li’s broadcast and early studio conditions. Accessed 18 December 2026.
-- [S-CH08] [中国新闻发布：中国电影 120 年——本土发展与国际传播协同共进](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — Used for periodisation, industry and representative works since 1905; a survey article rather than a primary archive. Accessed 18 December 2026.
+- [S-CH06] [CCTV News: first impressions of the Spring Festival Gala](https://m.news.cctv.com/2018/02/03/ARTIP5rPBXkcrR5nUXIVbZh7180203.shtml) — Used for the background of the first live CCTV Spring Festival Gala on 12 February 1983. Accessed 18 December 2026.
+- [S-CH09] [Guangming Online: the first CCTV Spring Festival Gala](https://news.gmw.cn/2018-10/19/content_31778721.htm) — Used to cross-check the broadcast and programme context of the first 1983 Gala. Accessed 18 December 2026.
+- [S-CH05] [CCTV News: 100 Moments — CCTV goes on air](https://m.news.cctv.com/2021/09/01/ARTIVW0qykkmDb12WhokHqbB210901.shtml) — Used for the 2 September 1958 launch of Beijing Television, Shen Li’s broadcast and early studio conditions. Accessed 18 December 2026.
+- [S-CH08] [China News Release: 120 years of Chinese cinema](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — Used for periodisation, industry and representative works since 1905; a survey article rather than a primary archive. Accessed 18 December 2026.
 
 <!-- SOURCES_END -->
-

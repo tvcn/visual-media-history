@@ -36,7 +36,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-left-wing-cinema">
-  <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
+  <figcaption>「1930 年代左翼电影与抗战影像」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
 
 ## 先看结论
@@ -81,4 +81,3 @@ content_type: historical-analysis
 - [S-CH03] [中国电影资料馆（中国电影艺术研究中心）](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — 用于核对国家级电影档案机构与学术放映定位，不替代影片拷贝或当年报刊。 2026-12-18 访问。
 
 <!-- SOURCES_END -->
-

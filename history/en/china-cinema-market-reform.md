@@ -5,10 +5,10 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china-cinema-market-reform
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Market reform in Chinese cinema, 1993–2002: four walls come down"
-summary: "From the 1993 No. 3 document ending centralised distribution and the 1994 revenue-sharing imports to the 1997 single-film licence and the 2002 cinema-chain rollout: how distribution, exhibition, imports and production access were rebuilt in sequence."
+summary: "Drawing on policy documents and box-office data, from the 1993 No. 3 document ending centralised distribution and the 1994 revenue-sharing imports to the 1997 single-film licence and the 2002 cinema-chain rollout: how distribution, exhibition, imports and production access were rebuilt in sequence."
 slug: china-cinema-market-reform
 aliases:
 - china-cinema-market-reform
@@ -74,7 +74,7 @@ Freeing distribution was not enough while cinemas remained isolated single sites
 
 ### Wall 3: imports as a transfusion, not a substitute (1994)
 
-The 1994 revenue-sharing import policy is often treated as the symbol of reform. The first film, <em>The Fugitive</em>, reportedly earned about RMB 25.8 million in 1994; <em>Titanic</em> took about RMB 359 million in 1998. Imports brought audiences back and supplied cash for cinema upgrades, but they also squeezed domestic films. More precisely, imports were a short-term “cash-flow and cinema-habit repair device”; long-term structure depended on production access and chains.
+The 1994 revenue-sharing import policy is often treated as the symbol of reform. For example, the first film, <em>The Fugitive</em>, reportedly earned about RMB 25.8 million in 1994, while <em>Titanic</em> took about RMB 359 million in 1998. Imports brought audiences back and supplied cash for cinema upgrades, but they also squeezed domestic films. More precisely, imports were a short-term “cash-flow and cinema-habit repair device”; long-term structure depended on production access and chains.
 
 ### Wall 4: production access (1997)
 
@@ -102,9 +102,8 @@ The 1997 single-film licence let non-studio organisations apply to make films, a
 - [ ] Separate national policy, regional pilots and individual film cases; do not generalise from one title’s gross.
 - [ ] Present both gains and costs, and state the statistical source and scope.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
 - [S-CH20] [National Film Administration: Implementation Rules for Reforming Film Distribution and Exhibition (trial)](https://www.chinafilm.gov.cn/xxgk/zcfg/gfxwj/dyfxfyjck/200112/t20011218_1490.html) — chain thresholds and the 2002 timetable, accessed 2026-12-18.
 - [S-CH21] [Xinhua: 40 years of reform and opening in Chinese cinema](https://www.xinhuanet.com/zgjx/2018-11/29/c_137639176.htm) — 1993/1994 reform documents, revenue-sharing imports and box-office figures, accessed 2026-12-18.

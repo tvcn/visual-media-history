@@ -5,10 +5,10 @@ type: literacy
 lang: en
 route_role: core
 translation_key: context.literacy.clickbait
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Clickbait: What the Title Promises, What the Body Gives'
 summary: Clickbait promises a strong result and delivers a weak example; summarize
-  title and body separately.
+ title and body separately.
 slug: clickbait
 aliases:
 - clickbait
@@ -17,7 +17,7 @@ canonical_path: /en/article/clickbait/
 status: published
 diagram: /images/diagrams/en/clickbait.svg
 diagram_alt: 'Work map for Clickbait: What the Title Promises, What the Body Gives: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'The diagram lays out Clickbait: What the Title Promises, What the Body Gives as a working sequence: first, Rewrite the title as a promise and the body as evidence; next, Check whether they describe the same thing and whether the evidence supports the promise.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,27 +35,23 @@ related: [context.law.contract-scope, context.rights.copyright, formats.document
 source_kind: sourced
 content_type: media-literacy
 ---
-<!-- DEEP_DIVE_START -->
 <p>A usable hook is not "you will never guess," but "at 0:37 he turns the camera around." It promises a moment that exists so the viewer can find it.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="clickbait-core">
-  <img src="/images/diagrams/en/clickbait.svg" width="1280" height="720" alt="Work map for Clickbait: What the Title Promises, What the Body Gives: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/clickbait.svg" width="1280" height="720" alt="Work map for Clickbait: What the Title Promises, What the Body Gives: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-clickbait-deep-check">
-  <img src="/images/diagrams/en/context-clickbait-check-en.svg" width="1280" height="720" alt="Clickbait: What the Title Promises, What the Body Gives three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Rewrite the title as a promise and the body…; Check whether they describe the same thing…. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-clickbait-check-en.svg" width="1280" height="720" alt="Clickbait: What the Title Promises, What the Body Gives three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>Clickbait promises a strong result and delivers a weak example; summarize title and body separately.</strong></p>
 
-Conclusion:Clickbait promises a strong result and delivers a weak example; summarize title and body separately.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. Rewrite the title as a promise and the body as evidence
 2. Check whether they describe the same thing and whether the evidence supports the promise
 3. If the title promises A and the body gives B, it is clickbait
@@ -63,42 +59,14 @@ Conclusion:Clickbait promises a strong result and delivers a weak example; summa
 <p><strong>A hook points to a real moment in the film</strong></p>
 <p>Write the payoff at the same time: which second, what happens. If no payoff can be written, it is still a click trap.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | A hook may create suspense, not false facts. If the title says "failed" and the film succeeds, that is not suspense; it is deception |
-| Field conditions | Write one sentence for the headline and one for the body. If the headline promises A and the body gives B, it is clickbait | Do not just call the title exaggerated; name the evidence the body is missing |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+## Scope and limits
 
 <p>A hook may create suspense, not false facts. If the title says "failed" and the film succeeds, that is not suspense; it is deception.</p>
+<ul><li>Do not just call the title exaggerated; name the evidence the body is missing</li></ul>
 
-## Do this
+## How to do it
 
-<p>Write one sentence for the headline and one for the body. If the headline promises A and the body gives B, it is clickbait.</p>
-
-<p>Clickbait promises a strong result and delivers a weak example. Write one sentence for the title and one for the body.</p><ol><li>Rewrite the title as a promise and the body as evidence.</li><li>Check whether they describe the same thing and whether the evidence supports the promise.</li><li>If the title promises A and the body gives B, it is clickbait.</li></ol>
-
-## Worked example
-
-Conditions: Clickbait promises a strong result and delivers a weak example;
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Rewrite the title as a promise and the body as evidence | [ ] The title is rewritten as a promise and the body as evidence |
-| 2 | Check whether they describe the same thing and whether the evidence supports the promise | [ ] They describe the same thing and the evidence supports the promise |
-| 3 | If the title promises A and the body gives B, it is clickbait | [ ] You can name where the title promises A and the body gives B |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| A hook may create suspense, not false facts. | Rewrite the title as a promise and the body as evidence | Check whether they describe the same thing and whether the evidence supports the promise | [ ] The title is rewritten as a promise and the body as evidence |
-| Do not just call the title exaggerated; name the evidence the body is missing | If the title promises A and the body gives B, it is clickbait | Do not just call the title exaggerated; name the evidence the body is missing | [ ] They describe the same thing and the evidence supports the promise |
-| Clickbait promises a strong result and delivers a weak example; | Write title as a promise, body as evidence, then check they match | Do not just call the title exaggerated; name the evidence the body is missing | [ ] You can name where the title promises A and the body gives B |
+<ol><li>Rewrite the title as a promise and the body as evidence.</li><li>Check whether they describe the same thing and whether the evidence supports the promise.</li><li>If the title promises A and the body gives B, it is clickbait.</li></ol>
 
 ## Failure and fix
 
@@ -114,18 +82,7 @@ Conditions: Clickbait promises a strong result and delivers a weak example;
 
 <a href="../../../assets/templates/clickbait-record.en.md" download>Download the Clickbait: What the Title Promises, What the Body Gives work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "A hook may create suspense, not false facts.", with "Rewrite the title as a promise and the body as evidence" as the first action and "[ ] The title is rewritten as a promise and the body as evidence" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The title is rewritten as a promise and the body as evidence" and note the date, conditions and observed result while running "Rewrite the title as a promise and the body as evidence.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] The title is rewritten as a promise and the body as evidence
-- [ ] They describe the same thing and the evidence supports the promise
-- [ ] You can name where the title promises A and the body gives B
-- [ ] Source boundary and conditions are written down
 
 <ul><li>The title is rewritten as a promise and the body as evidence.</li><li>They describe the same thing and the evidence supports the promise.</li><li>You can name where the title promises A and the body gives B.</li></ul>
 
@@ -135,15 +92,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [The Title Says Nothing](https://tvcn.org/en/article/method-title-boring/) upstream, [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) downstream and [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/platform-rules/) sideways.
-
-- Apply the Clickbait: What the Title Promises, What the Body Gives check to one new case and write down the evidence.
-
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A hook points to a real moment in the film" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check terminology and method against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check terminology and method against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 
 <!-- SOURCES_END -->
-

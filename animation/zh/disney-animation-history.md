@@ -1,0 +1,80 @@
+---
+id: animation.history.disney-animation-history
+site: animation
+type: article
+lang: zh
+route_role: core
+translation_key: animation.history.disney-animation-history
+translation_status: source
+title: "迪士尼动画史：从短片到长片，再到 3D 转型"
+summary: "迪士尼动画从 1928 年短片、1937 年首部手绘长片、歌舞结构到 1995 年皮克斯 3D 长片的四个转折，附制作流程与争议。"
+slug: disney-animation-history
+aliases: [disney-animation-history]
+canonical_site: animation
+canonical_path: /article/disney-animation-history/
+status: published
+diagram: /images/diagrams/zh/disney-animation-history.svg
+diagram_alt: 迪士尼动画：短片、长片、电视与 3D 转型
+diagram_caption: 1928 米奇—1937《白雪公主》—1955 电视/乐园—1995《玩具总动员》。
+difficulty: intermediate
+stage: context
+format: short-film
+authors: [TVCN 编辑部]
+last_verified: '2026-12-27'
+review_due: '2027-06-25'
+sources: [S-DIS, S-GHIB, S-PIX]
+depth: deep
+deep_minutes: 10
+related: []
+source_kind: sourced
+content_type: historical-analysis
+---
+<!-- DEEP_DIVE_START -->
+<p>任务与结论：结论：迪士尼的优势不只是画得好，而是把动画变成可复制的长片工业：故事板、歌舞段落、角色品牌与发行体系一起工作。</p>
+<!-- DIAGRAM_START -->
+<h2>图解</h2>
+<figure class="article-diagram" data-media-id="disney-animation-history-core">
+  <img src="/images/diagrams/zh/disney-animation-history.svg" width="1280" height="720" alt="迪士尼动画：短片、长片、电视与 3D 转型">
+  <figcaption>1928 米奇—1937《白雪公主》—1955 电视/乐园—1995《玩具总动员》。</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+1928 年《威利号汽船》让同步声音与米奇走红；1937 年《白雪公主和七个小矮人》证明动画长片能吸引家庭观众并收回成本；1995 年《玩具总动员》由皮克斯制作、迪士尼发行，开启 3D 长片时代。
+
+| 节点 | 作品/事件 | 工业意义 |
+| --- | --- | --- |
+| 1928 | 《威利号汽船》 | 同步声音与卡通明星结合 |
+| 1937 | 《白雪公主和七个小矮人》 | 手绘长片成为可复制的商业模式 |
+| 1955 | 迪士尼乐园开园、电视节目扩张 | 角色进入电视与线下体验 |
+| 1995 | 《玩具总动员》 | 皮克斯 3D 长片由迪士尼发行，行业转向 |
+
+## 操作步骤
+
+1. **先看故事板**：长片把分镜、角色设计与歌舞段落作为并行开发流程，而不是画完再想故事。
+2. **把歌曲当叙事结构**：歌舞不是插入，而是推进人物愿望与冲突的节拍。
+3. **理解角色品牌**：一个角色可以跨短片、长片、电视与乐园，形成长期资产。
+4. **区分迪士尼与皮克斯**：1995 年后 3D 长片由皮克斯等工作室制作，迪士尼负责发行与品牌体系。
+
+例如《白雪公主和七个小矮人》（1937）片长约 83 分钟，制作周期约 3 年、动用 300 多名动画与辅助人员（据公开资料），它证明 1 部动画长片的票房可以覆盖高成本。
+
+- 把迪士尼风格等同于“所有美国动画”
+- 只学角色造型，不学故事板与歌舞结构
+- 忽略 1990 年代后迪士尼与皮克斯的制作/发行分工
+
+- [ ] 能说出 4 个关键转折与年份
+- [ ] 能解释故事板与歌舞段落的作用
+- [ ] 能区分迪士尼本厂与皮克斯
+- [ ] 引用数据时注明来源与口径
+
+## 证据边界
+
+本文属于历史综述，依据文末公开来源梳理脉络与争议；具体年份、票房、奖项、人物归属与数据口径仍应以一手资料复核，不宜把综述中的概括当作唯一结论。
+
+<!-- SOURCES_START -->
+## 参考与延伸阅读
+
+- [1. 迪士尼动画研究公开资料](https://www.disneyanimation.com/（核对迪士尼动画片目、制作技术与公开访谈）) — 官方公开页面
+- [2. 吉卜力工作室官方资料](https://www.ghibli.jp/（核对日本动画作品年表与制作信息）) — 官方公开页面
+- [3. Pixar 官方技术资料](https://www.pixar.com/（核对皮克斯长片年表与公开技术说明）) — 官方公开页面
+
+<!-- SOURCES_END -->

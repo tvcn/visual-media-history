@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.history.principles
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: 'The twelve principles and timing: from Disney to digital animation'
 summary: 'How squash and stretch, anticipation, follow-through, ease in and out and other principles moved from hand-drawn experience into a shared language across 2D, 3D and motion graphics.'
@@ -36,7 +36,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-principles">
-  <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
+  <figcaption>Reading path for the twelve principles and timing: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
 
 ## The short version
@@ -73,11 +73,10 @@ Do not treat the twelve principles as “must look like Disney”: they describe
 For example, a 24-frame walk cycle drawn on twos uses 12 drawings for 1 second; a 3-second action needs 36 drawings, and holding the top pose for 2 frames makes the weight read.
 
 <!-- SOURCES_START -->
-## Sources and further reading
+## References and further reading
 
-- [S-AN09] [Walt Disney Animation Studios 官网](https://www.disneyanimation.com/) — Used for Disney animated features and studio tradition context. Accessed 18 December 2026.
-- [S-AN08] [Pixar Animation Studios 官网](https://www.pixar.com/) — Used for filmography and studio background such as Toy Story; not a technical white paper. Accessed 18 December 2026.
-- [S-AN10] [ACM SIGGRAPH 官网](https://www.siggraph.org/) — Used to locate computer graphics and digital animation resources; not a substitute for specific papers or software documentation. Accessed 18 December 2026.
+- [S-AN09] [Walt Disney Animation Studios official site](https://www.disneyanimation.com/) — Used for Disney animated features and studio tradition context. Accessed 18 December 2026.
+- [S-AN08] [Pixar Animation Studios official site](https://www.pixar.com/) — Used for filmography and studio background such as Toy Story; not a technical white paper. Accessed 18 December 2026.
+- [S-AN10] [ACM SIGGRAPH official site](https://www.siggraph.org/) — Used to locate computer graphics and digital animation resources; not a substitute for specific papers or software documentation. Accessed 18 December 2026.
 
 <!-- SOURCES_END -->
-

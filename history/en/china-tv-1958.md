@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china.tv-1958
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: 'China’s TV launch in 1958: from a makeshift studio to the family screen'
 summary: 'Using Beijing Television’s trial broadcasts in May 1958 and official launch on 2 September 1958, this page shows how Chinese television began with almost no technology, trained staff or programme formats.'
@@ -37,7 +37,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-tv-1958">
-  <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
+  <figcaption>Reading path for China’s TV launch in 1958: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
 
 ## The short version
@@ -74,12 +74,11 @@ Do not treat 1958 as television’s mature starting point: TV sets were extremel
 For example, Beijing Television began test broadcasts on 1 May 1958 and launched its formal service on 2 September 1958; early evening schedules often ran only 2–3 hours.
 
 <!-- SOURCES_START -->
-## Sources and further reading
+## References and further reading
 
-- [S-CH05] [央视新闻：百年瞬间丨中央电视台正式开播](https://m.news.cctv.com/2021/09/01/ARTIVW0qykkmDb12WhokHqbB210901.shtml) — Used for the 2 September 1958 launch of Beijing Television, Shen Li’s broadcast and early studio conditions. Accessed 18 December 2026.
-- [S-CH06] [央视新闻：春晚初印象丨35 年前的那一朵朵芳华](https://m.news.cctv.com/2018/02/03/ARTIP5rPBXkcrR5nUXIVbZh7180203.shtml) — Used for the background of the first live CCTV Spring Festival Gala on 12 February 1983. Accessed 18 December 2026.
-- [S-CH03] [中国电影资料馆（中国电影艺术研究中心）](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the role of the national film archive and academic screenings; not a substitute for prints or period press. Accessed 18 December 2026.
-- [S-CH08] [中国新闻发布：中国电影 120 年——本土发展与国际传播协同共进](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — Used for periodisation, industry and representative works since 1905; a survey article rather than a primary archive. Accessed 18 December 2026.
+- [S-CH05] [CCTV News: 100 Moments — CCTV goes on air](https://m.news.cctv.com/2021/09/01/ARTIVW0qykkmDb12WhokHqbB210901.shtml) — Used for the 2 September 1958 launch of Beijing Television, Shen Li’s broadcast and early studio conditions. Accessed 18 December 2026.
+- [S-CH06] [CCTV News: first impressions of the Spring Festival Gala](https://m.news.cctv.com/2018/02/03/ARTIP5rPBXkcrR5nUXIVbZh7180203.shtml) — Used for the background of the first live CCTV Spring Festival Gala on 12 February 1983. Accessed 18 December 2026.
+- [S-CH03] [China Film Archive (China Film Art Research Center)](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the role of the national film archive and academic screenings; not a substitute for prints or period press. Accessed 18 December 2026.
+- [S-CH08] [China News Release: 120 years of Chinese cinema](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — Used for periodisation, industry and representative works since 1905; a survey article rather than a primary archive. Accessed 18 December 2026.
 
 <!-- SOURCES_END -->
-

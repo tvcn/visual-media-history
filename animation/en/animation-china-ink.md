@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.history.china-ink
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: 'Ink-wash animation: from Baby Tadpoles to Feeling from Mountain and Water'
 summary: 'How ink-wash animation combined rice-paper diffusion, layered photography and frame-by-frame motion before computers, and why the technique resists simple copying.'
@@ -37,7 +37,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-ink">
-  <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
+  <figcaption>Reading path for ink-wash animation: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
 
 ## The short version
@@ -69,7 +69,7 @@ Ink-wash animation was not made by placing a whole sheet of rice paper under the
 - [ ] Export foreground, character, background and mist as separate layers with alpha and a high-resolution master.
 - [ ] Before mobile release, check the lightest ink gradations on both bright and dark screens.
 
-## Decision table
+## When to choose which
 
 | Approach | Best for | Main limit |
 | --- | --- | --- |
@@ -82,12 +82,11 @@ Ink-wash animation was not made by placing a whole sheet of rice paper under the
 For example, *Where Is Mama* (1960) and *Three Monks* (1981) both used layered ink painting and frame-by-frame shooting, running about 15 and 20 minutes. To test a remake, shoot 1 short passage on 3 transparent layers at 24 fps, check whether ink edges stay stable, then decide whether to scale up.
 
 <!-- SOURCES_START -->
-## Sources and further reading
+## References and further reading
 
-- [S-AN01] [中工网：奇迹背后，中国动画百年路的文化觉醒与突围](https://www.workercn.cn/c/2025-02-18/8458338.shtml) — Checks the early-1960s development of ink-wash animation and the Qi Baishi reference behind *Baby Tadpoles Look for Their Mother*; a secondary survey report. Accessed 18 December 2026.
-- [S-AN02] [央视网：童心回放《小蝌蚪找妈妈》节目页](https://www.cntv.cn/program/txhf/20051017/101805.shtml) — Used for the 1960 Shanghai Animation Film Studio release, colour ink technique and award information. Accessed 18 December 2026.
-- [S-AN03] [人民日报：从《小蝌蚪找妈妈》说中国水墨动画片](http://paper.people.com.cn/fcyym/pc/attachement/202602/06/71a588e4-6a17-4f3e-89f8-72dbd8d29e2f.pdf) — Used for the origin and technique of “China’s first ink-wash animation”; a retrospective feature. Accessed 18 December 2026.
-- [S-AN04] [上海美术电影制片厂官网](https://ani-sh.com/) — Used as an entry point to the Shanghai Animation Film Studio film library and institutional history; exact dates should be checked against credits and archive catalogues. Accessed 18 December 2026.
+- [S-AN01] [Workers' Daily (workercn.cn): China's animation century](https://www.workercn.cn/c/2025-02-18/8458338.shtml) — Checks the early-1960s development of ink-wash animation and the Qi Baishi reference behind *Baby Tadpoles Look for Their Mother*; a secondary survey report. Accessed 18 December 2026.
+- [S-AN02] [CCTV.com: "Baby Tadpoles Look for Their Mother" programme page](https://www.cntv.cn/program/txhf/20051017/101805.shtml) — Used for the 1960 Shanghai Animation Film Studio release, colour ink technique and award information. Accessed 18 December 2026.
+- [S-AN03] [People's Daily: ink-wash animation from "Baby Tadpoles Look for Their Mother"](http://paper.people.com.cn/fcyym/pc/attachement/202602/06/71a588e4-6a17-4f3e-89f8-72dbd8d29e2f.pdf) — Used for the origin and technique of “China’s first ink-wash animation”; a retrospective feature. Accessed 18 December 2026.
+- [S-AN04] [Shanghai Animation Film Studio official site](https://ani-sh.com/) — Used as an entry point to the Shanghai Animation Film Studio film library and institutional history; exact dates should be checked against credits and archive catalogues. Accessed 18 December 2026.
 
 <!-- SOURCES_END -->
-

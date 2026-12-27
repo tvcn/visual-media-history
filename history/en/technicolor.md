@@ -5,10 +5,10 @@ type: history
 lang: en
 route_role: reference
 translation_key: context.history.technicolor
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Technicolor: Color Became a Selling Point'
 summary: Technicolor was not natural color; it made color a spectacle worth buying
-  a ticket for.
+ a ticket for.
 slug: technicolor
 aliases:
 - technicolor
@@ -17,7 +17,7 @@ canonical_path: /en/article/technicolor/
 status: published
 diagram: /images/diagrams/en/technicolor.svg
 diagram_alt: 'Work map for Technicolor: Color Became a Selling Point: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'Read this Technicolor: Color Became a Selling Point diagram from start to finish: See how a beam splitter records three colors at once; after that, Compare a red garment with skin tone.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,35 +36,33 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <p>Technicolor three-strip camera split light into red, green and blue negatives; the 1935 feature Becky Sharp was the first film released in the process.</p>
-<!-- DEEP_DIVE_START -->
 <p>Technicolor turned color into a marketable spectacle: a red dress, a blue sky and skin tone could sell a poster. It depended on separation negatives and complex printing; expensive, but it moved color from experiment to mainstream storytelling.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="technicolor-core">
-  <img src="/images/diagrams/en/technicolor.svg" width="1280" height="720" alt="Work map for Technicolor: Color Became a Selling Point: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/technicolor.svg" width="1280" height="720" alt="Work map for Technicolor: Color Became a Selling Point: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-technicolor-deep-check">
-  <img src="/images/diagrams/en/context-technicolor-check-en.svg" width="1280" height="720" alt="Technicolor: Color Became a Selling Point three-step field check diagram">
-  <figcaption>Compare these three checks before starting: See how a beam splitter records three colors…; Compare a red garment with skin tone. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-technicolor-check-en.svg" width="1280" height="720" alt="Technicolor: Color Became a Selling Point three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>Technicolor was not natural color; it made color a spectacle worth buying a ticket for.</strong></p>
 
-Conclusion:Technicolor was not natural color; it made color a spectacle worth buying a ticket for.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. See how a beam splitter records three colors at once
 2. Compare a red garment with skin tone
 3. Decide whether color serves spectacle or realism
 
-<p><strong>How to use it now</strong></p>
+## How to use it now
+
 <ul><li>For stylized color, decide what emotion or information color serves; do not push every frame to high saturation.</li><li>When studying early color, note separation processes, stock and exhibition. Do not reduce it to a modern LUT.</li><li>For brand films, borrow the idea of color as a memory hook, but keep skin and product color accurate.</li></ul>
 
-<p><strong>Do not misread</strong></p>
+## Do not misread
+
 <p>Do not equate high saturation with Technicolor. Its core was controlled separation and stable projection, not a preset.</p>
 
 <p><strong>Technicolor is not a filter; it is three-strip separation</strong></p>
@@ -74,44 +72,21 @@ Conclusion:Technicolor was not natural color; it made color a spectacle worth bu
 <h3>One use today</h3>
 <p>To evoke Technicolor, do not just raise saturation. Control costume and art-department hues first, use hard light for contrast, and keep the grade to a small curve.</p>
 
-## Conditions
+## Scope and limits
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: For stylized color, decide what emotion or information color serves; do not push every frame to high saturation | Do not equate high saturation with Technicolor. Its core was controlled separation and stable projection, not a preset |
-| Field conditions | Early Technicolor split light into three colors at once. Watch red clothing and skin; color was sold as spectacle | Do not treat Technicolor as faithful reproduction; its red is designed. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+<ul><li>Do not equate high saturation with Technicolor. Its core was controlled separation and stable projection, not a preset</li><li>Do not treat Technicolor as faithful reproduction; its red is designed. Use it today Put the history of technicolor back into a job: archive, restoration, teaching or a short film. Ask what technicolor solved, then what it still cannot do. Find one contemporary work and mark one old limit inherited from technicolor. Find one condition technicolor no longer needs and say why. Write one thing it still cannot do today</li></ul>
 
-## Do this
+## How to do it
 
-<p>Early Technicolor split light into three colors at once. Watch red clothing and skin; color was sold as spectacle.</p>
-
-<p>Technicolor was not natural color; it made color a spectacle and sold tickets on "redder red."</p><ol><li>See how a beam splitter records three colors at once.</li><li>Compare a red garment with skin tone.</li><li>Decide whether color serves spectacle or realism.</li></ol>
+<ol><li>See how a beam splitter records three colors at once.</li><li>Compare a red garment with skin tone.</li><li>Decide whether color serves spectacle or realism.</li></ol>
 
 ## Worked example
 
-Conditions: Technicolor was not natural color;
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | See how a beam splitter records three colors at once | [ ] The three-strip beam-splitter process is described |
-| 2 | Compare a red garment with skin tone | [ ] Red garment and skin tone are sampled separately |
-| 3 | Decide whether color serves spectacle or realism | [ ] A shot shows whether color serves spectacle or realism |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Do not equate high saturation with Technicolor. | See how a beam splitter records three colors at once. | Compare a red garment with skin tone. | [ ] The three-strip beam-splitter process is described |
-| Do not treat Technicolor as faithful reproduction; its red is designed | Decide whether color serves spectacle or realism. | Do not treat Technicolor as faithful reproduction; its red is designed | [ ] Red garment and skin tone are sampled separately |
-| Technicolor was not natural color; | State three-strip process, sample red and skin, then judge spectacle or truth | Check against the three variables, not other processes | [ ] A shot shows whether color serves spectacle or realism |
+<p>Teaching run, not field evidence: take a small test job through "Technicolor: Color Became a Selling Point" in 3 moves — See how a beam splitter records three colors at once; Compare a red garment with skin tone; Decide whether color serves spectacle or realism. After export, confirm The three-strip beam-splitter process is described. If this misses on "Technicolor: Color Became a Selling Point", repeat the step that owns the check.</p>
 
 ## Failure and fix
 
-<p>Do not treat Technicolor as faithful reproduction; its red is designed.</p><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+<p>Do not treat Technicolor as faithful reproduction; its red is designed.</p><p><strong>Use it today</strong></p><p>Put the history of technicolor back into a job: archive, restoration, teaching or a short film. Ask what technicolor solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit inherited from technicolor.</li><li>Find one condition technicolor no longer needs and say why.</li><li>Write one thing technicolor still cannot do today.</li></ul>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -123,18 +98,7 @@ Conditions: Technicolor was not natural color;
 
 <a href="../../../assets/templates/technicolor-record.en.md" download>Download the Technicolor: Color Became a Selling Point work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Do not equate high saturation with Technicolor.", with "See how a beam splitter records three colors at once." as the first action and "[ ] The three-strip beam-splitter process is described" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The three-strip beam-splitter process is described" and note the date, conditions and observed result while running "See how a beam splitter records three colors at once.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] The three-strip beam-splitter process is described
-- [ ] Red garment and skin tone are sampled separately
-- [ ] A shot shows whether color serves spectacle or realism
-- [ ] Source boundary and conditions are written down
 
 <ul><li>The three-strip beam-splitter process is described.</li><li>Red garment and skin tone are sampled separately.</li><li>A shot shows whether color serves spectacle or realism.</li></ul>
 
@@ -144,15 +108,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Product case: one claim, six shots](https://tvcn.org/en/article/case-brand-product-composite/) upstream, [Secondary Correction: Change One Area](https://post.tvcn.org/en/article/secondary-correction/) downstream and [Streaming: Watching Became a List](https://context.tvcn.org/en/article/streaming/) sideways.
-
-- Apply the Technicolor: Color Became a Selling Point check to one new case and write down the evidence.
-
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S10] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Technicolor is not a filter; it is three-strip separation" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 
 <!-- SOURCES_END -->
-

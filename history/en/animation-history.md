@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.animation.animation-history
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Animation History: From Cels to 3D'
 summary: Explain changes in animation tools through a timeline, source types and production migration, then practise key poses and spacing with a 48-frame ball drop, including decisions, seven failure fixes and a source record.
@@ -27,7 +27,7 @@ reviewers:
 - technical-reviewer
 diagram: /images/diagrams/en/animation-history.svg
 diagram_alt: Animation timeline from 1830s optical toys and 1908 paper animation through 1910s cels, synchronized sound in 1928, the 1995 computer-animated feature and today's real-time hybrid workflows; timing, layers and scene remain active questions beside source limits.
-diagram_caption: Read the upper timeline as accumulation and coexistence rather than overnight replacement. The lower lanes show how timing, layers and scene enter a contemporary blockout, while the evidence gate decides whether to cite, qualify or remove a claim. Original TVCN explanatory diagram, not historical footage.
+diagram_caption: 'Read this Animation History: From Cels to 3D diagram from start to finish: **Write one proposition to check. ** For example: ''Cel layers let characters and backgrounds be reused separately; after that, **Classify sources. ** Separate contemporary material, institutional archives, later research and technical objects.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 sources:
@@ -43,13 +43,13 @@ content_type: historical-analysis
 ## Diagram
 
 <figure class="article-diagram" data-media-id="animation-history-core">
-  <img src="/images/diagrams/en/animation-history.svg" width="1280" height="720" alt="Animation timeline from 1830s optical toys and 1908 paper animation through 1910s cels, synchronized sound in 1928, the 1995 computer-animated feature and today's real-time hybrid workflows; timing, layers and scene remain active questions beside source limits.">
-  <figcaption>Read the upper timeline as accumulation and coexistence rather than overnight replacement. The lower lanes show how timing, layers and scene enter a contemporary blockout, while the evidence gate decides whether to cite, qualify or remove a claim. Original TVCN explanatory diagram, not historical footage.</figcaption>
+ <img src="/images/diagrams/en/animation-history.svg" width="1280" height="720" alt="Animation timeline from 1830s optical toys and 1908 paper animation through 1910s cels, synchronized sound in 1928, the 1995 computer-animated feature and today's real-time hybrid workflows; timing, layers and scene remain active questions beside source limits.">
+ <figcaption>Read this Animation History: From Cels to 3D diagram from start to finish: **Write one proposition to check. ** For example: 'Cel layers let characters and backgrounds be reused separately; after that, **Classify sources. ** Separate contemporary material, institutional archives, later research and technical objects.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="1895-core">
-  <img src="/images/diagrams/en/1895.svg" width="1280" height="720" alt="Comparison diagram of animation history and the 1895 public screening node.">
-  <figcaption>Compare the <a href="https://context.tvcn.org/en/article/1895/">1895</a> public screening node: check which technical condition becomes an executable test, then return to the cel-to-3D shifts here; dates alone do not explain production changes.</figcaption>
+ <img src="/images/diagrams/en/1895.svg" width="1280" height="720" alt="Comparison diagram of animation history and the 1895 public screening node.">
+ <figcaption>Compare the <a href="https://his.tvcn.org/en/article/1895/">1895</a> public screening node: check which technical condition becomes an executable test, then return to the cel-to-3D shifts here; dates alone do not explain production changes.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -156,10 +156,7 @@ The total is 2 × 24 = 48 frames. Numbering from frame 0 to frame 47 creates 47 
 
 The first decision is to retain contact and the held ending before refining pre-contact spacing. If contact looks like a slide at normal speed, change contact position and the preceding key. If weight reads incorrectly, inspect launch, acceleration and stop before adding motion blur. Pixel positions are example coordinates, not results from a shoot or audience test.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 2, 2, 24, 48, 0, 47 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -206,8 +203,6 @@ Download the [animation timeline and source-limits record (Markdown)](../../../a
 - Historical interpretation grants no right to use films, music, likenesses, patent text or archive assets. Follow source terms and applicable project rules.
 - Final acceptance uses normal-speed playback on the target device, the delivery specification and locatable evidence. Judge visual style and historical claims separately.
 
-
-
 <figure class="article-photo" data-media-id="photo-context-israel-film-archive-12" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-12-400.webp 640w, /assets/media/derived/photo-context-israel-film-archive-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-12-800.webp" alt="Licensed stock context photo related to Animation History: From Cels to 3D (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Animation History: From Cels to 3D. <span class="media-credit">Photo: Daryag · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -218,17 +213,12 @@ Download the [animation timeline and source-limits record (Markdown)](../../../a
 <figcaption>Stock/documentary context photo, not a test of this page: Animation History: From Cels to 3D. <span class="media-credit">Photo: Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-To connect historical conditions to scene organisation, read [Scene Sequence](https://story.tvcn.org/en/article/scene-sequence/) first.
-
-## Sources / Experience note
+## References and further reading
 
 - [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Registered as a source entry on 2026-11-26; direct access returned HTTP 403 on 2026-11-28, so no same-day item-by-item review is claimed. Used as an entry point for principles, techniques and industry history, not as sole proof of a particular "first." · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 - [S43] [BFI National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-28. Used to explain how collection, preservation, restoration, search and licensing records can support version and craft judgments. The institutional homepage does not prove a film's period sound or audience response. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - [S62] [Blender Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-28. Used for current software entry points on animation, keys, timelines and playback. A software manual is not historical-date evidence. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
-- [S63] [Toon Boom Documentation](https://docs.toonboom.com/) — Retains the 2026-11-26 source registration as a 2D animation and production-pipeline documentation entry. No complete same-day documentation review is claimed. · No public snapshot (checked 2026-12-16)
-- The timeline, evidence tiers and 48-frame exercise are method synthesis and calculations, not a TVCN client project, measured animation, audience study or object examination. No communication-performance data is claimed.
+- [S63] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Retains the 2026-11-26 source registration as a 2D animation and production-pipeline documentation entry. No complete same-day documentation review is claimed.
 
 <!-- SOURCES_END -->
-

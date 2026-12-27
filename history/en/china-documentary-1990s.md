@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china-documentary-1990s
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Chinese documentary in the 1990s: sync sound, ordinary people and the rise of the slot"
 summary: "From <em>Beyond the Great Wall</em> (1991) to Shanghai’s Documentary Editing Room and CCTV’s <em>Life Space</em> (1993), 1990s Chinese documentary moved from voice-over-led exposition toward ordinary people, location sound, long takes and regular broadcast slots."
@@ -101,13 +101,12 @@ First, it changed who deserved to be filmed. “Telling ordinary people’s own 
 - [ ] Distinguish TV-slot documentary from independent documentary and state its exhibition channel.
 - [ ] Separate factual claims (content, awards) from aesthetic and historical evaluation.
 
-## Sources and further reading
-
 <!-- SOURCES_START -->
+## References and further reading
 
-- [S-CH20] [CCTV Documentary Channel: Nation, people, market — 50 years of Chinese TV documentary](https://jishi.cntv.cn/program/gongzuofang/zhangtongdao/20120118/100487_2.shtml) — <em>Beyond the Great Wall</em> and the 1993 launch of <em>Documentary Editing Room</em> and <em>Life Space</em>, accessed 2026-12-18.
+- [S-CH20] [CCTV Documentary Channel: Nation, people, market — 50 years of Chinese TV documentary](https://jishi.cntv.cn/program/gongzuofang/zhangtongdao/20120118/100487_2.shtml) — Beyond the Great Wall and the 1993 launch of Documentary Editing Room and Life Space, accessed 2026-12-18.
 - [S-CH21] [Journalism and Communication Review: 40 years of reform and Chinese documentary (PDF)](http://xwcbpl.whu.edu.cn/d/file/p/2019/04-19/4a2a23a9ad09c2a4395af5c8c57b67c4.pdf) — 1993–1999 ordinary-people period, slots, works and festival awards, accessed 2026-12-18.
-- [S-CH22] [CCTV: 20 years of TV documentary retrospective](https://big5.cctv.com/gate/big5/jishi.cntv.cn/program/gongzuofang/gaofeng/20111020/100385.shtml) — <em>Beyond the Great Wall</em> production process and changing sound practice, accessed 2026-12-18.
+- [S-CH22] [CCTV: 20 years of TV documentary retrospective](https://big5.cctv.com/gate/big5/jishi.cntv.cn/program/gongzuofang/gaofeng/20111020/100385.shtml) — Beyond the Great Wall production process and changing sound practice, accessed 2026-12-18.
 - [S-CH23] [Xinhua: 40 years of reform and opening in Chinese cinema](https://www.xinhuanet.com/zgjx/2018-11/29/c_137639176.htm) — background data on television growth and cultural-market change in the 1990s, accessed 2026-12-18.
 
 <!-- SOURCES_END -->

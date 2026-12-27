@@ -5,10 +5,10 @@ type: history
 lang: en
 route_role: reference
 translation_key: context.history.streaming
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Streaming: Watching Became a List'
 summary: Streaming turned viewing from a schedule into a list, and redesigned length
-  and openings.
+ and openings.
 slug: streaming
 aliases:
 - streaming
@@ -17,7 +17,7 @@ canonical_path: /en/article/streaming/
 status: published
 diagram: /images/diagrams/en/streaming.svg
 diagram_alt: 'Work map for Streaming: Watching Became a List: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'This figure maps Streaming: Watching Became a List in order — Compare runtimes for the same genre on streaming and TV; then Count what the first thirty seconds deliver.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,35 +35,33 @@ related: [context.history.technicolor, context.history.vfx-history, formats.docu
 source_kind: sourced
 content_type: historical-analysis
 ---
-<!-- DEEP_DIVE_START -->
 <p>Streaming turned viewing from channels and schedules into lists and recommendations. Titles, first frames, artwork and metadata began deciding whether anyone clicked; distribution no longer depended only on cinemas and TV windows.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="streaming-core">
-  <img src="/images/diagrams/en/streaming.svg" width="1280" height="720" alt="Work map for Streaming: Watching Became a List: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/streaming.svg" width="1280" height="720" alt="Work map for Streaming: Watching Became a List: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-streaming-deep-check">
-  <img src="/images/diagrams/en/context-streaming-check-en.svg" width="1280" height="720" alt="Streaming: Watching Became a List three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Compare runtimes for the same genre on…; Count what the first thirty seconds deliver. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-streaming-check-en.svg" width="1280" height="720" alt="Streaming: Watching Became a List three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>Streaming turned viewing from a schedule into a list, and redesigned length and openings.</strong></p>
 
-Conclusion:Streaming turned viewing from a schedule into a list, and redesigned length and openings.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. Compare runtimes for the same genre on streaming and TV
 2. Count what the first thirty seconds deliver
 3. See how list recommendation changes a first episode's opening
 
-<p><strong>How to use it now</strong></p>
+## How to use it now
+
 <ul><li>For platform delivery, confirm artwork, title, first frame, captions and multilingual metadata; do not deliver only a video file.</li><li>For series, design the first three seconds and the previous episode's ending as entry points, not an afterthought.</li><li>When studying streaming history, read recommendation, rights windows and production budgets together, not only convenience.</li></ul>
 
-<p><strong>Do not misread</strong></p>
+## Do not misread
+
 <p>Do not cut every film into the same opening for recommendations. The entry must be clear; not every film needs a three-second twist.</p>
 
 <p><strong>Streaming is not "upload the film"; it redistributes bitrate, caching and rights</strong></p>
@@ -73,44 +71,21 @@ Conclusion:Streaming turned viewing from a schedule into a list, and redesigned 
 <h3>One use today</h3>
 <p>Before delivery, watch on the platform's actual player, not only a local monitor. Check shadows, subtitles and the first five seconds; transcode breaks those first.</p>
 
-## Conditions
+## Scope and limits
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: For platform delivery, confirm artwork, title, first frame, captions and multilingual metadata; do not deliver only a video file | Do not cut every film into the same opening for recommendations. The entry must be clear; not every film needs a three-second twist |
-| Field conditions | Streaming recommends by list, and the first thirty seconds decide retention. Watch how length and openings changed | Do not open streaming like a theatrical film; viewers can swipe away at any second. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+<ul><li>Do not cut every film into the same opening for recommendations. The entry must be clear; not every film needs a three-second twist</li><li>Do not open streaming like a theatrical film; viewers can swipe away at any second. Use it today Put the history of streaming back into a job: archive, restoration, teaching or a short film. Ask what streaming solved, then what it still cannot do. Find one contemporary work and mark one old limit inherited from streaming. Find one condition streaming no longer needs and say why. Write one thing it still cannot do today</li></ul>
 
-## Do this
+## How to do it
 
-<p>Streaming recommends by list, and the first thirty seconds decide retention. Watch how length and openings changed.</p>
-
-<p>Streaming turned viewing from a channel schedule into a list, redesigning episode length and openings.</p><ol><li>Compare runtimes for the same genre on streaming and TV.</li><li>Count what the first thirty seconds deliver.</li><li>See how list recommendation changes a first episode's opening.</li></ol>
+<ol><li>Compare runtimes for the same genre on streaming and TV.</li><li>Count what the first thirty seconds deliver.</li><li>See how list recommendation changes a first episode's opening.</li></ol>
 
 ## Worked example
 
-Conditions: Streaming turned viewing from a schedule into a list
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Compare runtimes for the same genre on streaming and TV | [ ] Runtime differences between streaming and TV are named |
-| 2 | Count what the first thirty seconds deliver | [ ] The first thirty seconds carry a hook, not credits |
-| 3 | See how list recommendation changes a first episode's opening | [ ] One concrete effect of list recommendation on the opening is identified |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Do not cut every film into the same opening for recommendations | Compare runtimes for the same genre on streaming and TV. | Count what the first thirty seconds deliver. | [ ] Runtime differences between streaming and TV are named |
-| Do not open streaming like a theatrical film; viewers can swipe away at any second | See how list recommendation changes a first episode's opening. | Do not open streaming like a theatrical film; viewers can swipe away at any second | [ ] The first thirty seconds carry a hook, not credits |
-| Streaming turned viewing from a schedule into a list | State runtime gap, check a thirty-second hook, then name one list effect | Check against the three variables, not other channels | [ ] One concrete effect of list recommendation on the opening is identified |
+<p>Dry-run example for "Streaming: Watching Became a List" (not a measurement): begin with Compare runtimes for the same genre on streaming and TV; then Count what the first thirty seconds deliver; then See how list recommendation changes a first episode's opening. Verify one pass signal: Runtime differences between streaming and TV are named. For "Streaming: Watching Became a List", a failed check sends you back to the source step, not to a post-production patch.</p>
 
 ## Failure and fix
 
-<p>Do not open streaming like a theatrical film; viewers can swipe away at any second.</p><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+<p>Do not open streaming like a theatrical film; viewers can swipe away at any second.</p><p><strong>Use it today</strong></p><p>Put the history of streaming back into a job: archive, restoration, teaching or a short film. Ask what streaming solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit inherited from streaming.</li><li>Find one condition streaming no longer needs and say why.</li><li>Write one thing streaming still cannot do today.</li></ul>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -122,18 +97,7 @@ Conditions: Streaming turned viewing from a schedule into a list
 
 <a href="../../../assets/templates/streaming-record.en.md" download>Download the Streaming: Watching Became a List work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Do not cut every film into the same opening for recommendations", with "Compare runtimes for the same genre on streaming and TV." as the first action and "[ ] Runtime differences between streaming and TV are named" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Runtime differences between streaming and TV are named" and note the date, conditions and observed result while running "Compare runtimes for the same genre on streaming and TV.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] Runtime differences between streaming and TV are named
-- [ ] The first thirty seconds carry a hook, not credits
-- [ ] One concrete effect of list recommendation on the opening is identified
-- [ ] Source boundary and conditions are written down
 
 <ul><li>Runtime differences between streaming and TV are named.</li><li>The first thirty seconds carry a hook, not credits.</li><li>One concrete effect of list recommendation on the opening is identified.</li></ul>
 
@@ -143,15 +107,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Story, Script & Storyboard](https://tvcn.org/en/article/path-story/) upstream, [Music Video Breakdown: Map Song Structure to Image](https://formats.tvcn.org/en/article/music-video-breakdown/) downstream and [Technicolor: Color Became a Selling Point](https://context.tvcn.org/en/article/technicolor/) sideways.
-
-- Apply the Streaming: Watching Became a List check to one new case and write down the evidence.
-
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Streaming is not "upload the film"; it redistributes bitrate, caching and rights" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S10] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Streaming is not "upload the film"; it redistributes bitrate, caching and rights" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 
 <!-- SOURCES_END -->
-

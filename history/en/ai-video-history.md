@@ -5,7 +5,7 @@ type: history
 lang: en
 route_role: reference
 translation_key: context.history.ai-video-history
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'AI Video Prehistory: From Automatic Processing to Traceable Generation'
 summary: Use a branching timeline and production-migration table to separate processing, compositing and generation, record models, prompts, references and human control points, then choose a method shot by shot.
@@ -17,7 +17,7 @@ canonical_path: /en/article/ai-video-history/
 status: published
 diagram: /images/diagrams/en/ai-video-history.svg
 diagram_alt: Branching timeline from filters, restoration, keying and interpolation to GAN in 2014, DDPM in 2020 and generated video, with control and evidence duties for processing, compositing and generation.
-diagram_caption: Read the upper branches rather than forcing filters, keying and diffusion into one line; then read the three lower lanes to choose processing, compositing or generation by input, human control and evidence. Original TVCN explanatory diagram, not a product test.
+diagram_caption: 'Read this AI Video Prehistory: From Automatic Processing to Traceable Generation diagram from start to finish: Name the problem: remove a scratch, separate a subject from its background, or obtain a city establishing shot that does not exist; after that, Label each asset as photographed, scanned, licensed, generated or further modified. Record creator, version, date and traceable storage location.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,13 +38,13 @@ content_type: historical-analysis
 ## Diagram
 
 <figure class="article-diagram" data-media-id="ai-video-history-core">
-  <img src="/images/diagrams/en/ai-video-history.svg" width="1280" height="720" alt="Branching timeline for automatic processing, compositing and generation, showing the inputs, control points and records required by each method.">
-  <figcaption>Read the upper branches rather than forcing filters, keying and diffusion into one line; then read the three lower lanes to choose processing, compositing or generation by input, human control and evidence. Original TVCN explanatory diagram, not a product test.</figcaption>
+ <img src="/images/diagrams/en/ai-video-history.svg" width="1280" height="720" alt="Branching timeline for automatic processing, compositing and generation, showing the inputs, control points and records required by each method.">
+ <figcaption>Read this AI Video Prehistory: From Automatic Processing to Traceable Generation diagram from start to finish: Name the problem: remove a scratch, separate a subject from its background, or obtain a city establishing shot that does not exist; after that, Label each asset as photographed, scanned, licensed, generated or further modified. Record creator, version, date and traceable storage location.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deepfake-core">
-  <img src="/images/diagrams/en/deepfake.svg" width="1280" height="720" alt="Comparison diagram of AI image history and deepfake observation points.">
-  <figcaption>Compare the observation points in <a href="https://context.tvcn.org/en/article/deepfake/">Deepfake Detection</a>: check whether generated traces land on a specific part, then match the 2014 GAN and 2020 DDPM steps here; calling it more realistic is not traceable.</figcaption>
+ <img src="/images/diagrams/en/deepfake.svg" width="1280" height="720" alt="Comparison diagram of AI image history and deepfake observation points.">
+ <figcaption>Compare the observation points in <a href="https://his.tvcn.org/en/article/deepfake/">Deepfake Detection</a>: check whether generated traces land on a specific part, then match the 2014 GAN and 2020 DDPM steps here; calling it more realistic is not traceable.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -116,7 +116,7 @@ Do not treat generated material as sourceless or "AI-assisted" as a universal di
 
 ## Worked example
 
-Conditions: this is a hypothetical 24-second, 1920×1080, 24fps concept plan, not a client project and not a claim that any model passed a test. Shot 1 is an eight-second photographed material close-up; shot 2 is an eight-second fictional city establishing shot; shot 3 is an eight-second photographed product. Only shot 2 is planned as generated. Region, platform and commercial scope are unconfirmed, so the work remains an internal sample.
+Set-up: this is a hypothetical 24-second, 1920×1080, 24fps concept plan, not a client project and not a claim that any model passed a test. Shot 1 is an eight-second photographed material close-up; shot 2 is an eight-second fictional city establishing shot; shot 3 is an eight-second photographed product. Only shot 2 is planned as generated. Region, platform and commercial scope are unconfirmed, so the work remains an internal sample.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -128,10 +128,7 @@ Conditions: this is a hypothetical 24-second, 1920×1080, 24fps concept plan, no
 
 Final decision: use a hybrid process and discuss publication only after rights and disclosure checks. If the generated building cannot retain a stable structure across candidates, replace it with a photographed establishing shot. If generation is not narratively necessary, remove it. More candidates do not hide a problem. These are planned outcomes, not measured quality, speed or cost.
 
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 24, 1920, 1080, 2, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -180,22 +177,16 @@ Download the [AI video lineage and generation record](../../../assets/templates/
 - Copyright, privacy, likeness and AI disclosure depend on publication region, use and platform. This is not local legal advice.
 - Final acceptance uses original material, traceable project files, target-screen playback and applicable delivery standards, not one selected output in place of the whole film.
 
-
-
 <figure class="article-photo" data-media-id="photo-context-israel-film-archive-7" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-7-400.webp 640w, /assets/media/derived/photo-context-israel-film-archive-7-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-7-800.webp" alt="Licensed stock context photo related to AI Video Prehistory: From Automatic Processing to Traceable Generation (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: AI Video Prehistory: From Automatic Processing to Traceable Generation. <span class="media-credit">Photo: Daryag · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-To connect this lineage to filmable judgements, read [Scene Description](https://story.tvcn.org/en/article/scene-description/) first.
+## References and further reading
 
-## Sources / Experience note
-
+- [S-EXT1] [OpenAI: Video generation models as world simulators](https://openai.com/index/video-generation-models-as-world-simulators/) — checked 2026-12-27. Supports the technical lineage and timeline of video-generation models statements in "AI Video Prehistory: From Automatic Processing to Traceable Generation"; follow the current official page for exact terms and values.
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-28. Used for the 2014 timeline node and the generator-discriminator relationship. It is original research, not an evaluation of a particular video product. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
 - [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-28. Used for the 2020 timeline node and the noising-to-denoising path. It does not prove the full capability of a modern video model. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
-- The method branches, migration table and 24-second plan are reusable TVCN working models, not a project retrospective. No client, generation-count, success-rate or performance data is claimed.
 
 <!-- SOURCES_END -->
-

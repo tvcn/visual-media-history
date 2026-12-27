@@ -5,10 +5,10 @@ type: literacy
 lang: en
 route_role: core
 translation_key: context.law.documentary-ethics
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Documentary Ethics: Filming Vulnerable People'
 summary: 'Ask three things: does he know the consequence, can he withdraw, and can
-  the film hurt him.'
+ the film hurt him.'
 slug: documentary-ethics
 aliases:
 - documentary-ethics
@@ -17,7 +17,7 @@ canonical_path: /en/article/documentary-ethics/
 status: published
 diagram: /images/diagrams/en/documentary-ethics.svg
 diagram_alt: 'Work map for Documentary Ethics: Filming Vulnerable People: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'This figure maps Documentary Ethics: Filming Vulnerable People in order — Explain in plain language who will see the film after release; then State in writing that they can withdraw at any time.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,70 +36,43 @@ source_kind: sourced
 content_type: media-literacy
 ---
 <p>Before filming an interview with a vulnerable contributor, get written consent, agree on how the footage will be edited, and show a 30-second clip before broadcast.</p>
-<!-- DEEP_DIVE_START -->
 <p>Consent with a real person is not a signature. They need to know who will see the film, what trouble it may bring, and whether they can watch it before the cut. Be extra careful with people who cannot carry the consequences.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="documentary-ethics-core">
-  <img src="/images/diagrams/en/documentary-ethics.svg" width="1280" height="720" alt="Work map for Documentary Ethics: Filming Vulnerable People: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/documentary-ethics.svg" width="1280" height="720" alt="Work map for Documentary Ethics: Filming Vulnerable People: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-documentary-ethics-deep-check">
-  <img src="/images/diagrams/en/context-documentary-ethics-check-en.svg" width="1280" height="720" alt="Documentary Ethics: Filming Vulnerable People three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Explain in plain language who will see the…; State in writing that they can withdraw at…. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-documentary-ethics-check-en.svg" width="1280" height="720" alt="Documentary Ethics: Filming Vulnerable People three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>Ask three things: does he know the consequence, can he withdraw, and can the film hurt him.</strong></p>
 
-Conclusion:Ask three things: does he know the consequence, can he withdraw, and can the film hurt him.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. Explain in plain language who will see the film after release
 2. State in writing that they can withdraw at any time
 3. Predict possible harm after release; if unclear, do not shoot
 
-<p><strong>Ask whether they can carry being seen</strong></p>
+## Ask whether they can carry being seen
+
 <p>Judge "good for the audience" separately from "safe for the subject." When they conflict, protect the person first.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage. Documentary power is not bought with harm |
-| Field conditions | Ask three things: do they know the consequences, can they withdraw, and could the film hurt them? If unclear, do not shoot | Do not treat "he agreed" as ethical clearance; he may not know who sees it after release |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+## Scope and limits
 
 <p>Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage. Documentary power is not bought with harm.</p>
+<ul><li>Do not treat "he agreed" as ethical clearance; he may not know who sees it after release</li></ul>
 
-## Do this
+## How to do it
 
-<p>Ask three things: do they know the consequences, can they withdraw, and could the film hurt them? If unclear, do not shoot.</p>
-
-<p>Filming vulnerable people starts with three questions: do they know the consequences, can they withdraw, could the film harm them.</p><ol><li>Explain in plain language who will see the film after release.</li><li>State in writing that they can withdraw at any time.</li><li>Predict possible harm after release; if unclear, do not shoot.</li></ol>
+<ol><li>Explain in plain language who will see the film after release.</li><li>State in writing that they can withdraw at any time.</li><li>Predict possible harm after release; if unclear, do not shoot.</li></ol>
 
 ## Worked example
 
-Conditions: Ask three things: does he know the consequence
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Explain in plain language who will see the film after release | [ ] Release scope and consequences are explained in plain language |
-| 2 | State in writing that they can withdraw at any time | [ ] Withdrawal is written and available at any time |
-| 3 | Predict possible harm after release; if unclear, do not shoot | [ ] At least one potential harm and response are written |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage | Explain in plain language who will see the film after release | State in writing that they can withdraw at any time. | [ ] Release scope and consequences are explained in plain language |
-| Do not treat "he agreed" as ethical clearance; he may not know who sees it after release | Predict possible harm after release; if unclear, do not shoot. | Do not treat "he agreed" as ethical clearance; he may not know who sees it after release | [ ] Withdrawal is written and available at any time |
-| Ask three things: does he know the consequence | Explain in their words, put withdrawal in writing, then name one harm | Do not treat "he agreed" as ethical clearance; he may not know who sees it after release | [ ] At least one potential harm and response are written |
+<p>Dry-run example for "Documentary Ethics: Filming Vulnerable People" (not a measurement): begin with Explain in plain language who will see the film after release; then State in writing that they can withdraw at any time; then Predict possible harm after release; if unclear, do not shoot. Verify one pass signal: Release scope and consequences are explained in plain language. For "Documentary Ethics: Filming Vulnerable People", a failed check sends you back to the source step, not to a post-production patch.</p>
 
 ## Failure and fix
 
@@ -115,18 +88,7 @@ Conditions: Ask three things: does he know the consequence
 
 <a href="../../../assets/templates/documentary-ethics-record.en.md" download>Download the Documentary Ethics: Filming Vulnerable People work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage", with "Explain in plain language who will see the film after release" as the first action and "[ ] Release scope and consequences are explained in plain language" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Release scope and consequences are explained in plain language" and note the date, conditions and observed result while running "Explain in plain language who will see the film after release.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] Release scope and consequences are explained in plain language
-- [ ] Withdrawal is written and available at any time
-- [ ] At least one potential harm and response are written; if unclear, no shoot
-- [ ] Source boundary and conditions are written down
 
 <ul><li>Release scope and consequences are explained in plain language.</li><li>Withdrawal is written and available at any time.</li><li>At least one potential harm and response are written; if unclear, no shoot.</li></ul>
 
@@ -141,14 +103,9 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org/en/article/case-documentary-composite/) upstream, [Documentary: template, breakdown, ethics](https://formats.tvcn.org/en/article/deep-documentary/) downstream and [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) sideways.
-
-- Apply the Documentary Ethics: Filming Vulnerable People check to one new case and write down the evidence.
-
 ## References and further reading
 
 - [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask whether they can carry being seen" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check terminology and method against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->
-

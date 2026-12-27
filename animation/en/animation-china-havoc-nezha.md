@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: animation.history.china-havoc-nezha
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: 'Havoc in Heaven and Nezha Conquers the Dragon King: two peaks of hand-drawn feature animation'
 summary: 'From Wan Laiming, Zhang Guangyu’s design and Peking-opera movement to Nezha’s tragic-hero narrative: how Chinese hand-drawn animation built its own aesthetic at feature length.'
@@ -37,7 +37,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-havoc-nezha">
-  <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
+  <figcaption>Reading path for Havoc in Heaven and Nezha Conquers the Dragon King: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
 
 ## The short version
@@ -74,12 +74,11 @@ Do not reduce Havoc in Heaven’s “national style” to opera masks and red-ye
 For example, Uproar in Heaven (1961/1964) runs about 110 minutes and Nezha Conquers the Dragon King (1979) about 60 minutes; at 24 drawings per second, 110 minutes equals roughly 158,400 drawings.
 
 <!-- SOURCES_START -->
-## Sources and further reading
+## References and further reading
 
-- [S-AN04] [上海美术电影制片厂官网](https://ani-sh.com/) — Used as an entry point to the Shanghai Animation Film Studio film library and institutional history; exact dates should be checked against credits and archive catalogues. Accessed 18 December 2026.
-- [S-AN05] [中国电影资料馆（中国电影艺术研究中心）](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the national film archive and screening context; not a substitute for original prints. Accessed 18 December 2026.
-- [S-AN06] [中国电影博物馆：本馆介绍与展陈资料](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film and animation history context. Accessed 18 December 2026.
-- [S-AN02] [央视网：童心回放《小蝌蚪找妈妈》节目页](https://www.cntv.cn/program/txhf/20051017/101805.shtml) — Used for the 1960 Shanghai Animation Film Studio release, colour ink technique and award information. Accessed 18 December 2026.
+- [S-AN04] [Shanghai Animation Film Studio official site](https://ani-sh.com/) — Used as an entry point to the Shanghai Animation Film Studio film library and institutional history; exact dates should be checked against credits and archive catalogues. Accessed 18 December 2026.
+- [S-AN05] [China Film Archive (China Film Art Research Center)](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the national film archive and screening context; not a substitute for original prints. Accessed 18 December 2026.
+- [S-AN06] [China National Film Museum: about and exhibitions](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film and animation history context. Accessed 18 December 2026.
+- [S-AN02] [CCTV.com: "Baby Tadpoles Look for Their Mother" programme page](https://www.cntv.cn/program/txhf/20051017/101805.shtml) — Used for the 1960 Shanghai Animation Film Studio release, colour ink technique and award information. Accessed 18 December 2026.
 
 <!-- SOURCES_END -->
-

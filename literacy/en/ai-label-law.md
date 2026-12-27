@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.law.ai-label-law
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'AI Content Labels: Technical Marks, Platform Disclosure and Regional Law'
 summary: Check file-level technical marks, audience-visible labels and platform declarations separately; assess China mainland and EU rules independently rather than globalizing either one.
@@ -44,15 +44,14 @@ content_type: media-literacy
 
 <figure class="article-diagram" data-media-id="ai-label-law-core">
   <img src="/images/diagrams/en/ai-label-law.svg" width="1280" height="720" alt="Before delivery, check technical marks, audience-visible labels and platform disclosure, then select the relevant law and platform rules by publishing region.">
-  <figcaption>Where to look: separate evidence for each label layer and the regional branch matching the actual release. A technical mark is not a visible disclosure, and a platform checkbox does not prove metadata survived. What to do next: complete evidence by region and effective date, then obtain professional review. Original TVCN process diagram, not statutory text.</figcaption>
+  <figcaption>Look for separate evidence for each of the three layers, then follow the regional branches. A technical mark is not an audience-visible disclosure, and a platform checkbox does not prove metadata survived. Check region and effective date.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-ai-label-law-deep-check">
   <img src="/images/diagrams/en/context-ai-label-law-check-en.svg" width="1280" height="720" alt="AI Content Labels: Technical Marks, Platform Disclosure and  three-step field check diagram">
-  <figcaption>Compare these three checks before starting: **Build a region matrix; **Lock the legal version. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
-## Task and answer
+## Start with the answer
 
 The task is to determine which label evidence an AI-generated or synthetic item needs for a particular publishing region, platform and project. Check at least three layers separately: **technical marks** (metadata, watermarking or other machine-readable measures), **audience-visible labels** (text, graphics or audio notices) and **platform disclosure** (a declaration, checkbox or platform-generated notice). One layer does not prove another is complete. Identify region and effective date before assessing role, content type and exceptions. Neither China mainland nor EU rules are universal global duties.
 
@@ -115,9 +114,9 @@ This is a fictional teaching case. Conditions: an 18-second synthetic video reco
 
 Decision: repair the metadata gap through the transcode, or use a delivery route that preserves marks. Visible labels and platform disclosure do not replace technical inspection. An EU-only release does not automatically inherit China mainland clauses; adding news or advertising use triggers another rules and permissions review. Platform acceptance does not mean counsel has confirmed compliance.
 
-Recompute: a synthetic clip of 18 seconds must clear 2 regional rows, with 1 check each for the China labelling measure and the EU AI Act; if 0 identity fields survive transcoding, switch to a delivery that preserves them.
+Check the figures: a synthetic clip of 18 seconds must clear 2 regional rows, with 1 check each for the China labelling measure and the EU AI Act; if 0 identity fields survive transcoding, switch to a delivery that preserves them.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -163,8 +162,6 @@ Download and duplicate the [AI label and regional review record](../../../assets
 - Role determination, exceptions, deep-fake definition, transitions and special rules for news, advertising, health or finance require professional review in the applicable jurisdiction.
 - Technical checks cannot guarantee marks are irremovable or authenticate content. Accept evidence jointly from the original file, final deliverable, platform record and written review.
 
-
-
 <figure class="article-photo" data-media-id="photo-context-23-0041089-convair-negative-image-equipment-on-shelv" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-400.webp 640w, /assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-800.webp" alt="Licensed stock context photo related to AI Content Labels: Technical Marks, Platform Disclosure and Regional Law (not a test of this page)" width="1280" height="986" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: AI Content Labels: Technical Marks, Platform Disclosure and Regional Law. <span class="media-credit">Photo: San Diego Air &amp; Space Museum Archives · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
@@ -175,15 +172,11 @@ Download and duplicate the [AI label and regional review record](../../../assets
 <figcaption>Stock/documentary context photo, not a test of this page: AI Content Labels: Technical Marks, Platform Disclosure and Regional Law. <span class="media-credit">Photo: Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [The Platform Rejected It](https://tvcn.org/en/article/method-platform-reject/) upstream, [Master delivery: master, QC, platform](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) sideways.
-
-## Sources and further reading
+## References and further reading
 
 - [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-28. Used to check the China mainland provider and content-responsibility background in "When to use it" and steps 2–3. It does not supply all explicit/implicit label detail here, does not apply to the EU and does not determine whether this project requires filing. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
 - [S05] [European Commission: AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — Accessed 2026-11-28. Used to check the EU branch in "Record region and date": the official entry for Article 50 transparency, identifiability of synthetic content and visible disclosure, including the page's stated 2026-08-02 application date. It does not replace statutory text or role/exception analysis and does not establish duties in China or elsewhere. · [Archived snapshot](https://web.archive.org/web/20261214224343/https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
-- [S85] [CAC and partner authorities: Measures for Labeling AI-Generated and Synthetic Content](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm) — Accessed 2026-11-28. Used to check China mainland explicit/implicit terminology in "Three label layers," the 2025-09-01 effective date and the provider, user-declaration, dissemination-platform and malicious-removal provisions behind steps 5–8. It does not decide project applicability, provide platform-interface instructions or constitute legal advice. · No public snapshot (checked 2026-12-16)
+- [S85] [CAC and partner authorities: Measures for Labeling AI-Generated and Synthetic Content](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm) — Accessed 2026-11-28. Used to check China mainland explicit/implicit terminology in "Three label layers," the 2025-09-01 effective date and the provider, user-declaration, dissemination-platform and malicious-removal provisions behind steps 5–8. It does not decide project applicability, provide platform-interface instructions or constitute legal advice.
 
 <!-- SOURCES_END -->
-

@@ -5,10 +5,10 @@ type: literacy
 lang: en
 route_role: core
 translation_key: context.literacy.edit-manipulation
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Edit Manipulation: Which Sentence Was Cut?'
 summary: Editing manipulation often removes one sentence; cut the premise and the
-  conclusion changes.
+ conclusion changes.
 slug: edit-manipulation
 aliases:
 - edit-manipulation
@@ -17,7 +17,7 @@ canonical_path: /en/article/edit-manipulation/
 status: published
 diagram: /images/diagrams/en/edit-manipulation.svg
 diagram_alt: 'Work map for Edit Manipulation: Which Sentence Was Cut?: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'Follow the arrows for Edit Manipulation: Which Sentence Was Cut?: begin with Find the unedited footage or full interview and watch ten seconds on each side; move on to Mark the removed premise, the opposing view, and the time gap.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,70 +35,43 @@ related: [context.law.insurance-equipment, context.law.invoice-tax-cross-border,
 source_kind: sourced
 content_type: media-literacy
 ---
-<!-- DEEP_DIVE_START -->
 <p>Look for three cuts first: picture jump, sound break, lip mismatch. Watch two seconds before and after each and ask what is missing.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="edit-manipulation-core">
-  <img src="/images/diagrams/en/edit-manipulation.svg" width="1280" height="720" alt="Work map for Edit Manipulation: Which Sentence Was Cut?: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/edit-manipulation.svg" width="1280" height="720" alt="Work map for Edit Manipulation: Which Sentence Was Cut?: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-edit-manipulation-deep-check">
-  <img src="/images/diagrams/en/context-edit-manipulation-check-en.svg" width="1280" height="720" alt="Edit Manipulation: Which Sentence Was Cut? three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Find the unedited footage or full interview…; Mark the removed premise. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-edit-manipulation-check-en.svg" width="1280" height="720" alt="Edit Manipulation: Which Sentence Was Cut? three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>Editing manipulation often removes one sentence; cut the premise and the conclusion changes.</strong></p>
 
-Conclusion:Editing manipulation often removes one sentence; cut the premise and the conclusion changes.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. Find the unedited footage or full interview and watch ten seconds on each side
 2. Mark the removed premise, the opposing view, and the time gap
 3. Ask whether the conclusion changes without that line; if it does, it is manipulation
 
-<p><strong>Find the cuts, then ask what was removed</strong></p>
+## Find the cuts, then ask what was removed
+
 <p>Then check speed: stretched audio waveform, unnatural motion, looping ambience. Editing can create cause and remove it.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | A cut is not automatically deception. Normal editing removes time; the test is whether the removal changes meaning, not whether it was cut |
-| Field conditions | Find the missing premise: watch ten seconds before and after the same interview and ask which cut changes the conclusion | Do not just say "it was edited"; name what was removed and how the meaning changed |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+## Scope and limits
 
 <p>A cut is not automatically deception. Normal editing removes time; the test is whether the removal changes meaning, not whether it was cut.</p>
+<ul><li>Do not just say "it was edited"; name what was removed and how the meaning changed</li></ul>
 
-## Do this
+## How to do it
 
-<p>Find the missing premise: watch ten seconds before and after the same interview and ask which cut changes the conclusion.</p>
-
-<p>Editing manipulation often removes one sentence: take away the premise and the conclusion changes.</p><ol><li>Find the unedited footage or full interview and watch ten seconds on each side.</li><li>Mark the removed premise, the opposing view, and the time gap.</li><li>Ask whether the conclusion changes without that line; if it does, it is manipulation.</li></ol>
+<ol><li>Find the unedited footage or full interview and watch ten seconds on each side.</li><li>Mark the removed premise, the opposing view, and the time gap.</li><li>Ask whether the conclusion changes without that line; if it does, it is manipulation.</li></ol>
 
 ## Worked example
 
-Conditions: Editing manipulation often removes one sentence;
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Find the unedited footage or full interview and watch ten seconds on each side | [ ] The unedited footage or full interview was found and ten seconds on each side watched |
-| 2 | Mark the removed premise, the opposing view, and the time gap | [ ] The removed premise, opposing view, and time gap are marked |
-| 3 | Ask whether the conclusion changes without that line; if it does, it is manipulation | [ ] You can say whether the conclusion changes without that line |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| A cut is not automatically deception. | Find the unedited footage or full interview and watch ten seconds on each side | Mark the removed premise, the opposing view, and the time gap | [ ] The unedited footage or full interview was found and ten seconds on each side watched |
-| Do not just say "it was edited"; name what was removed and how the meaning changed | Ask whether the conclusion changes without that line; if it does, it is manipulation | Do not just say "it was edited"; name what was removed and how the meaning changed | [ ] The removed premise, opposing view, and time gap are marked |
-| Editing manipulation often removes one sentence; | Find the raw cut, tag dropped premises and objections, then say if the conclusion changed | Do not just say "it was edited"; name what was removed and how the meaning changed | [ ] You can say whether the conclusion changes without that line |
+<p>A hypothetical run for "Edit Manipulation: Which Sentence Was Cut?" (teaching sample, not a client case): Step 1, Find the unedited footage or full interview and watch ten seconds on each side. Step 2, Mark the removed premise, the opposing view, and the time gap. Step 3, Ask whether the conclusion changes without that line; if it does, it is manipulation. Then check the result: The unedited footage or full interview was found and ten seconds on each side watched. If "Edit Manipulation: Which Sentence Was Cut?" fails, rework the matching step before delivery.</p>
 
 ## Failure and fix
 
@@ -114,18 +87,7 @@ Conditions: Editing manipulation often removes one sentence;
 
 <a href="../../../assets/templates/edit-manipulation-record.en.md" download>Download the Edit Manipulation: Which Sentence Was Cut? work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "A cut is not automatically deception.", with "Find the unedited footage or full interview and watch ten seconds on each side" as the first action and "[ ] The unedited footage or full interview was found and ten seconds on each side watched" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The unedited footage or full interview was found and ten seconds on each side watched" and note the date, conditions and observed result while running "Find the unedited footage or full interview and watch ten seconds on each side.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] The unedited footage or full interview was found and ten seconds on each side watched
-- [ ] The removed premise, opposing view, and time gap are marked
-- [ ] You can say whether the conclusion changes without that line
-- [ ] Source boundary and conditions are written down
 
 <ul><li>The unedited footage or full interview was found and ten seconds on each side watched.</li><li>The removed premise, opposing view, and time gap are marked.</li><li>You can say whether the conclusion changes without that line.</li></ul>
 
@@ -140,15 +102,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/article/short-film-economy/) upstream, [SSD RAID: Edit Array, Not Archive](https://tools.tvcn.org/en/article/ssd-raid/) downstream and [Clickbait: What the Title Promises, What the Body Gives](https://context.tvcn.org/en/article/clickbait/) sideways.
-
-- Apply the Edit Manipulation: Which Sentence Was Cut? check to one new case and write down the evidence.
-
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the cuts, then ask what was removed" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check terminology and method against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check terminology and method against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 
 <!-- SOURCES_END -->
-

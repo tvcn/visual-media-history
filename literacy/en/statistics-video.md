@@ -5,10 +5,10 @@ type: literacy
 lang: en
 route_role: core
 translation_key: context.literacy.statistics-video
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Statistics Video: Did the Chart Lie?'
 summary: Check where the axis starts, what the total is, and whether the same group
-  is compared.
+ is compared.
 slug: statistics-video
 aliases:
 - statistics-video
@@ -17,7 +17,7 @@ canonical_path: /en/article/statistics-video/
 status: published
 diagram: /images/diagrams/en/statistics-video.svg
 diagram_alt: 'Work map for Statistics Video: Did the Chart Lie?: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'Follow the arrows for Statistics Video: Did the Chart Lie?: begin with See whether the vertical axis starts at zero; truncation exaggerates difference; move on to Find the denominator and sample size, and confirm the same definition across groups.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,70 +35,43 @@ related: [context.history.streaming, context.history.technicolor, formats.docume
 source_kind: sourced
 content_type: media-literacy
 ---
-<!-- DEEP_DIVE_START -->
 <p>For a data video, put three things on screen first: time range, sample size, source. A zero-based or truncated axis changes how the gap reads; leaving it unstated is misleading.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="statistics-video-core">
-  <img src="/images/diagrams/en/statistics-video.svg" width="1280" height="720" alt="Work map for Statistics Video: Did the Chart Lie?: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/statistics-video.svg" width="1280" height="720" alt="Work map for Statistics Video: Did the Chart Lie?: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-statistics-video-deep-check">
-  <img src="/images/diagrams/en/context-statistics-video-check-en.svg" width="1280" height="720" alt="Statistics Video: Did the Chart Lie? three-step field check diagram">
-  <figcaption>Compare these three checks before starting: See whether the vertical axis starts at zero; Find the denominator and sample size. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-statistics-video-check-en.svg" width="1280" height="720" alt="Statistics Video: Did the Chart Lie? three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>Check where the axis starts, what the total is, and whether the same group is compared.</strong></p>
 
-Conclusion:Check where the axis starts, what the total is, and whether the same group is compared.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. See whether the vertical axis starts at zero; truncation exaggerates difference
 2. Find the denominator and sample size, and confirm the same definition across groups
 3. Redraw the chart yourself; if the numbers do not match, label it unverifiable
 
-<p><strong>Read the axis and sample before the conclusion</strong></p>
+## Read the axis and sample before the conclusion
+
 <p>Animation must not invent a trend. A straight line between two points implies every day in between; draw the gap if there is one.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | Charts are not decoration. Do not change color, scale or add 3D for beauty; every visual choice must map to a data relationship |
-| Field conditions | Check whether the axis starts at zero, the sample size, and who is being compared. Only compare the same group | Do not read only the bar heights; look at what the chart leaves out |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+## Scope and limits
 
 <p>Charts are not decoration. Do not change color, scale or add 3D for beauty; every visual choice must map to a data relationship.</p>
+<ul><li>Do not read only the bar heights; look at what the chart leaves out</li></ul>
 
-## Do this
+## How to do it
 
-<p>Check whether the axis starts at zero, the sample size, and who is being compared. Only compare the same group.</p>
-
-<p>Data videos: check the axis start, the total, and whether the groups are comparable.</p><ol><li>See whether the vertical axis starts at zero; truncation exaggerates difference.</li><li>Find the denominator and sample size, and confirm the same definition across groups.</li><li>Redraw the chart yourself; if the numbers do not match, label it unverifiable.</li></ol>
+<ol><li>See whether the vertical axis starts at zero; truncation exaggerates difference.</li><li>Find the denominator and sample size, and confirm the same definition across groups.</li><li>Redraw the chart yourself; if the numbers do not match, label it unverifiable.</li></ol>
 
 ## Worked example
 
-Conditions: Check where the axis starts
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | See whether the vertical axis starts at zero; truncation exaggerates difference | [ ] The vertical axis start is checked |
-| 2 | Find the denominator and sample size, and confirm the same definition across groups | [ ] Denominator, sample size, and definitions are confirmed |
-| 3 | Redraw the chart yourself; if the numbers do not match, label it unverifiable | [ ] The chart was redrawn; mismatches are labeled unverifiable |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Charts are not decoration. | See whether the vertical axis starts at zero; truncation exaggerates difference | Find the denominator and sample size, and confirm the same definition across groups | [ ] The vertical axis start is checked |
-| Do not read only the bar heights; look at what the chart leaves out | Redraw the chart yourself; if the numbers do not match, label it unverifiable | Do not read only the bar heights; look at what the chart leaves out | [ ] Denominator, sample size, and definitions are confirmed |
-| Check where the axis starts | Check axis from zero, confirm denominator and sample, then redraw | Do not read only the bar heights; look at what the chart leaves out | [ ] The chart was redrawn; mismatches are labeled unverifiable |
+<p>Teaching run, not field evidence: take a small test job through "Statistics Video: Did the Chart Lie?" in 3 moves — See whether the vertical axis starts at zero; truncation exaggerates difference; Find the denominator and sample size, and confirm the same definition across groups; Redraw the chart yourself; if the numbers do not match, label it unverifiable. After export, confirm The vertical axis start is checked. If this misses on "Statistics Video: Did the Chart Lie?", repeat the step that owns the check.</p>
 
 ## Failure and fix
 
@@ -114,18 +87,7 @@ Conditions: Check where the axis starts
 
 <a href="../../../assets/templates/statistics-video-record.en.md" download>Download the Statistics Video: Did the Chart Lie? work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Charts are not decoration.", with "See whether the vertical axis starts at zero; truncation exaggerates difference" as the first action and "[ ] The vertical axis start is checked" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The vertical axis start is checked" and note the date, conditions and observed result while running "See whether the vertical axis starts at zero; truncation exaggerates difference.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] The vertical axis start is checked
-- [ ] Denominator, sample size, and definitions are confirmed
-- [ ] The chart was redrawn; mismatches are labeled unverifiable
-- [ ] Source boundary and conditions are written down
 
 <ul><li>The vertical axis start is checked.</li><li>Denominator, sample size, and definitions are confirmed.</li><li>The chart was redrawn; mismatches are labeled unverifiable.</li></ul>
 
@@ -135,15 +97,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/article/midpoint-turn/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) sideways.
-
-- Apply the Statistics Video: Did the Chart Lie? check to one new case and write down the evidence.
-
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the axis and sample before the conclusion" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check terminology and method against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check terminology and method against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 
 <!-- SOURCES_END -->
-

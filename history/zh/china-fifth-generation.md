@@ -36,7 +36,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-fifth-generation">
-  <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
+  <figcaption>「第五代导演与 1980 年代电影语言革新」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
 
 ## 先看结论
@@ -81,4 +81,3 @@ content_type: historical-analysis
 - [S-CH04] [上海电影博物馆：馆讯与馆藏展陈](http://www.shfilmmuseum.com/newListType.aspx?type=GNXX) — 用于核对上海影业、上影厂与上海电影博物馆相关展陈背景。 2026-12-18 访问。
 
 <!-- SOURCES_END -->
-

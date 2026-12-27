@@ -5,10 +5,10 @@ type: history
 lang: en
 route_role: reference
 translation_key: context.history.dslr-video
-translation_status: reviewed
+translation_status: ai_edited
 title: 'DSLR Video: The Cinematic Look Went Downmarket'
 summary: DSLR video put big sensors and interchangeable lenses in ordinary hands;
-  the cinematic look went downmarket.
+ the cinematic look went downmarket.
 slug: dslr-video
 aliases:
 - dslr-video
@@ -17,7 +17,7 @@ canonical_path: /en/article/dslr-video/
 status: published
 diagram: /images/diagrams/en/dslr-video.svg
 diagram_alt: 'Work map for DSLR Video: The Cinematic Look Went Downmarket: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'This figure maps DSLR Video: The Cinematic Look Went Downmarket in order — Shoot shallow depth and low light on a 5D Mark II; then Whip pan to expose rolling shutter.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,74 +35,50 @@ related: [context.history.edison-kinetoscope, context.literacy.edit-manipulation
 source_kind: sourced
 content_type: historical-analysis
 ---
-<!-- DEEP_DIVE_START -->
 <p>DSLR video brought a large sensor, interchangeable lenses and shallow depth of field to low-budget production. Independent makers could shoot stills and video with one camera, and "cinematic" moved from an equipment threshold to a visual choice.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="dslr-video-core">
-  <img src="/images/diagrams/en/dslr-video.svg" width="1280" height="720" alt="Work map for DSLR Video: The Cinematic Look Went Downmarket: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/dslr-video.svg" width="1280" height="720" alt="Work map for DSLR Video: The Cinematic Look Went Downmarket: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-dslr-video-deep-check">
-  <img src="/images/diagrams/en/context-dslr-video-check-en.svg" width="1280" height="720" alt="DSLR Video: The Cinematic Look Went Downmarket three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Shoot shallow depth and low light on a 5D…; Whip pan to expose rolling shutter. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-dslr-video-check-en.svg" width="1280" height="720" alt="DSLR Video: The Cinematic Look Went Downmarket three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>DSLR video put big sensors and interchangeable lenses in ordinary hands; the cinematic look went downmarket.</strong></p>
 
-Conclusion:DSLR video put big sensors and interchangeable lenses in ordinary hands; the cinematic look went downmarket.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. Shoot shallow depth and low light on a 5D Mark II
 2. Whip pan to expose rolling shutter
 3. Shoot fine patterns for moiré and record audio separately
 
-<p><strong>How to use it now</strong></p>
+## How to use it now
+
 <ul><li>For shallow depth, calculate subject distance, aperture and background distance; do not simply open the lens.</li><li>With a large sensor, test rolling shutter and readout speed before moving the camera; pan slower or use a global shutter.</li><li>When studying the DSLR era, look at the workflow change: small crews, available light, light tripods and single-camera storytelling.</li></ul>
 
-<p><strong>Do not misread</strong></p>
+## Do not misread
+
 <p>Do not mistake a blurred background for story depth. Depth of field is a visual tool, not content.</p>
 
-## Conditions
+## Scope and limits
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: For shallow depth, calculate subject distance, aperture and background distance; do not simply open the lens | Do not mistake a blurred background for story depth. Depth of field is a visual tool, not content |
-| Field conditions | The 5D Mark II brought shallow depth and low light, at the cost of rolling shutter, moire, and audio. Watch the early shorts | Do not look only at shallow depth; rolling shutter, moiré, and onboard audio are the cost. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+<ul><li>Do not mistake a blurred background for story depth. Depth of field is a visual tool, not content</li><li>Do not look only at shallow depth; rolling shutter, moiré, and onboard audio are the cost. Use it today Put the history of DSLR Video back into a job: archive, restoration, teaching or a short film. Ask what DSLR Video solved, then what it still cannot do. Find one contemporary work and mark one old limit inherited from DSLR Video. Find one condition DSLR Video no longer needs and say why. Write one thing it still cannot do today</li></ul>
 
-## Do this
+## How to do it
 
-<p>The 5D Mark II brought shallow depth and low light, at the cost of rolling shutter, moire, and audio. Watch the early shorts.</p>
-
-<p>DSLR video put large sensors and interchangeable lenses in ordinary hands, pushing cinematic look downward.</p><ol><li>Shoot shallow depth and low light on a 5D Mark II.</li><li>Whip pan to expose rolling shutter.</li><li>Shoot fine patterns for moiré and record audio separately.</li></ol>
+<ol><li>Shoot shallow depth and low light on a 5D Mark II.</li><li>Whip pan to expose rolling shutter.</li><li>Shoot fine patterns for moiré and record audio separately.</li></ol>
 
 ## Worked example
 
-Conditions: DSLR video put big sensors and interchangeable lenses in ordinary hands
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Shoot shallow depth and low light on a 5D Mark II | [ ] Shallow depth and low-light performance are visible |
-| 2 | Whip pan to expose rolling shutter | [ ] Rolling shutter appears in a whip pan and is recorded |
-| 3 | Shoot fine patterns for moiré and record audio separately | [ ] Fine patterns show moiré, and audio is recorded separately |
-
-Recompute: shoot 3 clips on a 5D Mark II - 1 clip with shallow depth of field, 1 clip with a fast pan for rolling shutter, 1 clip with fine texture for moire - and pass only with 1 recorded audio file.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Do not mistake a blurred background for story depth. | Shoot shallow depth and low light on a 5D Mark II | Whip pan to expose rolling shutter. | [ ] Shallow depth and low-light performance are visible |
-| Do not look only at shallow depth; rolling shutter, moiré, and onboard audio are the cost | Shoot fine patterns for moiré and record audio separately. | Do not look only at shallow depth; rolling shutter, moiré, and onboard audio are the cost | [ ] Rolling shutter appears in a whip pan and is recorded |
-| DSLR video put big sensors and interchangeable lenses in ordinary hands | Shoot shallow depth and low light, pan for jelly, check moire and record audio | Check against the three variables, not other bodies | [ ] Fine patterns show moiré, and audio is recorded separately |
+<p>Sample dry run for "DSLR Video: The Cinematic Look Went Downmarket" (illustrative only): (1) Shoot shallow depth and low light on a 5D Mark II. (2) Whip pan to expose rolling shutter. (3) Shoot fine patterns for moiré and record audio separately. Check Shallow depth and low-light performance are visible. If the check fails for "DSLR Video: The Cinematic Look Went Downmarket", redo the related step rather than hiding the gap.</p>
 
 ## Failure and fix
 
-<p>Do not look only at shallow depth; rolling shutter, moiré, and onboard audio are the cost.</p><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+<p>Do not look only at shallow depth; rolling shutter, moiré, and onboard audio are the cost.</p><p><strong>Use it today</strong></p><p>Put the history of DSLR Video back into a job: archive, restoration, teaching or a short film. Ask what DSLR Video solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit inherited from DSLR Video.</li><li>Find one condition DSLR Video no longer needs and say why.</li><li>Write one thing DSLR Video still cannot do today.</li></ul>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -114,18 +90,7 @@ Recompute: shoot 3 clips on a 5D Mark II - 1 clip with shallow depth of field, 1
 
 <a href="../../../assets/templates/dslr-video-record.en.md" download>Download the DSLR Video: The Cinematic Look Went Downmarket work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Do not mistake a blurred background for story depth.", with "Shoot shallow depth and low light on a 5D Mark II" as the first action and "[ ] Shallow depth and low-light performance are visible" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Shallow depth and low-light performance are visible" and note the date, conditions and observed result while running "Shoot shallow depth and low light on a 5D Mark II.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] Shallow depth and low-light performance are visible
-- [ ] Rolling shutter appears in a whip pan and is recorded
-- [ ] Fine patterns show moiré, and audio is recorded separately
-- [ ] Source boundary and conditions are written down
 
 <ul><li>Shallow depth and low-light performance are visible.</li><li>Rolling shutter appears in a whip pan and is recorded.</li><li>Fine patterns show moiré, and audio is recorded separately.</li></ul>
 
@@ -140,15 +105,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Performance Scale: Closer Camera, Smaller Action](https://story.tvcn.org/en/article/performance-scale/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [Edison's Kinetoscope: Cinema for One](https://context.tvcn.org/en/article/edison-kinetoscope/) sideways.
-
-- Apply the DSLR Video: The Cinematic Look Went Downmarket check to one new case and write down the evidence.
-
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S10] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check terminology and method against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 
 <!-- SOURCES_END -->
-

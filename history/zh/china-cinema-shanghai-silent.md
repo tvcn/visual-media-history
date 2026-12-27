@@ -36,7 +36,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-cinema-shanghai-silent">
-  <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
+  <figcaption>「上海无声片时代」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
 
 ## 先看结论
@@ -81,4 +81,3 @@ content_type: historical-analysis
 - [S-CH08] [中国新闻发布：中国电影 120 年——本土发展与国际传播协同共进](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — 用于核对 1905 年以来中国电影分期、产业与代表作品背景；属综述材料而非原始档案。 2026-12-18 访问。
 
 <!-- SOURCES_END -->
-

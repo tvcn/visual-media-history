@@ -36,7 +36,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-havoc-nezha">
-  <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
+  <figcaption>「《大闹天宫》与《哪吒闹海》」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
 
 ## 先看结论
@@ -81,4 +81,3 @@ content_type: historical-analysis
 - [S-AN02] [央视网：童心回放《小蝌蚪找妈妈》节目页](https://www.cntv.cn/program/txhf/20051017/101805.shtml) — 用于核对 1960 年上海美术电影制片厂出品、彩色水墨及获奖信息。 2026-12-18 访问。
 
 <!-- SOURCES_END -->
-

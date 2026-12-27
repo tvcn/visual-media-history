@@ -5,7 +5,7 @@ type: literacy
 lang: en
 route_role: core
 translation_key: context.law.accessibility-caption
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Accessible Captions: Let People Who Cannot Hear Follow'
 summary: Accessible captions tell Deaf viewers who speaks, what happens, and how it
   sounds, not just the words.
@@ -17,7 +17,7 @@ canonical_path: /en/article/accessibility-caption/
 status: published
 diagram: /images/diagrams/en/accessibility-caption.svg
 diagram_alt: 'Work map for Accessible Captions: Let People Who Cannot Hear Follow: answer, steps and acceptance.'
-diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
+diagram_caption: 'Start the Accessible Captions diagram from the answer: confirm the conditions, reproduce the steps, then work through the checklist. Original TVCN teaching diagram for Accessible Captions, not a lab test or vendor claim.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,68 +39,44 @@ verified: 2026-11-22
 source_kind: sourced
 content_type: media-literacy
 ---
-<!-- DEEP_DIVE_START -->
 <p>Accessible captions need contrast, placement off the subject and readable speed. White with a black edge or translucent box; no thin or low-contrast gray. Two lines max on mobile, timing at roughly 12–15 characters per second.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="accessibility-caption-core">
   <img src="/images/diagrams/en/accessibility-caption.svg" width="1280" height="700" alt="Work map for Accessible Captions: Let People Who Cannot Hear Follow: answer, steps and acceptance.">
-  <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
+  <figcaption>Start the Accessible Captions diagram from the answer: confirm the conditions, reproduce the steps, then work through the checklist. Original TVCN teaching diagram for Accessible Captions, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-accessibility-caption-deep-check">
   <img src="/images/diagrams/en/context-accessibility-caption-check-en.svg" width="1280" height="720" alt="Accessible Captions: Let People Who Cannot Hear Follow three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Label speakers and name them when voices…; Write key sounds as [door slam]. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>Accessible captions tell Deaf viewers who speaks, what happens, and how it sounds, not just the words.</strong></p>
 
-Conclusion:Accessible captions tell Deaf viewers who speaks, what happens, and how it sounds, not just the words.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. Label speakers and name them when voices change
 2. Write key sounds as [door slam], [footsteps approaching]
 3. Keep under nine characters per second and mark tone in words
 
-<p><strong>Captions must be readable before pretty</strong></p>
+## Captions must be readable before pretty
+
 <p>Describe important visual information in text, but do not cover the key action; move the block with the composition.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Label speakers, effects, and tone. Keep under nine characters per second and write [door] for important sounds, not only dialogue | This is interpretation, not a primary archive. Check years, people and statutes against the original links in SOURCES.md . A secondhand summary is a lead, not evidence |
-| Field conditions | Field practice: Label speakers and name them when voices change | Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers |
-| Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>Auto captions do not go live unchecked. Names, numbers and negation fail most; proofread at least once before delivery.</p>
+<ul><li>This is interpretation, not a primary archive. Check years, people and statutes against the original links in SOURCES.md . A secondhand summary is a lead, not evidence</li><li>Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers</li></ul>
 
-## Do this
+## How to do it
 
-<p>Label speakers, effects, and tone. Keep under nine characters per second and write [door] for important sounds, not only dialogue.</p>
-
-<p>Accessible captions tell deaf viewers who speaks, what happens, and what tone; dialogue alone is not enough.</p><ol><li>Label speakers and name them when voices change.</li><li>Write key sounds as [door slam], [footsteps approaching].</li><li>Keep under nine characters per second and mark tone in words.</li></ol>
+<ol><li>Label speakers and name them when voices change.</li><li>Write key sounds as [door slam], [footsteps approaching].</li><li>Keep under nine characters per second and mark tone in words.</li></ol>
 
 ## Worked example
 
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Label speakers and name them when voices change | [ ] Speaker labels appear when voices change |
-| 2 | Write key sounds as [door slam], [footsteps approaching] | [ ] At least three key sounds are bracketed |
-| 3 | Keep under nine characters per second and mark tone in words | [ ] Rate stays under nine characters per second and tone is written |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 11, 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Auto captions do not go live unchecked. | Label speakers and name them when voices change. | Write key sounds as [door slam], [footsteps approaching]. | [ ] Speaker labels appear when voices change |
-| Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers | Keep under nine characters per second and mark tone in words | Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers | [ ] At least three key sounds are bracketed |
-| Accessible captions tell Deaf viewers who speaks | Add speaker labels, bracket key sounds, then check speed and tone | Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers | [ ] Rate stays under nine characters per second and tone is written |
+<p>Teaching run, not field evidence: take a small test job through "Accessible Captions: Let People Who Cannot Hear Follow" in 3 moves — Label speakers and name them when voices change; Write key sounds as [door slam], [footsteps approaching]; Keep under nine characters per second and mark tone in words. After export, confirm Speaker labels appear when voices change. If this misses on "Accessible Captions: Let People Who Cannot Hear Follow", repeat the step that owns the check.</p>
 
 ## Failure and fix
 
@@ -116,18 +92,7 @@ Conclusion:Accessible captions tell Deaf viewers who speaks, what happens, and h
 
 <a href="../../assets/templates/accessibility-caption-record.en.md" download>Download the Accessible Captions: Let People Who Cannot Hear Follow work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Auto captions do not go live unchecked.", with "Label speakers and name them when voices change." as the first action and "[ ] Speaker labels appear when voices change" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Speaker labels appear when voices change" and note the date, conditions and observed result while running "Label speakers and name them when voices change.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] Speaker labels appear when voices change
-- [ ] At least three key sounds are bracketed
-- [ ] Rate stays under nine characters per second and tone is written
-- [ ] Source boundary and conditions are written down
 
 <ul><li>Speaker labels appear when voices change.</li><li>At least three key sounds are bracketed.</li><li>Rate stays under nine characters per second and tone is written.</li></ul>
 
@@ -142,14 +107,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) upstream, [SDH: More Than Dialogue](https://post.tvcn.org/en/article/sdh/) downstream and [Documentary Ethics: Filming Vulnerable People](https://context.tvcn.org/en/article/documentary-ethics/) sideways.
-
-- Apply the Accessible Captions: Let People Who Cannot Hear Follow check to one new case and write down the evidence.
-
 ## References and further reading
 
+- [S-EXT1] [Ofcom: Guidelines on providing TV and on-demand access services](https://www.ofcom.org.uk/siteassets/resources/documents/tv-radio-and-on-demand/broadcast-codes/other-codes/ofcoms-guidelines-on-providing-tv-and-on-demand-access-services.pdf) — checked 2026-12-27. Supports the subtitle accuracy, readability and audio-description quality requirements statements in "Accessible Captions: Let People Who Cannot Hear Follow"; follow the current official page for exact terms and values.
 - [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Captions must be readable before pretty" section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
-- [S39] [W3C: WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against WCAG accessibility standard, not a platform review checklist; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215230119/https://www.w3.org/WAI/standards-guidelines/wcag/)
+- [S39] [W3C: WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — Accessed 2026-11-26. Used to check terminology and method against WCAG accessibility standard, not a platform review checklist; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215230119/https://www.w3.org/WAI/standards-guidelines/wcag/)
 
 <!-- SOURCES_END -->
-

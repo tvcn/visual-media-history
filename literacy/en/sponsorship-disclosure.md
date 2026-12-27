@@ -5,10 +5,10 @@ type: literacy
 lang: en
 route_role: core
 translation_key: context.literacy.sponsorship-disclosure
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Sponsorship Disclosure: Make the Ad Visible'
 summary: Disclose sponsorship before the recommendation, not in the last line of the
-  description.
+ description.
 slug: sponsorship-disclosure
 aliases:
 - sponsorship-disclosure
@@ -17,7 +17,7 @@ canonical_path: /en/article/sponsorship-disclosure/
 status: published
 diagram: /images/diagrams/en/sponsorship-disclosure.svg
 diagram_alt: 'Work map for Sponsorship Disclosure: Make the Ad Visible: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'Read this Sponsorship Disclosure: Make the Ad Visible diagram from start to finish: Say ''this video is sponsored by X'' in the first three seconds or the first line of voice-over; after that, Add an on-screen label and repeat it in the first line of the description.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,70 +36,43 @@ source_kind: sourced
 content_type: media-literacy
 ---
 <p>Put a 3-second on-screen label, a spoken disclosure and a pinned comment before the first paid scene so the ad is visible before viewers scroll.</p>
-<!-- DEEP_DIVE_START -->
 <p>Disclose a commercial relationship before the viewer forms a purchase judgment, not in small print at the end. Say at the top "this film is supported by X," or keep an "ad" label on screen so they can keep watching with that knowledge.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="sponsorship-disclosure-core">
-  <img src="/images/diagrams/en/sponsorship-disclosure.svg" width="1280" height="720" alt="Work map for Sponsorship Disclosure: Make the Ad Visible: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/sponsorship-disclosure.svg" width="1280" height="720" alt="Work map for Sponsorship Disclosure: Make the Ad Visible: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-sponsorship-disclosure-deep-check">
-  <img src="/images/diagrams/en/context-sponsorship-disclosure-check-en.svg" width="1280" height="720" alt="Sponsorship Disclosure: Make the Ad Visible three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Say &quot;this video is sponsored by X&quot; in the…; Add an on-screen label and repeat it in the…. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-sponsorship-disclosure-check-en.svg" width="1280" height="720" alt="Sponsorship Disclosure: Make the Ad Visible three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>Disclose sponsorship before the recommendation, not in the last line of the description.</strong></p>
 
-Conclusion:Disclose sponsorship before the recommendation, not in the last line of the description.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. Say "this video is sponsored by X" in the first three seconds or the first line of voice-over
 2. Add an on-screen label and repeat it in the first line of the description
 3. State whether the sponsor reviewed or changed the content; do not hide the interest
 
-<p><strong>The audience must know who paid</strong></p>
+## The audience must know who paid
+
 <p>Be specific: who paid, what they paid, and whether they have final approval. "Partnership" is not disclosure.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | Disclosure does not automatically destroy trust; hiding the relationship and being caught does. Do not stage an ad as an independent review; that is the fastest way to lose the audience |
-| Field conditions | Put the ad label in the first three seconds or the title, not the last line of the description | Do not use "thanks for the support" instead of "sponsored"; the audience needs to know who paid |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+## Scope and limits
 
 <p>Disclosure does not automatically destroy trust; hiding the relationship and being caught does. Do not stage an ad as an independent review; that is the fastest way to lose the audience.</p>
+<ul><li>Do not use "thanks for the support" instead of "sponsored"; the audience needs to know who paid</li></ul>
 
-## Do this
-
-<p>Put the ad label in the first three seconds or the title, not the last line of the description.</p>
+## How to do it
 
 <ol><li>Say "this video is sponsored by X" in the first three seconds or the first line of voice-over.</li><li>Add an on-screen label and repeat it in the first line of the description.</li><li>State whether the sponsor reviewed or changed the content; do not hide the interest.</li></ol>
 
 ## Worked example
 
-Conditions: Disclose sponsorship before the recommendation
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Say "this video is sponsored by X" in the first three seconds or the first line of voice-over | [ ] The first three seconds or first voice-over line discloses the sponsor |
-| 2 | Add an on-screen label and repeat it in the first line of the description | [ ] An on-screen label and the first description line repeat it |
-| 3 | State whether the sponsor reviewed or changed the content; do not hide the interest | [ ] It states whether the sponsor reviewed or changed the content |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Disclosure does not automatically destroy trust; hiding the relationship and being caught does | Say "this video is sponsored by X" in the first three seconds or the first line of voice-over | Add an on-screen label and repeat it in the first line of the description | [ ] The first three seconds or first voice-over line discloses the sponsor |
-| Do not use "thanks for the support" instead of "sponsored"; the audience needs to know who paid. | State whether the sponsor reviewed or changed the content; do not hide the interest | Do not use "thanks for the support" instead of "sponsored"; the audience needs to know who paid. | [ ] An on-screen label and the first description line repeat it |
-| Disclose sponsorship before the recommendation | Say sponsor in first three seconds, repeat in corner and bio, then state review | Do not use "thanks for the support" instead of "sponsored"; the audience needs to know who paid. | [ ] It states whether the sponsor reviewed or changed the content |
+<p>Dry-run example for "Sponsorship Disclosure: Make the Ad Visible" (not a measurement): begin with Say "this video is sponsored by X" in the first three seconds or the first line of voice-over; then Add an on-screen label and repeat it in the first line of the description; then State whether the sponsor reviewed or changed the content; do not hide the interest. Verify one pass signal: The first three seconds or first voice-over line discloses the sponsor. For "Sponsorship Disclosure: Make the Ad Visible", a failed check sends you back to the source step, not to a post-production patch.</p>
 
 ## Failure and fix
 
@@ -115,18 +88,7 @@ Conditions: Disclose sponsorship before the recommendation
 
 <a href="../../../assets/templates/sponsorship-disclosure-record.en.md" download>Download the Sponsorship Disclosure: Make the Ad Visible work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Disclosure does not automatically destroy trust; hiding the relationship and being caught does", with "Say "this video is sponsored by X" in the first three seconds or the first line of voice-over" as the first action and "[ ] The first three seconds or first voice-over line discloses the sponsor" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The first three seconds or first voice-over line discloses the sponsor" and note the date, conditions and observed result while running "Say "this video is sponsored by X" in the first three seconds or the first line of voice-over.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] The first three seconds or first voice-over line discloses the sponsor
-- [ ] An on-screen label and the first description line repeat it
-- [ ] It states whether the sponsor reviewed or changed the content
-- [ ] Source boundary and conditions are written down
 
 <ul><li>The first three seconds or first voice-over line discloses the sponsor.</li><li>An on-screen label and the first description line repeat it.</li><li>It states whether the sponsor reviewed or changed the content.</li></ul>
 
@@ -136,15 +98,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/theme-through-action/) upstream, [Treatment: Make the Film Visible on Paper](https://tools.tvcn.org/en/article/treatment/) downstream and [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) sideways.
-
-- Apply the Sponsorship Disclosure: Make the Ad Visible check to one new case and write down the evidence.
-
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The audience must know who paid" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check terminology and method against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check terminology and method against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 
 <!-- SOURCES_END -->
-

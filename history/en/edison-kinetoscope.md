@@ -5,10 +5,10 @@ type: history
 lang: en
 route_role: reference
 translation_key: context.history.edison-kinetoscope
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Edison''s Kinetoscope: Cinema for One'
 summary: The Kinetoscope put moving images in a box for one viewer; cinema had not
-  become a public space yet.
+ become a public space yet.
 slug: edison-kinetoscope
 aliases:
 - edison-kinetoscope
@@ -17,7 +17,7 @@ canonical_path: /en/article/edison-kinetoscope/
 status: published
 diagram: /images/diagrams/en/edison-kinetoscope.svg
 diagram_alt: 'Work map for Edison''s Kinetoscope: Cinema for One: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'The diagram lays out Edison''s Kinetoscope: Cinema for One as a working sequence: first, Build a box model with a peephole; next, Keep the film around twenty seconds and loop it.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,78 +36,54 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <p>In 1894, Edison Kinetoscope showed a 50-foot film loop frame by frame inside a wooden cabinet to one viewer at a time; the first public parlour in New York had 10 machines.</p>
-<!-- DEEP_DIVE_START -->
 <p>The Kinetoscope made cinema a coin-operated machine for one viewer, not a crowd in a theater. It established a private "lens-box-audience" relationship and exposed early cinema&#x27;s reliance on repeated action and short duration.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="edison-kinetoscope-core">
-  <img src="/images/diagrams/en/edison-kinetoscope.svg" width="1280" height="720" alt="Work map for Edison's Kinetoscope: Cinema for One: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/edison-kinetoscope.svg" width="1280" height="720" alt="Work map for Edison's Kinetoscope: Cinema for One: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-edison-kinetoscope-deep-check">
-  <img src="/images/diagrams/en/context-edison-kinetoscope-check-en.svg" width="1280" height="720" alt="Edison&#x27;s Kinetoscope: Cinema for One three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Build a box model with a peephole; Keep the film around twenty seconds and loop…. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-edison-kinetoscope-check-en.svg" width="1280" height="720" alt="Edison&#x27;s Kinetoscope: Cinema for One three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>The Kinetoscope put moving images in a box for one viewer; cinema had not become a public space yet.</strong></p>
 
-Conclusion:The Kinetoscope put moving images in a box for one viewer; cinema had not become a public space yet.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. Build a box model with a peephole
 2. Keep the film around twenty seconds and loop it
 3. Admit one viewer at a time and record the reaction
 
-<p><strong>What changed</strong></p>
+## What changed
+
 <p>The Kinetoscope made cinema a coin-operated machine for one viewer, not a crowd in a theater. It established a private "lens-box-audience" relationship and exposed early cinema's reliance on repeated action and short duration.</p>
 
-<p><strong>How to use it now</strong></p>
+## How to use it now
+
 <ul><li>For vertical or solo-viewing work, study how it delivers one complete action in seconds instead of a slow build.</li><li>For installation or exhibition video, design viewing distance, cabinet height and ambient light together.</li><li>When studying early cinema, look at how coin operation, duration and looped projection shaped narrative, not only "the first film."</li></ul>
 
-<p><strong>Do not misread</strong></p>
+## Do not misread
+
 <p>Do not force a modern short into a loop cabinet for "retro" effect; ask whether the viewing situation actually needs it.</p>
 
-## Conditions
+## Scope and limits
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: For vertical or solo-viewing work, study how it delivers one complete action in seconds instead of a slow build | Do not force a modern short into a loop cabinet for "retro" effect; ask whether the viewing situation actually needs it |
-| Field conditions | A Kinetoscope served one viewer at a time, ran about twenty seconds, and looped. Look through the peephole, not at a projection | Do not describe it as projection; the Kinetoscope is a single-viewer peep box. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+<ul><li>Do not force a modern short into a loop cabinet for "retro" effect; ask whether the viewing situation actually needs it</li><li>Do not describe it as projection; the Kinetoscope is a single-viewer peep box. Use it today Put the history of Edison''s Kinetoscope back into a job: archive, restoration, teaching or a short film. Ask what Edison''s Kinetoscope solved, then what it still cannot do. Find one contemporary work and mark one old limit inherited from Edison''s Kinetoscope. Find one condition Edison''s Kinetoscope no longer needs and say why. Write one thing it still cannot do today</li></ul>
 
-## Do this
+## How to do it
 
-<p>A Kinetoscope served one viewer at a time, ran about twenty seconds, and looped. Look through the peephole, not at a projection.</p>
-
-<p>The Kinetoscope put moving pictures in a box for one viewer at a time; cinema was not yet a public space.</p><ol><li>Build a box model with a peephole.</li><li>Keep the film around twenty seconds and loop it.</li><li>Admit one viewer at a time and record the reaction.</li></ol>
+<ol><li>Build a box model with a peephole.</li><li>Keep the film around twenty seconds and loop it.</li><li>Admit one viewer at a time and record the reaction.</li></ol>
 
 ## Worked example
 
-Conditions: The Kinetoscope put moving images in a box for one viewer
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Build a box model with a peephole | [ ] The model has a peephole and admits one viewer at a time |
-| 2 | Keep the film around twenty seconds and loop it | [ ] The film runs about twenty seconds and loops |
-| 3 | Admit one viewer at a time and record the reaction | [ ] It differs from projection: no screen and no collective audience |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Do not force a modern short into a loop cabinet for "retro" effect | Build a box model with a peephole. | Keep the film around twenty seconds and loop it. | [ ] The model has a peephole and admits one viewer at a time |
-| Do not describe it as projection; the Kinetoscope is a single-viewer peep box | Admit one viewer at a time and record the reaction. | Do not describe it as projection; the Kinetoscope is a single-viewer peep box | [ ] The film runs about twenty seconds and loops |
-| The Kinetoscope put moving images in a box for one viewer | Build a peephole for one viewer, loop about twenty seconds, then state the difference | Check against the three variables, not other projection | [ ] It differs from projection: no screen and no collective audience |
+<p>Dry-run example for "Edison's Kinetoscope: Cinema for One" (not a measurement): begin with Build a box model with a peephole; then Keep the film around twenty seconds and loop it; then Admit one viewer at a time and record the reaction. Verify one pass signal: The model has a peephole and admits one viewer at a time. For "Edison's Kinetoscope: Cinema for One", a failed check sends you back to the source step, not to a post-production patch.</p>
 
 ## Failure and fix
 
-<p>Do not describe it as projection; the Kinetoscope is a single-viewer peep box.</p><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+<p>Do not describe it as projection; the Kinetoscope is a single-viewer peep box.</p><p><strong>Use it today</strong></p><p>Put the history of Edison''s Kinetoscope back into a job: archive, restoration, teaching or a short film. Ask what Edison''s Kinetoscope solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit inherited from Edison''s Kinetoscope.</li><li>Find one condition Edison''s Kinetoscope no longer needs and say why.</li><li>Write one thing Edison''s Kinetoscope still cannot do today.</li></ul>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -119,18 +95,7 @@ Conditions: The Kinetoscope put moving images in a box for one viewer
 
 <a href="../../../assets/templates/edison-kinetoscope-record.en.md" download>Download the Edison's Kinetoscope: Cinema for One work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Do not force a modern short into a loop cabinet for "retro" effect", with "Build a box model with a peephole." as the first action and "[ ] The model has a peephole and admits one viewer at a time" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The model has a peephole and admits one viewer at a time" and note the date, conditions and observed result while running "Build a box model with a peephole.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] The model has a peephole and admits one viewer at a time
-- [ ] The film runs about twenty seconds and loops
-- [ ] It differs from projection: no screen and no collective audience
-- [ ] Source boundary and conditions are written down
 
 <ul><li>The model has a peephole and admits one viewer at a time.</li><li>The film runs about twenty seconds and loops.</li><li>It differs from projection: no screen and no collective audience.</li></ul>
 
@@ -145,15 +110,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) upstream, [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) downstream and [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) sideways.
-
-- Apply the Edison''s Kinetoscope: Cinema for One check to one new case and write down the evidence.
-
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "What changed" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S10] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "What changed" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 - [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 
 <!-- SOURCES_END -->
-

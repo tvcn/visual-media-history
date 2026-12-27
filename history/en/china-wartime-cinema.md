@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china.wartime-cinema
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: "Chinese cinema at war, 1937–1945: migration, documentary and multiple centres"
 summary: "How the move inland, Wuhan and Chongqing studios, the Yan’an Film Group and wartime Hong Kong reshaped Chinese cinema’s institutions, subjects and technical limits."
@@ -36,7 +36,6 @@ related: [context.history.china.left-wing.en, context.history.china.postwar-clas
 source_kind: sourced
 content_type: historical-analysis
 ---
-
 After full-scale war broke out in 1937, Shanghai’s concentrated studio system collapsed almost overnight. Filmmakers moved west to Wuhan and Chongqing, north to Yan’an, or south to Hong Kong, while film stock, cameras and projection units became strategic goods. Wartime Chinese cinema is best understood not as a list of titles but as a production network torn apart and re-stitched by war.
 
 <figure class="article-diagram" data-media-id="china-wartime-cinema-timeline">
@@ -88,9 +87,6 @@ Technical standards changed as well: 35mm stock and processing capacity were sca
 
 For a history or documentary project, build a “studio–city–year” table before choosing footage: frontline newsreels suit on-site sequences, rear-area features reveal social mood, and Yan’an documentaries require checking shoot dates against later narration. When citing wartime images, verify producer, year, surviving version and rights status together; do not let today’s music and cutting rhythm replace the evidence limits of the archive itself.
 
-
-
-
 ## Checks before use
 
 - [ ] For example, for a 1938 Zhongzhi film, check producer, shoot year and surviving version against two independent sources.
@@ -98,8 +94,11 @@ For a history or documentary project, build a “studio–city–year” table b
 - [ ] Separate industry-survey figures from archival figures and state the counting rule and access date.
 
 <!-- SOURCES_START -->
+## References and further reading
+
 - [S-CH20] [Digital Film Programme Management Centre: 1938](http://www.dmcc.org.cn/mainSite/js/lszl/zgdydsj/1903n1950n/442423/index.html) — checks Zhongzhi’s founding in Hankou, move to Chongqing, 1938 releases and Zhongdian’s move; accessed 2026-12-18.
 - [S-CH21] [People’s Daily Online: Recording the resistance through the lens](http://cpc.people.com.cn/n1/2025/0403/c443712-40452799.html) — checks the Yan’an Film Group’s formation, six-person core and “two motion, three still” equipment; accessed 2026-12-18.
 - [S-CH22] [China Federation of Literary and Art Circles: Light and shadow through the flames of war](http://m.cflac.org.cn/sylb/202509/t20250908_1350243.html) — checks *The Last Stage* and Hong Kong wartime films and filmmakers’ choices after 1941; accessed 2026-12-18.
 - [S-CH23] [12371.cn: Filming through a gun slit from an abandoned pillbox](https://www.12371.cn/2022/02/10/ARTI1644476296024393.shtml) — checks the 1 October 1938 Yellow Emperor’s Mausoleum shoot, *Yan’an and the Eighth Route Army* and the November 1938 bombing; accessed 2026-12-18.
+
 <!-- SOURCES_END -->

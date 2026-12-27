@@ -53,7 +53,6 @@ content_type: media-literacy
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-copyright-deep-check">
   <img src="/images/diagrams/zh/context-copyright-check-zh.svg" width="1280" height="720" alt="版权核查：把地区、期限和证据写进发布决定 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：先写发布条件；建资产清单。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
@@ -135,7 +134,7 @@ content_type: media-literacy
 
 ## 完整例子
 
-条件：这是一个假设的45秒产品概念片，不是客户案例。计划于2027年1月1日至2027年12月31日在中国大陆单一平台发布，允许商业推广，不投流、不跨区、不再售卖素材。制作组只做内部发布演练；下列许可状态均为示例设定，不对应真实品牌或合同。
+设定：这是一个假设的45秒产品概念片，不是客户案例。计划于2027年1月1日至2027年12月31日在中国大陆单一平台发布，允许商业推广，不投流、不跨区、不再售卖素材。制作组只做内部发布演练；下列许可状态均为示例设定，不对应真实品牌或合同。
 
 | 步骤 | 计算或操作 | 结果 |
 |---|---|---|
@@ -148,10 +147,7 @@ content_type: media-literacy
 
 最终决定：若五项证据与示例范围全部一致，可进入发布审批；任一证据缺失，先替换素材或补授权，不用“网上能找到”补空。若客户增加海外或投流，原许可不能自动扩展，需要重新核查。这里没有真实授权、客户、检测或法律结论。
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 45、2027、1、1、2027、12 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -231,10 +227,6 @@ content_type: media-literacy
 - 示例项目、日期和许可状态均为假设，不是客户案例、真实授权或平台检测结果。
 - 最终验收以适用法律、书面许可、项目合同、目标平台政策和证据文件为准；平台是否放行只是其中一项。
 
-
-
-
-
 <figure class="article-photo" data-media-id="photo-context-cinema-museum-london-object-102" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cinema-museum-london-object-102-400.webp 640w, /assets/media/derived/photo-context-cinema-museum-london-object-102-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cinema-museum-london-object-102-800.webp" alt="版权核查：把地区、期限和证据写进发布决定 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：版权核查：把地区、期限和证据写进发布决定。 <span class="media-credit">摄影：Edwardx · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
@@ -245,16 +237,11 @@ content_type: media-literacy
 <figcaption>图库/纪实示意，不是本页实测：版权核查：把地区、期限和证据写进发布决定。 <span class="media-credit">摄影：Roger Davies · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-上游读 [群戏：让每个人都有事做](https://story.tvcn.org/article/ensemble-scene/)，下游读 [品牌片模板：主张、证据、落点](https://formats.tvcn.org/article/brand-film-template/)，横向读 [档案伦理：修复、删改与署名](https://context.tvcn.org/article/deep-archive-ethics/)。
-
-## 参考与延伸阅读 / 经验说明
+## 参考与延伸阅读
 
 - [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-28 访问。用于核对版权保护对象、经济权利与精神权利的一般概念；它不是中国法条，也不判断本页示例是否构成例外。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
-- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。用于核对个人信息处理、敏感信息与告知同意的法律文本；该法于2021年11月1日施行，但它不是内容版权许可。 · 无公开快照（2026-12-16 查询）
+- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。用于核对个人信息处理、敏感信息与告知同意的法律文本；该法于2021年11月1日施行，但它不是内容版权许可。
 - [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。用于核对肖像、隐私、合同和场地相关权利的法律文本；该法于2021年1月1日施行，具体争议仍须结合事实判断。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
-- 本页的核查顺序、表格和45秒示例是制作工作模型，不是律师意见或TVCN客户复盘；没有真实授权、客户、投诉或检测数据。
 
 <!-- SOURCES_END -->
-

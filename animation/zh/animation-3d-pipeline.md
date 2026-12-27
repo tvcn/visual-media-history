@@ -35,7 +35,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-3d-pipeline">
-  <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
+  <figcaption>「3D 动画管线」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
 
 ## 先看结论
@@ -79,4 +79,3 @@ content_type: historical-analysis
 - [S-AN09] [Walt Disney Animation Studios 官网](https://www.disneyanimation.com/) — 用于核对迪士尼动画长片与制作传统背景。 2026-12-18 访问。
 
 <!-- SOURCES_END -->
-

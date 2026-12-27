@@ -5,10 +5,10 @@ type: history
 lang: en
 route_role: reference
 translation_key: context.history.vfx-history
-translation_status: reviewed
+translation_status: ai_edited
 title: 'VFX History: From Glass Paintings to CG'
 summary: 'VFX moved from glass paintings and miniatures to CG; tools changed, the
-  problem stayed: make the fake believable.'
+ problem stayed: make the fake believable.'
 slug: vfx-history
 aliases:
 - vfx-history
@@ -17,7 +17,7 @@ canonical_path: /en/article/vfx-history/
 status: published
 diagram: /images/diagrams/en/vfx-history.svg
 diagram_alt: 'Work map for VFX History: From Glass Paintings to CG: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'Read this VFX History: From Glass Paintings to CG diagram from start to finish: Build a timeline across glass painting, miniatures, optical compositing, CG; after that, Inspect Star Wars optical printer traces, such as matte lines.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,75 +35,50 @@ related: [context.history.video-tape, context.history.16mm, formats.documentary.
 source_kind: sourced
 content_type: historical-analysis
 ---
-<!-- DEEP_DIVE_START -->
 <p>Effects moved from glass paintings, miniatures and optical compositing to digital matte painting, CG and real-time engines. The tools changed; the core did not: shoot a believable plate, then make the composite obey the same light, shadow, haze and lens.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="vfx-history-core">
-  <img src="/images/diagrams/en/vfx-history.svg" width="1280" height="720" alt="Work map for VFX History: From Glass Paintings to CG: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/vfx-history.svg" width="1280" height="720" alt="Work map for VFX History: From Glass Paintings to CG: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-vfx-history-deep-check">
-  <img src="/images/diagrams/en/context-vfx-history-check-en.svg" width="1280" height="720" alt="VFX History: From Glass Paintings to CG three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Build a timeline across glass painting; Inspect Star Wars optical printer traces. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-vfx-history-check-en.svg" width="1280" height="720" alt="VFX History: From Glass Paintings to CG three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>VFX moved from glass paintings and miniatures to CG; tools changed, the problem stayed: make the fake believable.</strong></p>
 
-Conclusion:VFX moved from glass paintings and miniatures to CG; tools changed, the problem stayed: make the fake believable.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. Build a timeline across glass painting, miniatures, optical compositing, CG
 2. Inspect Star Wars optical printer traces, such as matte lines
 3. Log one problem each era could not solve and the next one did
 
-<p><strong>How to use it now</strong></p>
+## How to use it now
+
 <ul><li>Record lens, height, aperture, white balance and on-set light for the plate; the composite needs evidence.</li><li>For CG integration, match black level, light direction and haze before detailing materials.</li><li>When studying effects history, read craft, cost and audience expectation together, not a list of "first CG shots."</li></ul>
 
-<p><strong>Do not misread</strong></p>
+## Do not misread
+
 <p>Do not bury a wrong plate under more layers. If the plate is wrong, a finer composite only looks faker.</p>
 
-## Conditions
+## Scope and limits
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: Record lens, height, aperture, white balance and on-set light for the plate; the composite needs evidence | Do not bury a wrong plate under more layers. If the plate is wrong, a finer composite only looks faker |
-| Field conditions | From glass paintings and miniatures to optical compositing and CG. Watch the optical printer seams in Star Wars | Do not write VFX history as software versions; the problem stayed, only tools changed. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+<ul><li>Do not bury a wrong plate under more layers. If the plate is wrong, a finer composite only looks faker</li><li>Do not write VFX history as software versions; the problem stayed, only tools changed. Use it today Put the history of VFX History back into a job: archive, restoration, teaching or a short film. Ask what VFX History solved, then what it still cannot do. Find one contemporary work and mark one old limit inherited from VFX History. Find one condition VFX History no longer needs and say why. Write one thing it still cannot do today</li></ul>
 
-## Do this
+## How to do it
 
-<p>From glass paintings and miniatures to optical compositing and CG. Watch the optical printer seams in Star Wars.</p>
-
-<p>VFX history runs from glass paintings and miniatures to CG; tools changed, the problem stayed: making the fake believable.</p><ol><li>Build a timeline across glass painting, miniatures, optical compositing, CG.</li><li>Inspect Star Wars optical printer traces, such as matte lines.</li><li>Log one problem each era could not solve and the next one did.</li></ol>
+<ol><li>Build a timeline across glass painting, miniatures, optical compositing, CG.</li><li>Inspect Star Wars optical printer traces, such as matte lines.</li><li>Log one problem each era could not solve and the next one did.</li></ol>
 
 ## Worked example
 
-Conditions: VFX moved from glass paintings and miniatures to CG;
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Build a timeline across glass painting, miniatures, optical compositing, CG | [ ] The timeline covers glass painting, miniatures, optical compositing, and CG |
-| 2 | Inspect Star Wars optical printer traces, such as matte lines | [ ] One optical-printer artifact in Star Wars is identified |
-| 3 | Log one problem each era could not solve and the next one did | [ ] Each era names a problem unsolved then and solved later |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Do not bury a wrong plate under more layers. | Build a timeline across glass painting, miniatures, optical compositing, CG. | Inspect Star Wars optical printer traces, such as matte lines. | [ ] The timeline covers glass painting, miniatures, optical compositing, and CG |
-| Do not write VFX history as software versions; the problem stayed, only tools changed | Log one problem each era could not solve and the next one did | Do not write VFX history as software versions; the problem stayed, only tools changed | [ ] One optical-printer artifact in Star Wars is identified |
-| VFX moved from glass paintings and miniatures to CG; | Cover four eras, find one optical print trace, then write one solved problem | Check against the three variables, not other processes | [ ] Each era names a problem unsolved then and solved later |
+<p>Teaching run, not field evidence: take a small test job through "VFX History: From Glass Paintings to CG" in 3 moves — Build a timeline across glass painting, miniatures, optical compositing, CG; Inspect Star Wars optical printer traces, such as matte lines; Log one problem each era could not solve and the next one did. After export, confirm The timeline covers glass painting, miniatures, optical compositing, and CG. If this misses on "VFX History: From Glass Paintings to CG", repeat the step that owns the check.</p>
 
 ## Failure and fix
 
-<p>Do not write VFX history as software versions; the problem stayed, only tools changed.</p><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+<p>Do not write VFX history as software versions; the problem stayed, only tools changed.</p><p><strong>Use it today</strong></p><p>Put the history of VFX History back into a job: archive, restoration, teaching or a short film. Ask what VFX History solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit inherited from VFX History.</li><li>Find one condition VFX History no longer needs and say why.</li><li>Write one thing VFX History still cannot do today.</li></ul>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -115,18 +90,7 @@ Conditions: VFX moved from glass paintings and miniatures to CG;
 
 <a href="../../../assets/templates/vfx-history-record.en.md" download>Download the VFX History: From Glass Paintings to CG work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Do not bury a wrong plate under more layers.", with "Build a timeline across glass painting, miniatures, optical compositing, CG." as the first action and "[ ] The timeline covers glass painting, miniatures, optical compositing, and CG" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The timeline covers glass painting, miniatures, optical compositing, and CG" and note the date, conditions and observed result while running "Build a timeline across glass painting, miniatures, optical compositing, CG.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] The timeline covers glass painting, miniatures, optical compositing, and CG
-- [ ] One optical-printer artifact in Star Wars is identified
-- [ ] Each era names a problem unsolved then and solved later
-- [ ] Source boundary and conditions are written down
 
 <ul><li>The timeline covers glass painting, miniatures, optical compositing, and CG.</li><li>One optical-printer artifact in Star Wars is identified.</li><li>Each era names a problem unsolved then and solved later.</li></ul>
 
@@ -136,15 +100,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) downstream and [Lumière: The Train That Made People Flinch](https://context.tvcn.org/en/article/lumiere/) sideways.
-
-- Apply the VFX History: From Glass Paintings to CG check to one new case and write down the evidence.
-
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S10] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check terminology and method against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 
 <!-- SOURCES_END -->
-

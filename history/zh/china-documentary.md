@@ -36,7 +36,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-documentary">
-  <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
+  <figcaption>「中国纪录片」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
 
 ## 先看结论
@@ -68,7 +68,7 @@ content_type: historical-analysis
 - [ ] 访谈先问具体经历与动作细节，再问观点；前者更不容易变成空话。
 - [ ] 成片前让被摄者确认敏感信息（住址、单位、未成年人肖像），并书面同意使用范围。
 
-## 决策表
+## 怎么选
 
 | 纪录片路径 | 核心方法 | 伦理与证据边界 |
 | --- | --- | --- |
@@ -89,4 +89,3 @@ content_type: historical-analysis
 - [S-CH08] [中国新闻发布：中国电影 120 年——本土发展与国际传播协同共进](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — 用于核对 1905 年以来中国电影分期、产业与代表作品背景；属综述材料而非原始档案。 2026-12-18 访问。
 
 <!-- SOURCES_END -->
-

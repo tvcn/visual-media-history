@@ -40,17 +40,13 @@ content_type: media-literacy
 <h2>图解</h2>
 <figure class="article-diagram" data-media-id="documentary-ethics-core">
   <img src="/images/diagrams/zh/documentary-ethics.svg" width="1280" height="720" alt="纪录片伦理：拍脆弱的人 工作图：旧问题、步骤与验收">
-  <figcaption>从左侧旧问题向右看：先确认条件，再按步骤复现，最后用验收清单判断能否借用。图中为 TVCN 原创教学示意，不是档案照片。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-documentary-ethics-deep-check">
   <img src="/images/diagrams/zh/context-documentary-ethics-check-zh.svg" width="1280" height="720" alt="纪录片伦理：拍脆弱的人 开工前三步现场核对示意图">
-  <figcaption>开工前对照这三步现场核对：用他能听懂的话说明片子上线后谁能；写清他可以随时退出。任一项对不上就先返工，不靠印象放行。</figcaption>
 </figure>
 
 ## 先看结论
-
-任务：按顺序做，每一步都留下可复核的记录
 
 结论：拍脆弱的人先问三件事：他知不知道后果、能不能退出、片子会不会伤害他。
 
@@ -58,8 +54,6 @@ content_type: media-literacy
 1. 用他能听懂的话说明片子上线后谁能看到
 2. 写清他可以随时退出，并留下书面记录
 3. 预判片子播出后可能对他造成的伤害，答案不清就不拍
-
-按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。
 
 <p><strong>先问“他能不能承担被看见的后果”</strong></p>
 <p>把“对观众好看”与“对拍摄对象安全”分开评估；两者冲突时，先保人。</p>
@@ -70,7 +64,6 @@ content_type: media-literacy
 |---|---|---|
 | 旧问题与新用法 | 今天怎么用：找一条今天的同类作品，标出一个它继承的旧限制 | 真实不是把镜头贴到脸上。可以拒绝拍、可以停机、可以删掉已经拍到的素材；纪录片的力量不靠伤害换 |
 | 现场条件 | 问三件事：他知道后果吗、能退出吗、片子会伤害他吗；答案不清楚就不拍 | 别拿“他同意了”当伦理过关；他可能不知道上线后谁能看到 |
-| 来源边界 | 文末来源块与原始链接 | 二手叙述只能当线索，不能当证据 |
 
 <p>真实不是把镜头贴到脸上。可以拒绝拍、可以停机、可以删掉已经拍到的素材；纪录片的力量不靠伤害换。</p>
 
@@ -82,7 +75,7 @@ content_type: media-literacy
 
 ## 完整例子
 
-条件：拍脆弱的人先问三件事：他知不知道后果
+设定：拍脆弱的人先问三件事：他知不知道后果
 
 | 步骤 | 操作 | 可观察结果 |
 |---|---|---|
@@ -90,10 +83,7 @@ content_type: media-literacy
 | 2 | 写清他可以随时退出，并留下书面记录 | [ ] 退出机制是书面的，且随时可用 |
 | 3 | 预判片子播出后可能对他造成的伤害，答案不清就不拍 | [ ] 能写出至少一项潜在伤害及应对，答案不清就不拍 |
 
-<!-- RECALC_CHECK -->
-<p>复算口径：把上例给出的 1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
-
-## 决策表
+## 怎么选
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
 |---|---|---|---|
@@ -115,19 +105,10 @@ content_type: media-literacy
 
 <a href="../../assets/templates/documentary-ethics-record.zh.md" download>下载纪录片伦理：拍脆弱的人工作记录模板（Markdown）</a>
 
-模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“真实不是把镜头贴到脸上”，优先动作是“用他能听懂的话说明片子上线后谁能看到。”，验证时看“[ ] 用对方能懂的话说明了发布范围和后果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“用对方能懂的话说明了发布范围和后果”作为第一项，配合“用他能听懂的话说明片子上线后谁能看到。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
-
 ## 验收
 - [ ] 用对方能懂的话说明了发布范围和后果
 - [ ] 退出机制是书面的，且随时可用
 - [ ] 能写出至少一项潜在伤害及应对，答案不清就不拍
-- [ ] 来源边界与适用条件已写明
 
 <ul><li>用对方能懂的话说明了发布范围和后果。</li><li>退出机制是书面的，且随时可用。</li><li>能写出至少一项潜在伤害及应对，答案不清就不拍。</li></ul>
 
@@ -142,15 +123,9 @@ content_type: media-literacy
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [纪录案例：不可重来的九十分钟](https://tvcn.org/article/case-documentary-composite/)，下游读 [纪录片：模板、拆解、伦理](https://formats.tvcn.org/article/deep-documentary/)，横向读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)。
-
-- [ ] 能用「纪录片伦理：拍脆弱的人」的判断处理一个新案例，并写下依据。
-- [ ] 在「纪录片伦理：拍脆弱的人」的练习里留下输入、观察与结果记录，别人能照着复核。
-
 ## 参考与延伸阅读
 
 - [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先问“他能不能承担被看见的后果”」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 
 <!-- SOURCES_END -->
-

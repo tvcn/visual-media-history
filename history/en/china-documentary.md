@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.history.china.documentary
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-12-18
 title: 'Chinese documentary: from newsreel to independent observation'
 summary: 'Tracing newsreel, television documentary and independent non-fiction: how documentary in China expanded from reporting and advocacy into a method for recording ordinary lives.'
@@ -37,7 +37,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-documentary">
-  <figcaption>Reading path: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
+  <figcaption>Reading path for chinese documentary: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>
 </figure>
 
 ## The short version
@@ -69,7 +69,7 @@ Do not equate “documentary” with unmediated truth: every documentary passes 
 - [ ] Ask interviewees for concrete experiences and actions before opinions; specifics are less likely to turn into slogans.
 - [ ] Before delivery, let subjects check sensitive details (address, employer, minors) and sign consent covering the intended use.
 
-## Decision table
+## When to choose which
 
 | Documentary path | Core method | Ethical and evidence limit |
 | --- | --- | --- |
@@ -82,12 +82,11 @@ Do not equate “documentary” with unmediated truth: every documentary passes 
 For example, *Bumming in Beijing* (1990) followed 5 artists over roughly 3 years, while *Ying and Bai* (2001) narrowed the frame to 1 zookeeper and 1 panda. Both show why concrete examples need clear numbers and shooting timelines.
 
 <!-- SOURCES_START -->
-## Sources and further reading
+## References and further reading
 
-- [S-CH03] [中国电影资料馆（中国电影艺术研究中心）](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the role of the national film archive and academic screenings; not a substitute for prints or period press. Accessed 18 December 2026.
-- [S-CH02] [中国电影博物馆：本馆介绍与展陈资料](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film-history context; not a primary archive for a single film. Accessed 18 December 2026.
-- [S-CH05] [央视新闻：百年瞬间丨中央电视台正式开播](https://m.news.cctv.com/2021/09/01/ARTIVW0qykkmDb12WhokHqbB210901.shtml) — Used for the 2 September 1958 launch of Beijing Television, Shen Li’s broadcast and early studio conditions. Accessed 18 December 2026.
-- [S-CH08] [中国新闻发布：中国电影 120 年——本土发展与国际传播协同共进](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — Used for periodisation, industry and representative works since 1905; a survey article rather than a primary archive. Accessed 18 December 2026.
+- [S-CH03] [China Film Archive (China Film Art Research Center)](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the role of the national film archive and academic screenings; not a substitute for prints or period press. Accessed 18 December 2026.
+- [S-CH02] [China National Film Museum: about and exhibitions](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film-history context; not a primary archive for a single film. Accessed 18 December 2026.
+- [S-CH05] [CCTV News: 100 Moments — CCTV goes on air](https://m.news.cctv.com/2021/09/01/ARTIVW0qykkmDb12WhokHqbB210901.shtml) — Used for the 2 September 1958 launch of Beijing Television, Shen Li’s broadcast and early studio conditions. Accessed 18 December 2026.
+- [S-CH08] [China News Release: 120 years of Chinese cinema](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — Used for periodisation, industry and representative works since 1905; a survey article rather than a primary archive. Accessed 18 December 2026.
 
 <!-- SOURCES_END -->
-

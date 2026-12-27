@@ -5,10 +5,10 @@ type: literacy
 lang: en
 route_role: core
 translation_key: context.law.privacy-blur
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Privacy and Blurring: When It Is Required'
 summary: Blurring is not politeness; addresses, plates, medical records, and minors
-  need protection when identifiable.
+ need protection when identifiable.
 slug: privacy-blur
 aliases:
 - privacy-blur
@@ -17,7 +17,7 @@ canonical_path: /en/article/privacy-blur/
 status: published
 diagram: /images/diagrams/en/privacy-blur.svg
 diagram_alt: 'Work map for Privacy and Blurring: When It Is Required: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'Read this Privacy and Blurring: When It Is Required diagram from start to finish: Find house numbers, plates, medical records, and minors frame by frame; after that, Cover reflections and water mirroring, not just the subject.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,27 +36,23 @@ deep_minutes: 7
 source_kind: sourced
 content_type: media-literacy
 ---
-<!-- DEEP_DIVE_START -->
 <p>Blurring is not a static box. Track faces, plates, house numbers and screens frame by frame; check edges through motion, turns and occlusion. Use enough radius that the outline is not recognizable.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="privacy-blur-core">
-  <img src="/images/diagrams/en/privacy-blur.svg" width="1280" height="720" alt="Work map for Privacy and Blurring: When It Is Required: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/privacy-blur.svg" width="1280" height="720" alt="Work map for Privacy and Blurring: When It Is Required: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-privacy-blur-deep-check">
-  <img src="/images/diagrams/en/context-privacy-blur-check-en.svg" width="1280" height="720" alt="Privacy and Blurring: When It Is Required three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Find house numbers; Cover reflections and water mirroring. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-privacy-blur-check-en.svg" width="1280" height="720" alt="Privacy and Blurring: When It Is Required three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>Blurring is not politeness; addresses, plates, medical records, and minors need protection when identifiable.</strong></p>
 
-Conclusion:Blurring is not politeness; addresses, plates, medical records, and minors need protection when identifiable.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. Find house numbers, plates, medical records, and minors frame by frame
 2. Cover reflections and water mirroring, not just the subject
 3. Play back after treatment to confirm nothing readable remains
@@ -64,46 +60,18 @@ Conclusion:Blurring is not politeness; addresses, plates, medical records, and m
 <p><strong>The blur must track the face and the shadow</strong></p>
 <p>Zoom to 100% before export: check leaks and drift, and fix keys manually.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | Blurring is not consent. A recognizable person in public may still need a likeness release for commercial use; blur lowers recognition, not the legal requirement |
-| Field conditions | Treat addresses, plates, medical records, and minors as identifiable. Blur reflections in the background too | Do not blur only the subject; a plate in a reflection is still readable. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+## Scope and limits
 
 <p>Blurring is not consent. A recognizable person in public may still need a likeness release for commercial use; blur lowers recognition, not the legal requirement.</p>
+<ul><li>Do not blur only the subject; a plate in a reflection is still readable. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law</li></ul>
 
-## Do this
+## How to do it
 
-<p>Treat addresses, plates, medical records, and minors as identifiable. Blur reflections in the background too.</p>
-
-<p>Blurring is not politeness but duty: addresses, plates, medical records, minors must be treated when identifiable.</p><ol><li>Find house numbers, plates, medical records, and minors frame by frame.</li><li>Cover reflections and water mirroring, not just the subject.</li><li>Play back after treatment to confirm nothing readable remains.</li></ol>
-
-## Worked example
-
-Conditions: Blurring is not politeness;
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Find house numbers, plates, medical records, and minors frame by frame | [ ] Addresses, plates, records, and minors are checked frame by frame |
-| 2 | Cover reflections and water mirroring, not just the subject | [ ] Reflections and mirrored surfaces are covered too |
-| 3 | Play back after treatment to confirm nothing readable remains | [ ] Playback reveals no readable sensitive information |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Blurring is not consent. | Find house numbers, plates, medical records, and minors frame by frame | Cover reflections and water mirroring, not just the subject. | [ ] Addresses, plates, records, and minors are checked frame by frame |
-| Do not blur only the subject; a plate in a reflection is still readable | Play back after treatment to confirm nothing readable remains. | Do not blur only the subject; a plate in a reflection is still readable | [ ] Reflections and mirrored surfaces are covered too |
-| Blurring is not politeness; | Check address, plate, record and minors, cover reflections, then review | This English page keeps mainland-China examples where they are part of the method | [ ] Playback reveals no readable sensitive information |
+<ol><li>Find house numbers, plates, medical records, and minors frame by frame.</li><li>Cover reflections and water mirroring, not just the subject.</li><li>Play back after treatment to confirm nothing readable remains.</li></ol>
 
 ## Failure and fix
 
-<p>Do not blur only the subject; a plate in a reflection is still readable.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law.</p></aside>
+<p>Do not blur only the subject; a plate in a reflection is still readable.</p><aside class="regional-note"><p><strong>For US, UK and EU readers</strong></p><p>Mainland-China examples remain on this page about Privacy and Blurring: When It Is Required because they are part of the method; adapt them to the market you work in. Read platform names as reference points, not the only options: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are given as-is without conversion. Before signing or invoicing anything connected with Privacy and Blurring: When It Is Required, check local contract, tax, insurance and consent rules with advisers in that jurisdiction.</p></aside>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -115,18 +83,7 @@ Conditions: Blurring is not politeness;
 
 <a href="../../../assets/templates/privacy-blur-record.en.md" download>Download the Privacy and Blurring: When It Is Required work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Blurring is not consent.", with "Find house numbers, plates, medical records, and minors frame by frame" as the first action and "[ ] Addresses, plates, records, and minors are checked frame by frame" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Addresses, plates, records, and minors are checked frame by frame" and note the date, conditions and observed result while running "Find house numbers, plates, medical records, and minors frame by frame.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] Addresses, plates, records, and minors are checked frame by frame
-- [ ] Reflections and mirrored surfaces are covered too
-- [ ] Playback reveals no readable sensitive information
-- [ ] Source boundary and conditions are written down
 
 <ul><li>Addresses, plates, records, and minors are checked frame by frame.</li><li>Reflections and mirrored surfaces are covered too.</li><li>Playback reveals no readable sensitive information.</li></ul>
 
@@ -136,15 +93,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Interview case: question chain, privacy and two cameras](https://tvcn.org/en/article/case-interview-composite/) upstream, [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) downstream and [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) sideways.
-
-- Apply the Privacy and Blurring: When It Is Required check to one new case and write down the evidence.
-
 ## References and further reading
 
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The blur must track the face and the shadow" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
-- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check terminology and method against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check terminology and method against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 
 <!-- SOURCES_END -->
-

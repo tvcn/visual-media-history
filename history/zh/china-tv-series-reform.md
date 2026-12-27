@@ -35,7 +35,6 @@ related: [context.history.china.tv-1958, context.history.china.spring-gala, cont
 source_kind: sourced
 content_type: historical-analysis
 ---
-
 1980 年代到 1990 年代，电视剧从电视台自制自播的“节目”变成一项有成本、有广告、有交易的市场产品。它的集数越来越长，题材从单本剧扩展到家庭伦理、都市情感、历史演义与情景喜剧，并成为每晚客厅里的“法定时间”。
 
 <figure class="article-diagram" data-media-id="china-tv-series-reform-timeline">
@@ -88,9 +87,6 @@ content_type: historical-analysis
 
 做短剧或系列视频时，可以从 1990 年代电视剧学到两件事：先把“每集/每条的结尾钩子和下集入口”写进结构，而不是开拍后才找回收点；其次在预算表里同时列制作成本和广告/平台分账的回收模型，避免只算拍摄费。引用电视剧史数据时，区分“制作成本”“购片价格”“票房/广告收入”和“收视率”，不要把不同口径混在一起。
 
-
-
-
 ## 使用前核对清单
 
 - [ ] 例如，核对 1992 年《爱你没商量》350 万元购片价时，先区分制作成本、购片价格与广告收入，至少两个独立来源交叉验证。
@@ -98,8 +94,11 @@ content_type: historical-analysis
 - [ ] 把“行业回顾数字”和“原始档案数字”分开标注，注明口径与访问日期。
 
 <!-- SOURCES_START -->
+## 参考与延伸阅读
+
 - [S-CH20] [CCTV 电视批判：中国电视剧市场化发展（2002）](http://tvguide.cctv.com/tvguide/tvcomment/wtjj/xzlz/851.shtml) — 核对《渴望》《编辑部的故事》广告效应、1992 年《爱你没商量》与《北京人在纽约》资金及贴片广告，2026-12-18 访问。
 - [S-CH21] [中国文艺网：电视剧 61 年——历史记录、美学表达与产业变革](http://big5.xinhuanet.com/gate/big5/www.cflac.org.cn/ys/ysds/dsrdtj/201909/t20190930_458784.html) — 核对《北京人在纽约》的市场机制、2003–2004 年民营甲种许可证与产业化阶段，2026-12-18 访问。
 - [S-CH22] [中国文艺评论网：电视剧 61 年（详版）](https://www.zgwypl.com/content/details13_28170.html) — 核对 1990《渴望》50 集、1992《爱你没商量》41 集、350 万元购片价、《京都纪事》贴片广告与 1999 年制播分离，2026-12-18 访问。
 - [S-CH23] [人民网：郑晓龙谈《北京人在纽约》与《编辑部的故事》](http://culture.people.com.cn/n1/2018/1113/c1013-30397737.html) — 核对 50 万元赞助与 150 万美元抵押贷款等制作细节，2026-12-18 访问。
+
 <!-- SOURCES_END -->

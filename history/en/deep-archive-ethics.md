@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.deep-archive-ethics
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Archive Ethics: Restoration, Alteration, Credit'
 summary: 'Archives are not neutral material. Restoration, alteration and credit all rewrite history; keep the original, the scope and the permission record.'
 slug: deep-archive-ethics
@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-archive-ethics/
 status: published
 diagram: /images/diagrams/en/deep-archive-ethics.svg
 diagram_alt: 'Check original, restoration, alteration and credit. Showing only the restored image lets the audience mistake an edit for history.'
-diagram_caption: 'Check original, restoration, alteration and credit. Showing only the restored image lets the audience mistake an edit for history.'
+diagram_caption: 'This figure maps Archive Ethics: Restoration, Alteration, Credit in order — Preserve the original first: keep an unprocessed scan or transfer in a separate place with source, date, format and hash; restore from a copy; then Keep a restoration log: what was done at each step, which tools, how much changed; keep before and after frames.'
 difficulty: intermediate
 stage: deep-guide
 format: handbook
@@ -38,48 +38,39 @@ content_type: historical-analysis
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-archive-ethics-core">
-  <img src="/images/diagrams/en/deep-archive-ethics.svg" alt="Check original, restoration, alteration and credit. Showing only the restored image lets the audience mistake an edit for history.">
-  <figcaption>Check original, restoration, alteration and credit. Showing only the restored image lets the audience mistake an edit for history.</figcaption>
+ <img src="/images/diagrams/en/deep-archive-ethics.svg" alt="Check original, restoration, alteration and credit. Showing only the restored image lets the audience mistake an edit for history.">
+ <figcaption>This figure maps Archive Ethics: Restoration, Alteration, Credit in order — Preserve the original first: keep an unprocessed scan or transfer in a separate place with source, date, format and hash; restore from a copy; then Keep a restoration log: what was done at each step, which tools, how much changed; keep before and after frames.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="source-check-core">
-  <img src="/images/diagrams/en/source-check.svg" width="1280" height="720" alt="Comparison diagram of Archive Ethics: Restoration, Alteration, Credit and Source Check: Who Posted It First?.">
-  <figcaption>Compare <a href="https://context.tvcn.org/en/article/source-check/">Source Check: Who Posted It First?</a>: check whether The flow saves material, then verify Archives are not neutral material here; if the two do not match, return to the source record.</figcaption>
+ <img src="/images/diagrams/en/source-check.svg" width="1280" height="720" alt="Comparison diagram of Archive Ethics: Restoration, Alteration, Credit and Source Check: Who Posted It First?.">
+ <figcaption>Compare <a href="https://his.tvcn.org/en/article/source-check/">Source Check: Who Posted It First?</a>: check whether The flow saves material, then verify Archives are not neutral material here; if the two do not match, return to the source record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:A 16mm home movie from 1968: scratched, red cast, no sound
+<p><strong>Archives are not neutral material. Restoration, alteration and credit all rewrite history; keep the original, the scope and the permission record.</strong></p>
 
-Conclusion:Archives are not neutral material. Restoration, alteration and credit all rewrite history; keep the original, the scope and the permission record.
+## On location
 
-<p><strong>On location</strong></p>
 <p>A 16mm home movie from 1968: scratched, red cast, no sound. A new film wants it for a story about a family moving. The family agrees but asks to remove an argument. The producers restore the image, add music and use subtitles for narration, but do not label restoration or removal. The audience believes they saw the complete original.</p>
 
-<p><strong>What to look for</strong></p>
+## What to look for
+
 <ul><li><strong>Is the original preserved:</strong> was an unprocessed scan or file kept before restoration? Without the original, restoration cannot be checked.</li><li><strong>Is restoration scope stated:</strong> scratches only, or also speed, colour, framing and sound? The larger the scope, the more it needs explanation.</li><li><strong>Is alteration labelled:</strong> removing an argument is an ethical decision and a historical edit; without a label, the audience misreads.</li><li><strong>Is credit complete:</strong> shooter, archive, restorer and licensor; missing one breaks the chain.</li></ul>
 
-<p><strong>What to do</strong></p>
+## What to do
+
 <ol><li>Preserve the original first: keep an unprocessed scan or transfer in a separate place with source, date, format and hash; restore from a copy.</li><li>Keep a restoration log: what was done at each step, which tools, how much changed; keep before and after frames.</li><li>Get three-way approval for alteration: family or rights holder, director, archive; write what was removed, why and who approved.</li><li>Label on screen: restoration, alteration, reconstruction, dubbing or subtitles, in one line, not buried in end credits.</li><li>Credit fully: shooter, archive, restorer, licence number; if anonymous, state why.</li></ol>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptance column | This is an editorial ethics framework, not a substitute for copyright, privacy or archive licence terms. Permission for home archives must separate use from alteration; agreeing to use is not agreeing to change. News archives are more public, but that does not mean free editing; with minors, victims or privacy, protect the person before completeness |
-| Field conditions | Field practice: Is the original preserved: was an unprocessed scan or file kept before restoration | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>This is an editorial ethics framework, not a substitute for copyright, privacy or archive licence terms. Permission for home archives must separate use from alteration; agreeing to use is not agreeing to change. News archives are more public, but that does not mean free editing; with minors, victims or privacy, protect the person before completeness.</p>
 
-## Do this
-
-Is the original preserved: was an unprocessed scan or file kept before restoration
-
 ## Worked example
 
-Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 reel of 1968 16mm family footage, 1 preserved original with 4 metadata fields, 3 parties confirming 1 deleted argument, and 1 on-screen line listing 4 change types.
+Set-up: 1 reel of 1968 16mm family footage, 1 preserved original with 4 metadata fields, 3 parties confirming 1 deleted argument, and 1 on-screen line listing 4 change types.
 
 | Step | Input and action | Observable result |
 |---|---|---|
@@ -89,18 +80,7 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 reel 
 | 4 | Add 1 on-screen line listing 4 changes: restoration, deletion, rebuild, dubbing or subtitles | 1 line is visible in the film and 0 changes hide in end credits |
 | 5 | Credit 4 items: shooter, archive, restorer and licence number | All 4 credits are present and 1 missing item sends it back |
 
-Failure contrast: If step 4 shrinks the note to 1 second of end-credit text, 0 viewers read the deletion. Move the 1 line to the opening, recheck all 4 change types and screen 1 pass again.
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 1968, 1, 1, 4, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| This is an editorial ethics framework, not a substitute for copyright, privacy or archive licence terms | Is the original preserved: was an unprocessed scan or file kept before restoration | Is restoration scope stated: scratches only, or also speed, colour, framing and sound | Original, restoration copy and restoration log all exist. |
-| This is an editorial ethics framework, not a substitute for copyright, privacy or archive licence terms | Is alteration labelled: removing an argument is an ethical decision and a historical edit | Treating restoration as the original: scratches removed, colour changed, frames interpolated, no note | The film has one clear on-screen note for restoration or alteration |
-| Archives are not neutral material. | A 16mm home movie from 1968: scratched, red cast, no sound | No source: archive footage labelled only "file"; author, archive and licence all missing | Credit includes shooter, archive, restorer and licence number. |
+What goes wrong: If step 4 shrinks the note to 1 second of end-credit text, 0 viewers read the deletion. Move the 1 line to the opening, recheck all 4 change types and screen 1 pass again.
 
 ## Failure and fix
 
@@ -112,11 +92,10 @@ Failure contrast: If step 4 shrinks the note to 1 second of end-credit text, 0 v
 
 ## Check
 
-<ul><li>Original, restoration copy and restoration log all exist.</li><li>The film has one clear on-screen note for restoration or alteration.</li><li>Credit includes shooter, archive, restorer and licence number.</li><li>Alteration has written approval from at least two parties, traceable to a date.</li><li>Apply the Archive Ethics: Restoration, Alteration, Credit check to one new case and write down the evidence.</li></ul>
+<ul><li>Original, restoration copy and restoration log all exist.</li><li>The film has one clear on-screen note for restoration or alteration.</li><li>Credit includes shooter, archive, restorer and licence number.</li><li>Alteration has written approval from at least two parties, traceable to a date.</li></ul>
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
-<p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>
+<p><strong>About 8 minutes.</strong> This section places the same judgement for Archive Ethics in two different conditions, then gives a counterexample and a reusable model. For Archive Ethics, it does not repeat the page; it decides when to change the method.</p>
 ### Condition A: family or private archive
 <p>The first rights holder in a family archive is the person on screen, not the director. Ask three things before use: who is in the frame, who can consent, and to what degree. If the family says "you can use it", ask separately whether you can cut, change speed or add music; do not package it as one "permission".</p><p>Alteration needs extra care: removing an argument may protect one person and erase another's experience. Do not refuse to cut; write the cut into the opening or closing note and keep the pre-cut version in the archive. The audience has a right to know this is "selected memory".</p>
 ### Condition B: news or public archive
@@ -138,12 +117,9 @@ Failure contrast: If step 4 shrinks the note to 1 second of end-credit text, 0 v
 </figure>
 
 <!-- SOURCES_START -->
-Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) upstream, [Documentary: template, breakdown, ethics](https://formats.tvcn.org/en/article/deep-documentary/) downstream and [Animation History: From Cels to 3D](https://context.tvcn.org/en/article/animation-history/) sideways.
-
-## Further reading
+## References and further reading
 
 - [S43] [BFI: BFI National Archive](https://www.bfi.org.uk/bfi-national-archive) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
-- [S44] [Academy Film Archive: Film archive and restoration](https://www.oscars.org/film-archive) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
+- [S44] [Academy Film Archive: Film archive and restoration](https://www.oscars.org/film-archive) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
 
 <!-- SOURCES_END -->
-

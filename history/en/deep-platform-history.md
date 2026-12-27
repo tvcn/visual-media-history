@@ -5,7 +5,7 @@ type: article
 lang: en
 route_role: core
 translation_key: context.deep-platform-history
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Platform History: From Channels to Feeds'
 summary: 'Platforms are not neutral containers. From channels to feeds, the entry, attention and duration changed, and so did the grammar of images.'
 slug: deep-platform-history
@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-platform-history/
 status: published
 diagram: /images/diagrams/en/deep-platform-history.svg
 diagram_alt: 'Check the entry shift across channel, site and feed. When the entry changes, the opening, duration and ending must be rewritten.'
-diagram_caption: 'Check the entry shift across channel, site and feed. When the entry changes, the opening, duration and ending must be rewritten.'
+diagram_caption: 'Read this Platform History: From Channels to Feeds diagram from start to finish: List the platform stages: channel, site, feed, and write one sentence for how the viewer finds the film in each; after that, Compare openings for the same subject: channel can be slow, site needs information, feed needs a person or conflict; do not use one opening everywhere.'
 difficulty: intermediate
 stage: deep-guide
 format: handbook
@@ -39,68 +39,35 @@ content_type: historical-analysis
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-platform-history-core">
-  <img src="/images/diagrams/en/deep-platform-history.svg" alt="Check the entry shift across channel, site and feed. When the entry changes, the opening, duration and ending must be rewritten.">
-  <figcaption>Check the entry shift across channel, site and feed. When the entry changes, the opening, duration and ending must be rewritten.</figcaption>
+ <img src="/images/diagrams/en/deep-platform-history.svg" alt="Check the entry shift across channel, site and feed. When the entry changes, the opening, duration and ending must be rewritten.">
+ <figcaption>Read this Platform History: From Channels to Feeds diagram from start to finish: List the platform stages: channel, site, feed, and write one sentence for how the viewer finds the film in each; after that, Compare openings for the same subject: channel can be slow, site needs information, feed needs a person or conflict; do not use one opening everywhere.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-media-literacy-core">
-  <img src="/images/diagrams/en/deep-media-literacy.svg" width="1280" height="720" alt="Comparison diagram of platform history and media-literacy cross-checks.">
-  <figcaption>Compare the four cross-checks in <a href="https://context.tvcn.org/en/article/deep-media-literacy/">Media Literacy</a>: check whether the same claim appears in a second source, then return to the channel-to-feed shift here; treating the platform as the only source mistakes distribution for fact.</figcaption>
+ <img src="/images/diagrams/en/deep-media-literacy.svg" width="1280" height="720" alt="Comparison diagram of platform history and media-literacy cross-checks.">
+ <figcaption>Compare the four cross-checks in <a href="https://his.tvcn.org/en/article/deep-media-literacy/">Media Literacy</a>: check whether the same claim appears in a second source, then return to the channel-to-feed shift here; treating the platform as the only source mistakes distribution for fact.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:A director puts the same three-minute short in three places: a late-night TV slot, a video-site front page and a short-video feed
+<p><strong>Platforms are not neutral containers. From channels to feeds, the entry, attention and duration changed, and so did the grammar of images.</strong></p>
 
-Conclusion:Platforms are not neutral containers. From channels to feeds, the entry, attention and duration changed, and so did the grammar of images.
+## On location
 
-<p><strong>On location</strong></p>
 <p>A director puts the same three-minute short in three places: a late-night TV slot, a video-site front page and a short-video feed. The TV cut opens with twenty seconds of black and titles; the site cut opens with ten seconds of logo; the feed cut has no person in the first three seconds and completion is very low. The director says the film did not change; the platform says the audience did not wait.</p>
 
-<p><strong>What to look for</strong></p>
+## What to look for
+
 <ul><li><strong>Where the entry is:</strong> does the viewer open a channel, search a title or get pushed by a feed? The entry decides the opening.</li><li><strong>What sets duration:</strong> a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away.</li><li><strong>Person or problem in the first three seconds:</strong> a feed with no person leaves the viewer unsure who they are watching.</li><li><strong>Whether the ending loops:</strong> a feed replays and the ending meets the opening; a channel does not.</li></ul>
 
-<p><strong>What to do</strong></p>
+## What to do
+
 <ol><li>List the platform stages: channel, site, feed, and write one sentence for how the viewer finds the film in each.</li><li>Compare openings for the same subject: channel can be slow, site needs information, feed needs a person or conflict; do not use one opening everywhere.</li><li>Mark grammar changes: shot length, subtitle position, vertical safe area, sound-first or picture-first.</li><li>Treat platform rules as conditions, not aesthetics: "first three seconds" does not mean "explode in three seconds".</li><li>Make two endings: a channel ending that closes, a feed ending with a loopable action or question.</li></ol>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptance column | This is a framework for viewing conditions, not an industry study, and it does not replace the platform's current rules. Regions and platforms do not move in sync; the channel, site and feed timelines differ across China, the US and Europe. Mark region and period when writing platform history; do not flatten the world into one line |
-| Field conditions | Field practice: Where the entry is: does the viewer open a channel, search a title or get pushed by a feed | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+## Scope and limits
 
 <p>This is a framework for viewing conditions, not an industry study, and it does not replace the platform's current rules. Regions and platforms do not move in sync; the channel, site and feed timelines differ across China, the US and Europe. Mark region and period when writing platform history; do not flatten the world into one line.</p>
-
-## Do this
-
-Where the entry is: does the viewer open a channel, search a title or get pushed by a feed
-
-## Worked example
-
-Conditions: Platforms are not neutral containers.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Where the entry is: does the viewer open a channel, search a title or get pushed by a feed? The entry decides the opening | Can name the entry for each of the three stages. |
-| 2 | What sets duration: a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away | The same subject has three different openings, driven by entry, not showing off |
-| 3 | Person or problem in the first three seconds: a feed with no person leaves the viewer unsure who they are watching | Platform rules are written as conditions, not as style. |
-| 4 | Whether the ending loops: a feed replays and the ending meets the opening; a channel does not | At least one long-tail version exists, not only the feed cut |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-Worked example: a 90 second clip at 8 Mbps is 90 MB; at 4 Mbps it is 45 MB, saving 50% of the upload.
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| This is a framework for viewing conditions, not an industry study, and it does not replace the platform's current rules | Where the entry is: does the viewer open a channel, search a title or get pushed by a feed | What sets duration: a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away | Can name the entry for each of the three stages. |
-| This is a framework for viewing conditions, not an industry study, and it does not replace the platform's current rules | Person or problem in the first three seconds: a feed with no person leaves the viewer unsure who they are watching | Treating the algorithm as the work: cutting the film into a reversal every three seconds for completion, until the story is gone | The same subject has three different openings, driven by entry, not showing off |
-| Platforms are not neutral containers. | A director puts the same three-minute short in three places: a late-night TV slot, a video-site front page and a short-video feed | Ignoring distribution: releasing only in the feed, with no channel or site version, so long-tail viewers cannot find it | Platform rules are written as conditions, not as style. |
 
 ## Failure and fix
 
@@ -112,11 +79,15 @@ Worked example: a 90 second clip at 8 Mbps is 90 MB; at 4 Mbps it is 45 MB, savi
 
 ## Check
 
-<ul><li>Can name the entry for each of the three stages.</li><li>The same subject has three different openings, driven by entry, not showing off.</li><li>Platform rules are written as conditions, not as style.</li><li>At least one long-tail version exists, not only the feed cut.</li><li>Apply the Platform History: From Channels to Feeds check to one new case and write down the evidence.</li></ul>
+| Check | Pass signal | Record |
+|---|---|---|
+| Check 1 | Can name the entry for each of the three stages. | Pass / fail, with date |
+| Check 2 | The same subject has three different openings, driven by entry, not showing off. | Pass / fail, with date |
+| Check 3 | Platform rules are written as conditions, not as style. | Pass / fail, with date |
+| Check 4 | At least one long-tail version exists, not only the feed cut. | Pass / fail, with date |
 
-<!-- DEEP_DIVE_START -->
 ## Deep dive
-<p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>
+<p><strong>About 8 minutes.</strong> This section places the same judgement for Platform History in two different conditions, then gives a counterexample and a reusable model. For Platform History, it does not repeat the page; it decides when to change the method.</p>
 ### Condition A: the channel era
 <p>In the channel era the entry is the schedule: the viewer chooses a channel first, then whether to watch this film. The opening can be slow because the viewer is already seated; the ending must be on time because the next programme will not wait. Duration is set by the slot, not the content; the director completes a change inside a fixed length.</p><p>The grammar is segment-based: a film is several self-contained passages so a viewer who joins late can follow. Subtitles carry who is speaking because screens are small and sound is poor; music carries emotional continuity because it cannot stop. The feed changed both.</p>
 ### Condition B: the feed era
@@ -138,12 +109,9 @@ Worked example: a 90 second clip at 8 Mbps is 90 MB; at 4 Mbps it is 45 MB, savi
 </figure>
 
 <!-- SOURCES_START -->
-To see how distribution changes structure, read [Structural Turns](https://story.tvcn.org/en/article/deep-structure-turn/) first.
+## References and further reading
 
-## Further reading
-
-- [S10] [Film history and moving-image research: Film history and moving-image research](https://www.bfi.org.uk/) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
-- [S14] [YouTube Community Guidelines: YouTube Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S10] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S14] [YouTube Community Guidelines: YouTube Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->
-

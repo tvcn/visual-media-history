@@ -55,9 +55,9 @@ content_type: historical-analysis
 <a href="../../assets/templates/history-subtitle-culture-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：60 秒视频、每秒 4 字、24fps、2 轮校对。复算：60 秒 × 4 字/秒 = 240 字上限；60 秒 × 24fps = 1440 帧；自动初稿与人工版各查 1 轮，共 2 轮校对。复测：逐句抽查 10 句，时间轴误差不超过 2 帧。
+设定：60 秒视频、每秒 4 字、24fps、2 轮校对。复算：60 秒 × 4 字/秒 = 240 字上限；60 秒 × 24fps = 1440 帧；自动初稿与人工版各查 1 轮，共 2 轮校对。复测：逐句抽查 10 句，时间轴误差不超过 2 帧。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 字幕技术演变例子中 60 秒视频有 300 字 | 超过每秒 4 字上限 | 删到 240 字以内再分句 |
@@ -66,15 +66,11 @@ content_type: historical-analysis
 | 片尾自动字幕漏标音乐 | 只识别了人声 | 补 1 条音乐说明或 [音乐] 标记 |
 
 ## 失败与修复
+
+下面逐条列出「字幕技术演变」在现场最容易出现的失败与误读；每一条都写明怎么改、改完看什么，不用只背术语。
 - 症状：字幕单行超过 2 行；原因：一句没断句；修复：按语义断成 2 行并保持每秒 4 字。
 - 症状：人名听错；原因：同音字混淆；修复：对照片头署名或本人核对。
 - 症状：字幕遮住画面重点；原因：固定底部居中；修复：移到下方安全区并避开主体。
-
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“字幕技术演变例子中 60 秒视频有 300 字”，优先动作是“超过每秒 4 字上限”，验证时看“删到 240 字以内再分句”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：字幕单行超过 2 行；原因：一句没断句；修复：按语义断成 2 行并保持每秒 4 字。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“3 个阶段按顺序排列并比较制作方式与校对责任”作为第一项，配合“影院手写字幕阶段：字幕直接烧在胶片上，改写 1 句要重做整段，检查靠人工逐句读。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
 
 ## 验收
 - [ ] 3 个阶段按顺序排列并比较制作方式与校对责任
@@ -86,29 +82,8 @@ content_type: historical-analysis
 
 ## 同站延伸
 <a href="../literacy-headline-test/">标题与缩略图证据核查：3 步判断有没有夸大</a> · <a href="../literacy-synthetic-voice/">合成声音识别：3 个线索与 1 次求证</a>
-<p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 关心字幕质量与无障碍的读者（确认方式：3 阶段对比表） |
-| 设备与环境 | 影院手写字幕阶段：字幕直接烧在胶片上 |
-| 观测结果 | 3 个阶段按顺序排列并比较制作方式与校对责任 |
-| 失效条件 | 症状：字幕单行超过 2 行；原因：一句没断句；修复：按语义断成 2 行并保持每秒 4 字。 |
-
-<figure class="article-photo" data-media-id="photo-context-interior-of-the-national-museum-of-indian-cinema-bom" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-interior-of-the-national-museum-of-indian-cinema-bom-400.webp 640w, /assets/media/derived/photo-context-interior-of-the-national-museum-of-indian-cinema-bom-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-interior-of-the-national-museum-of-indian-cinema-bom-800.webp" alt="字幕技术演变：从影院字幕到自动字幕的 3 个阶段 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：字幕技术演变：从影院字幕到自动字幕的 3 个阶段。 <span class="media-credit">摄影：Khushi Vaishya · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-context-backside-of-national-film-archive-of-india-building" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-backside-of-national-film-archive-of-india-building-400.webp 640w, /assets/media/derived/photo-context-backside-of-national-film-archive-of-india-building-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-backside-of-national-film-archive-of-india-building-800.webp" alt="字幕技术演变：从影院字幕到自动字幕的 3 个阶段 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：字幕技术演变：从影院字幕到自动字幕的 3 个阶段。 <span class="media-credit">摄影：DesiBoy101 · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+《字幕技术演变：从影院字幕到自动字幕的 3 个阶段》为 TVCN 编辑部经验总结，不代表受控实测结果或行业标准；文中数字供起步参考，先在你的机身与场地上实测验证。
 
 <!-- SOURCES_END -->
-

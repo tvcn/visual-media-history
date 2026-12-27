@@ -55,9 +55,9 @@ content_type: media-literacy
 <a href="../../assets/templates/case-community-oral-history-record.zh.md" download>下载本页记录模板（Markdown）</a>
 
 ## 完整例子
-条件：3 位受访者、每人 20 分钟、成片 5 分钟。复算：3 × 20 分钟 = 60 分钟原始素材；成片 5 分钟 = 300 秒；每段约 100 秒，3 段共 300 秒；交付 4 份授权 + 3 份媒体文件 + 1 页清单 = 8 件。复测：播放成片检查 3 段均有时间地点标注。
+设定：3 位受访者、每人 20 分钟、成片 5 分钟。复算：3 × 20 分钟 = 60 分钟原始素材；成片 5 分钟 = 300 秒；每段约 100 秒，3 段共 300 秒；交付 4 份授权 + 3 份媒体文件 + 1 页清单 = 8 件。复测：播放成片检查 3 段均有时间地点标注。
 
-## 决策表
+## 怎么选
 | 现场情况 | 优先动作 | 验证方式 |
 |---|---|---|
 | 社区口述史短片缺第 4 份档案入藏授权 | 只签了肖像和录音 | 补签入藏授权后再交图书馆 |
@@ -70,12 +70,6 @@ content_type: media-literacy
 - 症状：受访者名字听不清；原因：开场没做自我介绍；修复：补录 10 秒姓名条并剪入片头。
 - 症状：字幕时间轴错位；原因：字幕按 25fps 做而素材是 24fps；修复：按 24fps 重导字幕并逐段核对。
 
-## 深读：边界条件与复核
-
-决策表第一行给的情形是“社区口述史短片缺第 4 份档案入藏授权”，优先动作是“只签了肖像和录音”，验证时看“补签入藏授权后再交图书馆”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
-
-本页列出的典型失败是“症状：现场录音有风噪；原因：麦克风未加防风罩；修复：加防风罩并把机位移到背风处重录。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“4 份授权各 1 份复印与原件，签字日期完整”作为第一项，配合“拍前逐位读出授权要点，取得肖像、录音、场地和档案入藏 4 份签字，各留 1 份复印件。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
-
 ## 验收
 - [ ] 4 份授权各 1 份复印与原件，签字日期完整
 - [ ] 3 位受访者每人录约 20 分钟，共约 60 分钟
@@ -86,29 +80,8 @@ content_type: media-literacy
 
 ## 同站延伸
 <a href="../path-media-project/">7 天校园媒体项目合规路径</a> · <a href="../path-archive-doc/">10 天档案纪录片学习路径</a>
-<p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
-## 复测记录
-
-| 项目 | 记录 |
-|---|---|
-| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
-| 条件 | 3 位受访者、2 天、5 分钟成片（确认方式：4 份授权与 OH 编号表） |
-| 设备与环境 | 拍前逐位读出授权要点 |
-| 观测结果 | 4 份授权各 1 份复印与原件，签字日期完整 |
-| 失效条件 | 症状：现场录音有风噪；原因：麦克风未加防风罩；修复：加防风罩并把机位移到背风处重录。 |
-
-<figure class="article-photo" data-media-id="photo-context-copyright-loupe" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-copyright-loupe-400.webp 640w, /assets/media/derived/photo-context-copyright-loupe-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-copyright-loupe-800.webp" alt="案例拆解：社区口述史短片的 4 份授权与档案交接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：社区口述史短片的 4 份授权与档案交接。 <span class="media-credit">摄影：PDPics · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
-
-<figure class="article-photo" data-media-id="photo-context-israel-film-archive-03" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-03-400.webp 640w, /assets/media/derived/photo-context-israel-film-archive-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-03-800.webp" alt="案例拆解：社区口述史短片的 4 份授权与档案交接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：案例拆解：社区口述史短片的 4 份授权与档案交接。 <span class="media-credit">摄影：Daryag · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
-</figure>
 
 <!-- SOURCES_START -->
-经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+关于《案例拆解：社区口述史短片的 4 份授权与档案交接》，这是 TVCN 编辑部基于制作经验整理的页面，不是受控实测或行业标准。数字只当起点，请先按自己的设备条件实测一次。
 
 <!-- SOURCES_END -->
-

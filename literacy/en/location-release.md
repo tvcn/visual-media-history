@@ -5,7 +5,7 @@ type: literacy
 lang: en
 route_role: core
 translation_key: context.law.location-release
-translation_status: reviewed
+translation_status: ai_edited
 title: 'Location Release: What the Paper Says'
 summary: A location release states hours, areas, disruption, damage, and footage rights.
 slug: location-release
@@ -16,7 +16,7 @@ canonical_path: /en/article/location-release/
 status: published
 diagram: /images/diagrams/en/location-release.svg
 diagram_alt: 'Work map for Location Release: What the Paper Says: old problem, steps and acceptance.'
-diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
+diagram_caption: 'The diagram lays out Location Release: What the Paper Says as a working sequence: first, State dates, hours, and exact areas; next, State allowed disruption, such as how many passages may be closed.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -34,27 +34,23 @@ related: [context.history.lumiere, context.literacy.media-literacy, formats.docu
 source_kind: sourced
 content_type: media-literacy
 ---
-<!-- DEEP_DIVE_START -->
 <p>One page: address and exact area, dates and hours, crew size and gear, commercial use, permission to edit and publish, damage and restoration, contact.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="location-release-core">
-  <img src="/images/diagrams/en/location-release.svg" width="1280" height="720" alt="Work map for Location Release: What the Paper Says: old problem, steps and acceptance.">
-  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
+ <img src="/images/diagrams/en/location-release.svg" width="1280" height="720" alt="Work map for Location Release: What the Paper Says: old problem, steps and acceptance.">
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-location-release-deep-check">
-  <img src="/images/diagrams/en/context-location-release-check-en.svg" width="1280" height="720" alt="Location Release: What the Paper Says three-step field check diagram">
-  <figcaption>Compare these three checks before starting: State dates; State allowed disruption. If any item is off, redo it before moving on.</figcaption>
+ <img src="/images/diagrams/en/context-location-release-check-en.svg" width="1280" height="720" alt="Location Release: What the Paper Says three-step field check diagram">
 </figure>
 
 ## Start with the answer
 
-Task:Follow the order and keep a checkable record at each step
+<p><strong>A location release states hours, areas, disruption, damage, and footage rights.</strong></p>
 
-Conclusion:A location release states hours, areas, disruption, damage, and footage rights.
+## Steps to run
 
-<p><strong>Steps to run</strong></p>
 1. State dates, hours, and exact areas
 2. State allowed disruption, such as how many passages may be closed
 3. State damage liability, footage use, and an on-site contact
@@ -62,46 +58,18 @@ Conclusion:A location release states hours, areas, disruption, damage, and foota
 <p><strong>A location release names what, how long and who enters</strong></p>
 <p>Photograph the space before and after. Those two images are worth more than a verbal promise.</p>
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | Verbal yes is not a permit. Landlord, property manager, shop owner and neighbors may hold different rights; "I know the owner" does not cover everyone |
-| Field conditions | Write time, area, disruption, damage liability, and film usage rights. Add a contact | Do not write only "permission to shoot"; without time, area, and damage terms, the set argues. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law |
-| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+## Scope and limits
 
 <p>Verbal yes is not a permit. Landlord, property manager, shop owner and neighbors may hold different rights; "I know the owner" does not cover everyone.</p>
+<ul><li>Do not write only "permission to shoot"; without time, area, and damage terms, the set argues. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law</li></ul>
 
-## Do this
+## How to do it
 
-<p>Write time, area, disruption, damage liability, and film usage rights. Add a contact.</p>
-
-<p>A location release states shoot time, area, disruption, damage liability, and footage use.</p><ol><li>State dates, hours, and exact areas.</li><li>State allowed disruption, such as how many passages may be closed.</li><li>State damage liability, footage use, and an on-site contact.</li></ol>
-
-## Worked example
-
-Conditions: A location release states hours
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | State dates, hours, and exact areas | [ ] The release states dates, hours, and exact areas |
-| 2 | State allowed disruption, such as how many passages may be closed | [ ] Disruption has numbers, such as passages closed |
-| 3 | State damage liability, footage use, and an on-site contact | [ ] Damage liability, footage use, and an on-site contact are present |
-
-<!-- RECALC_CHECK -->
-<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Verbal yes is not a permit. | State dates, hours, and exact areas. | State allowed disruption, such as how many passages may be closed | [ ] The release states dates, hours, and exact areas |
-| Do not write only "permission to shoot"; without time, area, and damage terms, the set argues | State damage liability, footage use, and an on-site contact. | Do not write only "permission to shoot"; without time, area, and damage terms, the set argues | [ ] Disruption has numbers, such as passages closed |
-| A location release states hours | State date, time and area, quantify disruption, then complete liability and contact | This English page keeps mainland-China examples where they are part of the method | [ ] Damage liability, footage use, and an on-site contact are present |
+<ol><li>State dates, hours, and exact areas.</li><li>State allowed disruption, such as how many passages may be closed.</li><li>State damage liability, footage use, and an on-site contact.</li></ol>
 
 ## Failure and fix
 
-<p>Do not write only "permission to shoot"; without time, area, and damage terms, the set argues.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law.</p></aside>
+<p>Do not write only "permission to shoot"; without time, area, and damage terms, the set argues.</p><aside class="regional-note"><p><strong>Market note for US / UK / EU readers</strong></p><p>This English page on Location Release: What the Paper Says uses mainland-China examples where they carry the method; they are not meant as the only way to work. Platform names such as Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube and Xiaohongshu ↔ Instagram/Pinterest are given as comparisons, and RMB amounts are not converted. Contract, tax, insurance and consent requirements for Location Release: What the Paper Says change from country to country, so confirm the local currency position and consult a local adviser before signing or invoicing.</p></aside>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -113,18 +81,7 @@ Conditions: A location release states hours
 
 <a href="../../../assets/templates/location-release-record.en.md" download>Download the Location Release: What the Paper Says work record (Markdown)</a>
 
-## Deep read: limits and re-check
-
-The first decision-table row describes "Verbal yes is not a permit.", with "State dates, hours, and exact areas." as the first action and "[ ] The release states dates, hours, and exact areas" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
-
-The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The release states dates, hours, and exact areas" and note the date, conditions and observed result while running "State dates, hours, and exact areas.". If any of the three items does not match, return to step one and write down why.
-
 ## Check
-
-- [ ] The release states dates, hours, and exact areas
-- [ ] Disruption has numbers, such as passages closed
-- [ ] Damage liability, footage use, and an on-site contact are present
-- [ ] Source boundary and conditions are written down
 
 <ul><li>The release states dates, hours, and exact areas.</li><li>Disruption has numbers, such as passages closed.</li><li>Damage liability, footage use, and an on-site contact are present.</li></ul>
 
@@ -139,15 +96,10 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 </figure>
 
 <!-- SOURCES_START -->
-Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Privacy and Blurring: When It Is Required](https://context.tvcn.org/en/article/privacy-blur/) sideways.
-
-- Apply the Location Release: What the Paper Says check to one new case and write down the evidence.
-
 ## References and further reading
 
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A location release names what, how long and who enters" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
-- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check terminology and method against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check terminology and method against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 
 <!-- SOURCES_END -->
-

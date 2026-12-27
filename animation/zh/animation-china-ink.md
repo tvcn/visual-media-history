@@ -36,7 +36,7 @@ source_kind: sourced
 content_type: historical-analysis
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-ink">
-  <figcaption>阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
+  <figcaption>「水墨动画」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>
 </figure>
 
 ## 先看结论
@@ -68,7 +68,7 @@ content_type: historical-analysis
 - [ ] 把前景、角色、背景和雾气分层输出，保留透明通道与高分辨率母版。
 - [ ] 发布到手机端前，在亮屏与暗屏各看一遍最浅的墨色层次是否还在。
 
-## 决策表
+## 怎么选
 
 | 方案 | 适合场景 | 主要限制 |
 | --- | --- | --- |
@@ -89,4 +89,3 @@ content_type: historical-analysis
 - [S-AN04] [上海美术电影制片厂官网](https://ani-sh.com/) — 用于核对美影厂作品库与机构沿革入口；具体年份以影片片头与资料馆目录为准。 2026-12-18 访问。
 
 <!-- SOURCES_END -->
-

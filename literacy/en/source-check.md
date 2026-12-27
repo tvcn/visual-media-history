@@ -5,7 +5,7 @@ type: literacy
 lang: en
 route_role: core
 translation_key: context.literacy.source-check
-translation_status: reviewed
+translation_status: ai_edited
 translation_reviewed: 2026-11-28
 title: 'Source Check: Who Posted It First?'
 summary: >-
@@ -50,10 +50,9 @@ content_type: media-literacy
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-source-check-deep-check">
   <img src="/images/diagrams/en/context-source-check-check-en.svg" width="1280" height="720" alt="Source Check: Who Posted It First? three-step field check diagram">
-  <figcaption>Compare these three checks before starting: Freeze the claim; Preserve the discovery. If any item is off, redo it before moving on.</figcaption>
 </figure>
 
-## Task and answer
+## Start with the answer
 
 The task is not to label an entire video true or false. It is to establish how far each specific claim can be proved. Record the claim first, then assess material provenance, the event itself and publishing context separately. An original file can establish that a file exists and how it moved; it does not automatically prove the caption. Two independent sources help, but if both cite one item, there is still only one evidence chain.
 
@@ -125,7 +124,7 @@ This order prevents popularity from becoming evidence and keeps a complete story
 
 This is a fictional teaching case. It does not describe a real person, institution or event.
 
-Conditions: a 47-second video claims that the Qinghe Community Activity Center opened at 10:00 on 20 November 2026. The image shows the main entrance, a street number and an event sign.
+Set-up: a 47-second video claims that the Qinghe Community Activity Center opened at 10:00 on 20 November 2026. The image shows the main entrance, a street number and an event sign.
 
 | Step | Check | Result |
 |---|---|---|
@@ -136,7 +135,7 @@ Conditions: a 47-second video claims that the Qinghe Community Activity Center o
 | 5 | Check visual details | Entrance sign, street number and sign date and time agree with the records, with no critical conflict |
 | 6 | Limit the conclusion | Confirm the opening event and place; do not infer identities or accurate attendance figures |
 
-Recompute: a clip of 47 seconds gives 10:00 and 10:07 as two time points, the original file is 1920×1080, and an authority calendar supplies 1 source independent of the uploader.
+Check the figures: a clip of 47 seconds gives 10:00 and 10:07 as two time points, the original file is 1920×1080, and an authority calendar supplies 1 source independent of the uploader.
 
 Final decision: use the video with the original file, center account and municipal calendar. Narration says the event occurred at that place and time, without adding unverified attendance or personal judgments. If the calendar later proves to be copied from the uploader's draft, reassess the second source's independence.
 
@@ -144,7 +143,7 @@ Final decision: use the video with the original file, center account and municip
 
 This fictional counterexample belongs to the same teaching scenario.
 
-Conditions: an 18-second flood video is widely shared with a caption claiming severe flooding on Qinghe Road today. The earliest visible link is deleted and the road sign is partly cropped out.
+Set-up: an 18-second flood video is widely shared with a caption claiming severe flooding on Qinghe Road today. The earliest visible link is deleted and the road sign is partly cropped out.
 
 | Step | Check | Result |
 |---|---|---|
@@ -179,7 +178,7 @@ Put disclosure before the audience forms a judgment and name the missing link. D
 6. Contact the uploader: ask through a public channel for the original file, recording time, place, editing process and permission. Do not publish private contact details or treat silence as guilt.
 7. Set a stopping point: log time spent, terms and results. If progress stops, narrow the claim, disclose or reject rather than inventing another connection.
 
-## Decision table
+## When to choose which
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
@@ -224,25 +223,17 @@ Download and duplicate the [source-check record template](../../../assets/templa
 
 This page covers provenance and specific factual checks for public material. It does not replace legal, safety, privacy or professional investigation. Two independent sources are not a mathematical guarantee, and one verifiable original file does not automatically prove its narration. Platform times, account states, search results and web archives change. Both examples are fictional teaching material, not real cases. Acceptance depends on a reviewable record, editorial standards and the actual publishing context.
 
-
-
 <figure class="article-photo" data-media-id="photo-context-old-style-161867745" data-image-nature="licensed-photo">
 <picture><source type="image/webp" srcset="/assets/media/derived/photo-context-old-style-161867745-400.webp 640w, /assets/media/derived/photo-context-old-style-161867745-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-old-style-161867745-800.webp" alt="Licensed stock context photo related to Source Check: Who Posted It First? (not a test of this page)" width="1280" height="847" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Source Check: Who Posted It First?. <span class="media-credit">Photo: Fangel · CC BY 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
-
 <!-- SOURCES_START -->
-Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/statistics-video/) sideways.
-
 ## References and further reading
 
 - [UNESCO: Evaluation of Academic and Scientific Information](https://www.unesco.org/mil4teachers/en/module3/unit3) — Accessed 2026-11-28. Supports assessing originality, reliability, relevance, author, publisher, date and cross-checking; it is not a platform rule.
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Supports accuracy and careful verification principles. The check sheet and disclosure wording here are TVCN workflow, not quotations from BBC guidance. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-28. Supports accuracy, independence and freedom from bias; it does not prove any specific item. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
-- [Google Search Help: Search with an image](https://support.google.com/websearch/answer/1325808?hl=en) — Accessed 2026-11-28. Supports image upload, drag-and-drop and image-URL reverse search. Results still require human checking.
-
-Source boundary: no unrelated statute or paper is used as a substitute for evidence. External references support evaluation and search methods only, not the fictional cases. Every project still needs its own original links, files, search logs and review record.
+- [Google Search Help: Search with an image](https://support.google.com/websearch/answer/1325808?hl=en) — Accessed 2026-11-28. Supports image upload, drag-and-drop and image-URL reverse search. Results still require human checking. Source boundary: no unrelated statute or paper is used as a substitute for evidence. External references support evaluation and search methods only, not the fictional cases. Every project still needs its own original links, files, search logs and review record.
 
 <!-- SOURCES_END -->
-
