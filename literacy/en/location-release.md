@@ -45,8 +45,7 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-location-release-check-en.svg" width="1280" height="720" alt="Location Release: What the Paper Says three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical rule
 <p><strong>A location release states hours, areas, disruption, damage, and footage rights.</strong></p>
 
 ## Steps to run

@@ -45,8 +45,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The compliance answer
 <p><strong>The most common film contract dispute is not payment; it is scope. Unclear deliverables, revisions, rights, acceptance, and termination become unpaid overtime.</strong></p>
 
 ## Steps to run

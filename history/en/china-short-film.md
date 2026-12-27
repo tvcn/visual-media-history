@@ -107,7 +107,7 @@ Three lessons for short-film makers today:
 
 ## Common failures and mistakes to avoid
 
-The failures below cover the most common ways Chinese Short Film goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Chinese Short Film goes wrong; the “Chinese Short Film: From Film-School Exercises to Festivals and Viral Web Hits” failure table ties every symptom to a cause and a check.
 
 - **Treating micro-drama as a festival short.** They use different channels and standards; state the line first, then choose the metric.
 - **Quoting a 2010 platform view count as current reach.** Name platform, date and definition; do not present an old report figure as today's cumulative total.

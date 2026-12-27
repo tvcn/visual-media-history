@@ -42,13 +42,12 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-context-font-license-video-check-en.svg" width="1280" height="720" alt="Commercial font licensing: the cost of the wrong title font three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical rule
 <p><strong>Font licences turn on four terms: who may use it, which platforms, for how long and whether it is embedded in video or project files; personal free versions do not cover commercial use.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Commercial font licensing: the cost of the wrong title font”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: one 60-second commercial film, two fonts, three platforms. Recalc: 2 fon
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Commercial font licensing: the cost of the wrong title font" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Commercial font licensing: the cost of the wrong title font” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

@@ -19,7 +19,7 @@ stage: context
 format: law
 diagram: /images/diagrams/en/cr-context-trademark-background-en.svg
 diagram_alt: "Four-step check diagram for Trademarks in frame: three treatments that stay lawful and honest"
-diagram_caption: 'Read this Trademarks in frame: three treatments that stay lawful and honest diagram from start to finish: List marks: watch the cut and list every visible brand, logo and packaging with duration and whether it is in focus; after that, Treat by category: avoid unrelated brands by reframing, keep story-required marks in original proportions.'
+diagram_caption: 'One-page diagram: Trademarks in frame: three treatments that stay lawful and honest — List marks: watch the cut and list every visible brand, logo and packaging with duration and whether it is in focus; after that, Treat by category: avoid unrelated brands by reframing, keep story-required marks in original proportions.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: media-literacy
 
 <figure data-media-id="context-trademark-background-core">
  <img src="/images/diagrams/en/cr-context-trademark-background-en.svg" width="1280" height="720" alt="Four-step check diagram for Trademarks in frame: three treatments that stay lawful and honest">
- <figcaption>Read this Trademarks in frame: three treatments that stay lawful and honest diagram from start to finish: List marks: watch the cut and list every visible brand, logo and packaging with duration and whether it is in focus; after that, Treat by category: avoid unrelated brands by reframing, keep story-required marks in original proportions.</figcaption>
+ <figcaption>One-page diagram: Trademarks in frame: three treatments that stay lawful and honest — List marks: watch the cut and list every visible brand, logo and packaging with duration and whether it is in focus; after that, Treat by category: avoid unrelated brands by reframing, keep story-required marks in original proportions.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-context-trademark-background-deep-check">
  <img src="/images/diagrams/en/context-context-trademark-background-check-en.svg" width="1280" height="720" alt="Trademarks in frame: three treatments that stay lawful and h three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical rule
 <p><strong>Three treatments: move the camera away from unrelated brands, keep necessary marks intact without distortion and blur or license them when an ad could imply endorsement.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Trademarks in frame: three treatments that stay lawful and honest”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 60-second cut with five brand marks, two unrelated background marks, two
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Trademarks in frame: three treatments that stay lawful and honest" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Trademarks in frame: three treatments that stay lawful and honest” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

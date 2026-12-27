@@ -46,8 +46,7 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-muybridge-check-en.svg" width="1280" height="720" alt="Muybridge: The Second a Horse Ran three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Why it mattered
 <p><strong>Muybridge lined up cameras to split a horse's gait and showed a moment the eye could not catch.</strong></p>
 
 ## Steps to run

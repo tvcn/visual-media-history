@@ -16,7 +16,7 @@ canonical_path: /en/article/deep-platform-history/
 status: published
 diagram: /images/diagrams/en/deep-platform-history.svg
 diagram_alt: 'Check the entry shift across channel, site and feed. When the entry changes, the opening, duration and ending must be rewritten.'
-diagram_caption: 'Read this Platform History: From Channels to Feeds diagram from start to finish: List the platform stages: channel, site, feed, and write one sentence for how the viewer finds the film in each; after that, Compare openings for the same subject: channel can be slow, site needs information, feed needs a person or conflict; do not use one opening everywhere.'
+diagram_caption: 'Visual walkthrough of Platform History: From Channels to Feeds: List the platform stages: channel, site, feed, and write one sentence for how the viewer finds the film in each; after that, Compare openings for the same subject: channel can be slow, site needs information, feed needs a person or conflict; do not use one opening everywhere.'
 difficulty: intermediate
 stage: deep-guide
 format: handbook
@@ -40,7 +40,7 @@ content_type: historical-analysis
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-platform-history-core">
  <img src="/images/diagrams/en/deep-platform-history.svg" alt="Check the entry shift across channel, site and feed. When the entry changes, the opening, duration and ending must be rewritten.">
- <figcaption>Read this Platform History: From Channels to Feeds diagram from start to finish: List the platform stages: channel, site, feed, and write one sentence for how the viewer finds the film in each; after that, Compare openings for the same subject: channel can be slow, site needs information, feed needs a person or conflict; do not use one opening everywhere.</figcaption>
+ <figcaption>Visual walkthrough of Platform History: From Channels to Feeds: List the platform stages: channel, site, feed, and write one sentence for how the viewer finds the film in each; after that, Compare openings for the same subject: channel can be slow, site needs information, feed needs a person or conflict; do not use one opening everywhere.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deep-media-literacy-core">
@@ -49,8 +49,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Why it mattered
 <p><strong>Platforms are not neutral containers. From channels to feeds, the entry, attention and duration changed, and so did the grammar of images.</strong></p>
 
 ## On location

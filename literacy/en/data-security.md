@@ -47,8 +47,7 @@ content_type: media-literacy
   <img src="/images/diagrams/en/context-data-security-check-en.svg" width="1280" height="720" alt="Data Security: Client Privacy and Leaks three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rights answer
 <p><strong>Data security covers drives, cloud, chat, and forwarding; client privacy is not only the final cut.</strong></p>
 
 ## Steps to run

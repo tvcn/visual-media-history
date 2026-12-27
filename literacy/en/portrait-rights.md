@@ -45,8 +45,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The compliance answer
 <p><strong>Consent to be filmed is not consent to be used commercially. Likeness, property, guardian consent for minors, and AI face/voice synthesis are four different clearances; a "consent to shoot" note will not save a paid ad.</strong></p>
 
 ## Steps to run

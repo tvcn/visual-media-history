@@ -72,7 +72,7 @@ One actor’s body and face capture may use 40–60 reflective markers or a head
 
 ## Evidence boundary
 
-This is a historical synthesis based on the public sources listed at the end; verify dates, box-office figures, awards, attributions and definitions against those primary sources before quoting them as definitive.
+This overview of Motion capture and digital performers: when technique became acting method synthesises the public sources listed below; confirm specific years, people, figures and definitions there before citing them as definitive.
 
 <!-- SOURCES_START -->
 ## References and further reading

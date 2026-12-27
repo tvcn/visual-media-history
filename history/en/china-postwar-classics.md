@@ -43,8 +43,7 @@ After Japan’s surrender in 1945, Shanghai filmmakers returned from Chongqing a
   <figcaption>Timeline: 1946 United Lianhua → 1947 *Eight Thousand Li of Cloud and Moon*, *The Spring River Flows East* → 1948 *Spring in a Small Town*, *Sing-Song Girl Red Peony* → 1949 *The Winter of Three Hairs*.</figcaption>
 </figure>
 
-## Start with the answer
-
+## What changed, in short
 The postwar breakthrough was less about technical upgrade than about the maturity of **realist storytelling**. *Eight Thousand Li of Cloud and Moon* (1947) and *The Spring River Flows East* (1947) turned the wartime travels of theatre troupes and one family’s disintegration into social portraits; *Myriads of Lights* (1948) followed a white-collar household under inflation; *Spring in a Small Town* (1948) folded national upheaval into a few people’s inner lives in a small town.
 
 On the industry side, the Kunlun Film Company and Wenhua Film Company represented two paths. Kunlun gathered progressive filmmakers such as Shi Dongshan, Cai Chusheng, Zheng Junli and Yang Hansheng and became known for social critique and realism. Wenhua leaned toward urban literary films and psychological nuance. Their coexistence gave postwar cinema both large social narratives and inward-looking works.

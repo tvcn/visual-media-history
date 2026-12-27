@@ -40,8 +40,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to animate in this pass
 <p><strong>the core change across the three eras is layering moving from physical sheets to scanned layers to vector layers; the checkpoints remain layer naming, first-last frame and delivery spec.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: one 3-layer character shot, 2.5 seconds, 24fps. Recalc: 2.5 seconds x 24
 
 ## Failure and fix
 
-The failures below cover the most common ways From cel to digital paint goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways From cel to digital paint goes wrong; every “From cel to digital paint: 3 shifts in animation production” symptom below comes with a cause and a proof check.
 - Symptom: Era dates are wrong; Cause: Digital paint listed as the 1970s; Fix: Correct to the 1990s and check the milestone table.
 - Symptom: Layer count is off; Cause: Background layer was omitted; Fix: Add the background and recount.
 - Symptom: Delivery spec lacks frame rate; Cause: Only resolution was listed; Fix: Add 24fps before handoff.
@@ -79,6 +78,6 @@ The failures below cover the most common ways From cel to digital paint goes wro
 <a href="../history-stop-motion-evolution/">Stop-motion evolution: from frame-by-frame posing to digital compositing</a> · <a href="../literacy-animation-claim/">Spotting exaggeration in animation demos: 3 questions for visual claims</a>
 
 <!-- SOURCES_START -->
-Experience note: "From cel to digital paint: 3 shifts in animation production" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “From cel to digital paint: 3 shifts in animation production” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

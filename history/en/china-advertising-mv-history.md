@@ -72,7 +72,7 @@ A 30-second TV ad in the 1980s–90s might repeat more than 10 times a week, wit
 
 ## Evidence boundary
 
-This is a historical synthesis based on the public sources listed at the end; verify dates, box-office figures, awards, attributions and definitions against those primary sources before quoting them as definitive.
+Treat this page as a guide to the history of Chinese advertising and MV: from TV jingles to brand films, not a primary archive: every date, award and attribution should be confirmed on the linked source pages.
 
 <!-- SOURCES_START -->
 ## References and further reading

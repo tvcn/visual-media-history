@@ -43,8 +43,7 @@ After full-scale war broke out in 1937, Shanghai’s concentrated studio system 
   <figcaption>Timeline: 1937 westward move → 1938 Wuhan/Chongqing and Yan’an → 1938 Hong Kong → 1941 multiple centres.</figcaption>
 </figure>
 
-## Start with the answer
-
+## What changed, in short
 The war did not reduce Chinese cinema to propaganda. It split production into three simultaneous sites: state studios in the wartime capital region, the film group in the Yan’an base area, and a network of commercial and progressive filmmakers in Hong Kong and “island” Shanghai. Their equipment, audiences and distribution channels differed sharply, yet all three pushed documentary, newsreel and resistance narrative films to the front.
 
 Technical standards changed as well: 35mm stock and processing capacity were scarce, a single cameraman often doubled as director and editor, and travelling projection teams carried films to factories, villages and the front. Reading this period only as a history of slogans hides how filmmakers kept production going under extreme material limits.

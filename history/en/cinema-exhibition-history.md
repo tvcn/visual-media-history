@@ -72,7 +72,7 @@ A 20-metre IMAX screen with about 400 seats holds 400 people; at 60 yuan a ticke
 
 ## Evidence boundary
 
-This is a historical synthesis based on the public sources listed at the end; verify dates, box-office figures, awards, attributions and definitions against those primary sources before quoting them as definitive.
+This overview of Cinema exhibition history: why audiences still go out to the movies synthesises the public sources listed below; confirm specific years, people, figures and definitions there before citing them as definitive.
 
 <!-- SOURCES_START -->
 ## References and further reading

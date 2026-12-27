@@ -17,7 +17,7 @@ canonical_path: /en/article/sponsorship-disclosure/
 status: published
 diagram: /images/diagrams/en/sponsorship-disclosure.svg
 diagram_alt: 'Work map for Sponsorship Disclosure: Make the Ad Visible: old problem, steps and acceptance.'
-diagram_caption: 'Read this Sponsorship Disclosure: Make the Ad Visible diagram from start to finish: Say ''this video is sponsored by X'' in the first three seconds or the first line of voice-over; after that, Add an on-screen label and repeat it in the first line of the description.'
+diagram_caption: 'Sponsorship Disclosure: Make the Ad Visible, shown as a working diagram: Say ''this video is sponsored by X'' in the first three seconds or the first line of voice-over; after that, Add an on-screen label and repeat it in the first line of the description.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -47,8 +47,7 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-sponsorship-disclosure-check-en.svg" width="1280" height="720" alt="Sponsorship Disclosure: Make the Ad Visible three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>Disclose sponsorship before the recommendation, not in the last line of the description.</strong></p>
 
 ## Steps to run

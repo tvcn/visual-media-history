@@ -49,8 +49,7 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-camera-obscura-check-en.svg" width="1280" height="720" alt="Camera Obscura: The Image Learned to Stand Upside Down three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Why it mattered
 <p><strong>The camera obscura already knew light could form an image; what changed was turning sight into reproducible evidence.</strong></p>
 
 ## Steps to run

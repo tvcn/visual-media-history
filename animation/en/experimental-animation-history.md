@@ -72,7 +72,7 @@ A 2-minute sand animation at 12 fps needs about 1,440 frames; the same motion at
 
 ## Evidence boundary
 
-This is a historical synthesis based on the public sources listed at the end; verify dates, box-office figures, awards, attributions and definitions against those primary sources before quoting them as definitive.
+This overview of Experimental animation history: materials, abstraction and craft synthesises the public sources listed below; confirm specific years, people, figures and definitions there before citing them as definitive.
 
 <!-- SOURCES_START -->
 ## References and further reading

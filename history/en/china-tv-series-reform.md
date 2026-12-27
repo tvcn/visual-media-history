@@ -43,8 +43,7 @@ Between the 1980s and 1990s Chinese TV drama changed from a self-produced, self-
   <figcaption>Timeline: 1981 *Enemy Agent No. 18* → 1990 *Yearning* → 1992 cash purchases and embedded ads → 1993 *A Beijinger in New York* → 1997 regulations → 1999 separation of production and broadcasting.</figcaption>
 </figure>
 
-## Start with the answer
-
+## The historical answer
 TV drama did not become a national medium simply because television sets spread. Three changes happened together: **length** expanded from single plays to dozens of episodes; **financing** moved from fiscal grants to advertising, sponsorship and bank loans; and **trading** moved from barter between stations to cash purchases and national programme markets.
 
 In 1990 *Yearning* ran for 50 episodes and made family ethics a national conversation. In 1992 CCTV bought the broadcast rights to *Love You No Discussion* for 3.5 million yuan against a reported cost of 1.5 million. In 1993 *A Beijinger in New York* was shot abroad with corporate sponsorship and a US$1.5 million bank loan. Together these cases mark TV drama’s entry into market production.

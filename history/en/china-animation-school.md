@@ -42,8 +42,7 @@ source_kind: sourced
   <figcaption>Three shifts from 1957 to 1979: an independent studio, new craft processes, then feature-length widescreen capacity. Original TVCN diagram based on the sources below.</figcaption>
 </figure>
 
-## Start with the answer
-
+## The short history
 The school emerged when three conditions met at once: a dedicated animation studio, parallel experiments across multiple film crafts, and a working method for translating Chinese visual arts into frame-by-frame production. Shanghai Animation Film Studio became independent in 1957, giving animation, puppet, paper-cut and ink-wash teams shared camera, recording, processing and distribution facilities. In 1961, <em>Where Is Mama</em> turned ink-wash painting into a layered shooting process. In 1979, <em>Nezha Conquers the Dragon King</em> showed that the aesthetic could carry a colour widescreen feature.
 
 The limits matter too. Reducing the school to ink-wash animation misses puppet, paper-cut and feature production; treating later recollections as production records turns workflow history into legend. Check dates, studio credits, production roles and surviving prints against more than one source.

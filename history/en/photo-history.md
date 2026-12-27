@@ -50,8 +50,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The historical answer
 <p><strong>In 1839 you sat still for dozens of seconds. In 1888 Kodak handed the camera to ordinary people. In 1975 a sensor turned light into a file. In 2007 the phone made photographing the default.</strong></p>
 
 ## Steps to run

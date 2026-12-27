@@ -40,8 +40,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The compliance answer
 <p><strong>three clues of synthetic speech are overly even pauses, missing breath and emotion mismatched to meaning; even all three do not prove it, so one independent verification is required before concluding.</strong></p>
 
 ## Scope and limits
@@ -82,6 +81,6 @@ Set-up: 30-second clip, 3 clues, 1 verification. Recalc: 30 seconds / 5 seconds 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Recognizing synthetic voice: 3 clues and 1 verification step" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Recognizing synthetic voice: 3 clues and 1 verification step” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

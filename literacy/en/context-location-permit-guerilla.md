@@ -42,13 +42,12 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-context-location-permit-guerilla-check-en.svg" width="1280" height="720" alt="Street shooting and location permits: three site types and t three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The defensible answer
 <p><strong>There are three levels: open public streets avoid identifiable faces and logos, malls and hotels need a location release, private homes need written owner consent, and road closures or drones need authority permits.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Street shooting and location permits: three site types and their written consent level”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: three locations for two hours each in one day. Recalc: total shooting 3 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Street shooting and location permits: three site types and their written consent level" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Street shooting and location permits: three site types and their written consent level” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

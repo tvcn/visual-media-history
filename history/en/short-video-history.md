@@ -72,7 +72,7 @@ If a 30-second vertical video loses 40% of viewers in the first 2 seconds, compl
 
 ## Evidence boundary
 
-This is a historical synthesis based on the public sources listed at the end; verify dates, box-office figures, awards, attributions and definitions against those primary sources before quoting them as definitive.
+This historical synthesis on “Short-video platform history: how vertical video became mainstream” draws on the public sources listed below. Check dates, figures, awards and attributions against those primary pages before quoting them as settled fact.
 
 <!-- SOURCES_START -->
 ## References and further reading

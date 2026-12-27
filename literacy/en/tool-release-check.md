@@ -40,8 +40,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>12 items fall into four groups: people (likeness, monitor, minors, extras), places (location, visible shops), sound (music, effects, recording consent) and assets (fonts, images/video, AI disclosure); any item without evidence stays in draft.</strong></p>
 
 ## Scope and limits
@@ -78,6 +77,6 @@ Set-up: one 120-second video, 12 checks, 10-minute limit. Recalc: 12 items / 4 g
 <a href="../history-newsreel/">News short-form evolution: from cinema newsreels to vertical briefs</a> · <a href="../history-subtitle-culture/">Subtitle technology evolution: from cinema titles to automatic captions</a>
 
 <!-- SOURCES_START -->
-Experience note: "Pre-release copyright and rights self-check: 12 items to clear" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Pre-release copyright and rights self-check: 12 items to clear” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

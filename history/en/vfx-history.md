@@ -17,7 +17,7 @@ canonical_path: /en/article/vfx-history/
 status: published
 diagram: /images/diagrams/en/vfx-history.svg
 diagram_alt: 'Work map for VFX History: From Glass Paintings to CG: old problem, steps and acceptance.'
-diagram_caption: 'Read this VFX History: From Glass Paintings to CG diagram from start to finish: Build a timeline across glass painting, miniatures, optical compositing, CG; after that, Inspect Star Wars optical printer traces, such as matte lines.'
+diagram_caption: 'VFX History: From Glass Paintings to CG, shown as a working diagram: Build a timeline across glass painting, miniatures, optical compositing, CG; after that, Inspect Star Wars optical printer traces, such as matte lines.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -46,8 +46,7 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-vfx-history-check-en.svg" width="1280" height="720" alt="VFX History: From Glass Paintings to CG three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The historical answer
 <p><strong>VFX moved from glass paintings and miniatures to CG; tools changed, the problem stayed: make the fake believable.</strong></p>
 
 ## Steps to run

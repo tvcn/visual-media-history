@@ -17,7 +17,7 @@ canonical_path: /en/article/insurance-equipment/
 status: published
 diagram: /images/diagrams/en/insurance-equipment.svg
 diagram_alt: Equipment insurance review moves from an inventory through policy fields, exclusions and value checks, then into claim records and professional confirmation.
-diagram_caption: 'Read this Equipment and Production Insurance: Check the Policy, Do Not Guess Payout diagram from start to finish: **Collect the complete policy pack:** retain the schedule, item list, main wording, additional covers, endorsements, special conditions; after that, **Check entity and period:** place applicant, insured, equipment owner and actual user side by side.'
+diagram_caption: 'Diagram at a glance — Equipment and Production Insurance: Check the Policy, Do Not Guess Payout: **Collect the complete policy pack:** retain the schedule, item list, main wording, additional covers, endorsements, special conditions; after that, **Check entity and period:** place applicant, insured, equipment owner and actual user side by side.'
 difficulty: intermediate
 stage: handbook
 format: law
@@ -41,15 +41,14 @@ content_type: media-literacy
 
 <figure class="article-diagram" data-media-id="insurance-equipment-core">
  <img src="/images/diagrams/en/insurance-equipment.svg" width="1280" height="720" alt="Equipment insurance review moves from an inventory through policy fields, exclusions and value checks, then into claim records and professional confirmation.">
- <figcaption>Read this Equipment and Production Insurance: Check the Policy, Do Not Guess Payout diagram from start to finish: **Collect the complete policy pack:** retain the schedule, item list, main wording, additional covers, endorsements, special conditions; after that, **Check entity and period:** place applicant, insured, equipment owner and actual user side by side.</figcaption>
+ <figcaption>Diagram at a glance — Equipment and Production Insurance: Check the Policy, Do Not Guess Payout: **Collect the complete policy pack:** retain the schedule, item list, main wording, additional covers, endorsements, special conditions; after that, **Check entity and period:** place applicant, insured, equipment owner and actual user side by side.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-insurance-equipment-deep-check">
  <img src="/images/diagrams/en/context-insurance-equipment-check-en.svg" width="1280" height="720" alt="Equipment and Production Insurance: Check the Policy, Do Not three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rights answer
 The task is not to recommend a universal policy. It is to answer four questions from existing material: **who is insured, which equipment is listed, what is excluded and what must be proved after a loss**. Use the issued policy, endorsements, special conditions and schedule as the authority. Reconcile serial numbers, value evidence, territory, use, deductibles, exclusions and claim records item by item. Mark missing or conflicting wording for written confirmation by the broker or insurer. This page gives no legal or insurance advice and promises no payment for reporting, repair or any amount.
 
 ## When to use it

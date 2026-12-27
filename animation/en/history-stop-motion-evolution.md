@@ -40,8 +40,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What the rig needs
 <p><strong>all three stages depend on three things, locking the camera, checking displacement frame by frame and converting delivery frame rate to captured frames; digital compositing mainly makes lighting and comp checks easier.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 3-second shot, 12fps capture, 24fps delivery, one exposure per pose. Rec
 
 ## Failure and fix
 
-The failures below are the ones that most often break Stop-motion evolution; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break Stop-motion evolution; each failure below ties “Stop-motion evolution: from frame-by-frame posing to digital compositing” to a named cause and a concrete check.
 - Symptom: Picture flickers; Cause: Lights and camera run on different power cycles; Fix: Share one supply, lock color temperature and reshoot.
 - Symptom: Clay shows fingerprints; Cause: Pose adjusted by pressing directly; Fix: Pose with tools and reshoot the frame.
 - Symptom: One frame is missing; Cause: Frame 18 was skipped; Fix: Shoot the missing pose and confirm 36 frames.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break Stop-motion evolution; eac
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Stop-motion evolution: from frame-by-frame posing to digital compositing" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Stop-motion evolution: from frame-by-frame posing to digital compositing” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

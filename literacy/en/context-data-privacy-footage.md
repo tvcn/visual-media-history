@@ -42,13 +42,12 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-context-data-privacy-footage-check-en.svg" width="1280" height="720" alt="Personal data in footage: masking plates, door numbers and s three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rights answer
 <p><strong>Four kinds of personal data are masked by default in public cuts: plates, door numbers, screens and uninvolved bystander faces; anything without clear consent is cropped or blurred.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Personal data in footage: masking plates, door numbers and screens”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 12 personal-data spots averaging 1.5 seconds in ten minutes. Recalc: 12 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Personal data in footage: masking plates, door numbers and screens" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Personal data in footage: masking plates, door numbers and screens” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

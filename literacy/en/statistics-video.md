@@ -46,8 +46,7 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-statistics-video-check-en.svg" width="1280" height="720" alt="Statistics Video: Did the Chart Lie? three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The defensible answer
 <p><strong>Check where the axis starts, what the total is, and whether the same group is compared.</strong></p>
 
 ## Steps to run

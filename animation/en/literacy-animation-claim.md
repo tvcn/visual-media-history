@@ -40,8 +40,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Animation pass: what to watch
 <p><strong>ask image source first, time span second, failure examples third; if any of the three lacks evidence, treat the demo as style reference only, not a reproducible claim.</strong></p>
 
 ## Scope and limits
@@ -82,6 +81,6 @@ Set-up: a 30-second demo claims 3-second generation and first-pass success. Reca
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Spotting exaggeration in animation demos: 3 questions for visual claims" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Spotting exaggeration in animation demos: 3 questions for visual claims” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

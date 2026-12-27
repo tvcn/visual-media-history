@@ -43,8 +43,7 @@ Around 1990 Chinese documentary underwent a visible shift in language: voice-ove
   <figcaption>Timeline: 1990 *Bumming in Beijing* → 1993 *Documentary Editing Room* and *Life Space* → 1993 *My 1966* → 1995 *Home Everywhere* → 1999 *Jianghu*.</figcaption>
 </figure>
 
-## Start with the answer
-
+## The historical answer
 The movement’s starting point is usually traced to Wu Wenguang’s *Bumming in Beijing* (1990). It follows five artists without Beijing residence permits or work units — Zhang Ci, Zhang Dali, Gao Bo, Zhang Xiaping and Mou Sen — using interviews and long takes to show their lives and aspirations. In 1993 Shanghai Television’s *Documentary Editing Room* and CCTV’s *Life Space* (a sub-programme of *Oriental Horizon*) launched, giving documentary a regular slot for the first time; “telling ordinary people’s own stories” became a public slogan.
 
 Independent filmmakers kept working in parallel: Wu Wenguang completed *Home Everywhere* (1995) and *Jianghu* (1999); Duan Jinchuan, Zhang Yuan and Jiang Yue made *The Square*, *Barkhor Street No. 16* and *The Other Shore* in the mid-to-late 1990s. TV slots and independent authors together form the full field of 1990s Chinese documentary.

@@ -48,8 +48,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The historical answer
 <p><strong>Archives are not neutral material. Restoration, alteration and credit all rewrite history; keep the original, the scope and the permission record.</strong></p>
 
 ## On location

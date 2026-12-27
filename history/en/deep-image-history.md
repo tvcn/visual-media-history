@@ -49,8 +49,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The short history
 <p><strong>set the input with "the 1839 condition fits on one line and can be retold", check the action with "only one variable changes and the other page still reproduces", and judge hand-off with "a failure is recorded as condition, action and result, not a feeling". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
 <p>join the three nodes of image history into a loop that can be retold and traced to conditions.</p>
 

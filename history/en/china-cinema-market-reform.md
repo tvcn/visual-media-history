@@ -42,8 +42,7 @@ source_kind: sourced
   <figcaption>Four institutional chains: distribution rights (1993) → revenue-sharing imports (1994) → production access (1997) → cinema-chain reorganisation (2001–2002). Original TVCN diagram.</figcaption>
 </figure>
 
-## Start with the answer
-
+## The short history
 The reform had to answer three questions: who may distribute, who may produce, and how cinemas are programmed as a network. In January 1993, the Ministry of Radio, Film and Television issued the “No. 3 document” ending China Film Corporation’s unified purchase-and-sale of domestic features, letting studios negotiate directly with regional distributors and gradually liberalising ticket prices. In 1994, studios gained the right to distribute directly in 21 provinces and cities; in October, the state approved ten imported revenue-sharing films per year to bring audiences back. In 1997, the single-film licence allowed organisations outside the state studios to apply to produce films. In December 2001, implementation rules for cinema-chain reform were issued, and on 1 June 2002 the first 30 chains were established, replacing multi-tier wholesale with direct supply to chains.
 
 The results and costs arrived together: distribution and exhibition were revived, while domestic production fell sharply in the short term and imported films dominated the top of the box office for years. A simple “opening triumphed” or “culture surrendered” story misses the institutional sequence.

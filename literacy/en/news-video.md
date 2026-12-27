@@ -46,8 +46,7 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-news-video-check-en.svg" width="1280" height="720" alt="News Video: Scene, Secondhand Source, Verification three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The defensible answer
 <p><strong>Separate scene, secondhand source, and verification; an unverified scene is just footage.</strong></p>
 
 ## Steps to run

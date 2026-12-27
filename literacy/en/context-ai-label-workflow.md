@@ -42,13 +42,12 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-context-ai-label-workflow-check-en.svg" width="1280" height="720" alt="AI-generated shots in ads: a three-check label and rights tr three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>Before an AI shot enters an ad, pass three checks: mark it AI-generated on screen, confirm model and style rights, fill platform AI label fields, and retain prompts and human edit logs.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “AI-generated shots in ads: a three-check label and rights trail”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 30-second ad with six seconds of AI shot and a two-second label. Recalc:
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "AI-generated shots in ads: a three-check label and rights trail" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “AI-generated shots in ads: a three-check label and rights trail” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

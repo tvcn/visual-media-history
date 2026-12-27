@@ -40,8 +40,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical rule
 <p><strong>split 7 days as 2/2/2/1 for story verification, location and likeness releases, music and asset rights, and pre-release review; each gate delivers one file and a missing file blocks release.</strong></p>
 
 ## Scope and limits
@@ -82,6 +81,6 @@ Set-up: 3-minute video, 7 days, 4 gates, one file each. Recalc: 3 minutes = 180 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "7-day compliance path for a campus media project" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “7-day compliance path for a campus media project” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

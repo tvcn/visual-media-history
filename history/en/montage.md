@@ -50,8 +50,7 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-montage-check-en.svg" width="1280" height="720" alt="Montage: Shots Learned to Mean three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The historical answer
 <p><strong>Montage cut unrelated shots together and let the audience build the cause.</strong></p>
 
 ## Steps to run

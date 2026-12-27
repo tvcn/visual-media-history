@@ -46,8 +46,7 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-video-tape-check-en.svg" width="1280" height="720" alt="Video Tape: Television Could Replay three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Why it mattered
 <p><strong>Video tape freed television from live-only and made recording, editing, and replay possible.</strong></p>
 
 ## Steps to run

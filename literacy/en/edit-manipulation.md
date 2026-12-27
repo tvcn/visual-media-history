@@ -46,8 +46,7 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-edit-manipulation-check-en.svg" width="1280" height="720" alt="Edit Manipulation: Which Sentence Was Cut? three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rights answer
 <p><strong>Editing manipulation often removes one sentence; cut the premise and the conclusion changes.</strong></p>
 
 ## Steps to run

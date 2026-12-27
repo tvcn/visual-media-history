@@ -45,8 +45,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The compliance answer
 <p><strong>"I bought the song" does not mean "I can use it commercially." Film projects must separate sync (recording into the film), performance (public playback), mechanical (copying audio), and master rights.</strong></p>
 
 ## Steps to run

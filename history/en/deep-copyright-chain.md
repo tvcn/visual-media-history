@@ -50,8 +50,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The core shift
 <p><strong>set the input with "deliverables have count, duration, ratio and language", check the action with "revision rounds and overage rate are written", and judge hand-off with "acceptance standard and one approver". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
 <p>join copyright, contract scope and music licensing into a loop where every right can be traced to a clause.</p>
 

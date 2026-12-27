@@ -40,8 +40,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rights answer
 <p><strong>of CNY 100,000, allocate 35,000 to shooting, 25,000 to post, 10,000 to rights and music, 15,000 to travel and 15,000 to contingency; keep contingency at 15% or more and do not enter post with a missing rights category.</strong></p>
 
 ## Scope and limits
@@ -78,6 +77,6 @@ Set-up: CNY 100,000 total, 5 expense lines, 4 rights categories, 6 months. Recal
 <a href="../case-community-oral-history/">Case breakdown: 4 releases and archive handoff for a community oral-history short</a> · <a href="../path-media-project/">7-day compliance path for a campus media project</a>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: budget and rights ledger for a crowdfunded documentary short" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Case breakdown: budget and rights ledger for a crowdfunded documentary short” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

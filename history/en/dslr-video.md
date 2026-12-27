@@ -46,8 +46,7 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-dslr-video-check-en.svg" width="1280" height="720" alt="DSLR Video: The Cinematic Look Went Downmarket three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## Why it mattered
 <p><strong>DSLR video put big sensors and interchangeable lenses in ordinary hands; the cinematic look went downmarket.</strong></p>
 
 ## Steps to run

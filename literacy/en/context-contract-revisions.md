@@ -42,13 +42,12 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-context-contract-revisions-check-en.svg" width="1280" height="720" alt="Revision clauses: writing two rounds of edits so scope stays three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rights answer
 <p><strong>The contract states four things: two revision rounds, one consolidated feedback sheet per round, paid work from the third round, and approval by default after three working days of silence.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Revision clauses: writing two rounds of edits so scope stays clear”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: two contract revisions, one feedback sheet per round, 800 yuan from roun
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Revision clauses: writing two rounds of edits so scope stays clear" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Revision clauses: writing two rounds of edits so scope stays clear” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

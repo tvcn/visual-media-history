@@ -19,7 +19,7 @@ stage: history
 format: history
 diagram: /images/diagrams/en/cr-history-subtitle-culture-en.svg
 diagram_alt: "Four-step check diagram for Subtitle technology evolution: from cinema titles to automatic captions"
-diagram_caption: 'Read this Subtitle technology evolution: from cinema titles to automatic captions diagram from start to finish: Cinema hand-lettered era: titles burned into film, so changing one line meant remaking the section and checks were manual reads; after that, TV closed-caption era: captions became a separate data track that can toggle and correct, standardizing per-line timecodes.'
+diagram_caption: 'Visual walkthrough of Subtitle technology evolution: from cinema titles to automatic captions: Cinema hand-lettered era: titles burned into film, so changing one line meant remaking the section and checks were manual reads; after that, TV closed-caption era: captions became a separate data track that can toggle and correct, standardizing per-line timecodes.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -36,12 +36,11 @@ content_type: historical-analysis
 
 <figure data-media-id="history-subtitle-culture-core">
  <img src="/images/diagrams/en/cr-history-subtitle-culture-en.svg" width="1280" height="720" alt="Four-step check diagram for Subtitle technology evolution: from cinema titles to automatic captions">
- <figcaption>Read this Subtitle technology evolution: from cinema titles to automatic captions diagram from start to finish: Cinema hand-lettered era: titles burned into film, so changing one line meant remaking the section and checks were manual reads; after that, TV closed-caption era: captions became a separate data track that can toggle and correct, standardizing per-line timecodes.</figcaption>
+ <figcaption>Visual walkthrough of Subtitle technology evolution: from cinema titles to automatic captions: Cinema hand-lettered era: titles burned into film, so changing one line meant remaking the section and checks were manual reads; after that, TV closed-caption era: captions became a separate data track that can toggle and correct, standardizing per-line timecodes.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The core shift
 <p><strong>all three eras share one floor: every line readable, timed to speech and errors traceable; automatic captions lower first-draft cost but do not replace human proofreading or accessibility captions.</strong></p>
 
 ## Scope and limits
@@ -78,6 +77,6 @@ Set-up: 60-second clip, 4 characters per second, 24fps, 2 proofing passes. Recal
 <a href="../literacy-headline-test/">Headline and thumbnail evidence check: 3 steps to spot exaggeration</a> · <a href="../literacy-synthetic-voice/">Recognizing synthetic voice: 3 clues and 1 verification step</a>
 
 <!-- SOURCES_START -->
-Experience note: "Subtitle technology evolution: from cinema titles to automatic captions" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Subtitle technology evolution: from cinema titles to automatic captions” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

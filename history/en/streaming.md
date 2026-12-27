@@ -46,8 +46,7 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-streaming-check-en.svg" width="1280" height="720" alt="Streaming: Watching Became a List three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The core shift
 <p><strong>Streaming turned viewing from a schedule into a list, and redesigned length and openings.</strong></p>
 
 ## Steps to run

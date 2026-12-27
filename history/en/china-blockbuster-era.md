@@ -72,7 +72,7 @@ Hero (2002) grossed about 250 million yuan and led domestic releases that year b
 
 ## Evidence boundary
 
-This is a historical synthesis based on the public sources listed at the end; verify dates, box-office figures, awards, attributions and definitions against those primary sources before quoting them as definitive.
+Treat this page as a guide to the history of Chinese blockbuster era: market, release slots and industry, not a primary archive: every date, award and attribution should be confirmed on the linked source pages.
 
 <!-- SOURCES_START -->
 ## References and further reading

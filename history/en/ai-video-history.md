@@ -17,7 +17,7 @@ canonical_path: /en/article/ai-video-history/
 status: published
 diagram: /images/diagrams/en/ai-video-history.svg
 diagram_alt: Branching timeline from filters, restoration, keying and interpolation to GAN in 2014, DDPM in 2020 and generated video, with control and evidence duties for processing, compositing and generation.
-diagram_caption: 'Read this AI Video Prehistory: From Automatic Processing to Traceable Generation diagram from start to finish: Name the problem: remove a scratch, separate a subject from its background, or obtain a city establishing shot that does not exist; after that, Label each asset as photographed, scanned, licensed, generated or further modified. Record creator, version, date and traceable storage location.'
+diagram_caption: 'One-page diagram: AI Video Prehistory: From Automatic Processing to Traceable Generation — Name the problem: remove a scratch, separate a subject from its background, or obtain a city establishing shot that does not exist; after that, Label each asset as photographed, scanned, licensed, generated or further modified. Record creator, version, date and traceable storage location.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ content_type: historical-analysis
 
 <figure class="article-diagram" data-media-id="ai-video-history-core">
  <img src="/images/diagrams/en/ai-video-history.svg" width="1280" height="720" alt="Branching timeline for automatic processing, compositing and generation, showing the inputs, control points and records required by each method.">
- <figcaption>Read this AI Video Prehistory: From Automatic Processing to Traceable Generation diagram from start to finish: Name the problem: remove a scratch, separate a subject from its background, or obtain a city establishing shot that does not exist; after that, Label each asset as photographed, scanned, licensed, generated or further modified. Record creator, version, date and traceable storage location.</figcaption>
+ <figcaption>One-page diagram: AI Video Prehistory: From Automatic Processing to Traceable Generation — Name the problem: remove a scratch, separate a subject from its background, or obtain a city establishing shot that does not exist; after that, Label each asset as photographed, scanned, licensed, generated or further modified. Record creator, version, date and traceable storage location.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="deepfake-core">
@@ -48,8 +48,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Why it mattered
 The task is to draw a checkable prehistory of AI video and use it to choose a method. Filters, restoration, keying and interpolation are not all the same as modern generative AI: they change colour, clarity, boundaries or temporal sampling. GAN in 2014 and DDPM in 2020 are important generative-model nodes, but AI image-making remains a branching lineage, not an automatic upgrade from filters to text-to-video. Ask what the input is, what a human must control and what evidence can be saved before choosing processing, compositing or generation.
 
 ## When to use it

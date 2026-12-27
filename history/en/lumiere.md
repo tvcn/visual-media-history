@@ -45,8 +45,7 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-lumiere-check-en.svg" width="1280" height="720" alt="Lumière: The Train That Made People Flinch three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What changed, in short
 <p><strong>The Lumière brothers projected a train arriving, and the audience flinched at something not there.</strong></p>
 
 ## Steps to run

@@ -46,8 +46,7 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-clickbait-check-en.svg" width="1280" height="720" alt="Clickbait: What the Title Promises, What the Body Gives three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rights answer
 <p><strong>Clickbait promises a strong result and delivers a weak example; summarize title and body separately.</strong></p>
 
 ## Steps to run

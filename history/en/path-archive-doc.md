@@ -19,7 +19,7 @@ stage: context
 format: learning-path
 diagram: /images/diagrams/en/cr-path-archive-doc-en.svg
 diagram_alt: "Four-step check diagram for 10-day archive documentary learning path"
-diagram_caption: 'Read this 10-day archive documentary learning path diagram from start to finish: define one theme line and 3 time points, list changes public archive can show, deliver a topic sheet; after that, gather 8-12 archive assets, logging source, license and year for each; deliver the rights ledger.'
+diagram_caption: 'Diagram at a glance — 10-day archive documentary learning path: define one theme line and 3 time points, list changes public archive can show, deliver a topic sheet; after that, gather 8-12 archive assets, logging source, license and year for each; deliver the rights ledger.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -36,12 +36,11 @@ content_type: historical-analysis
 
 <figure data-media-id="path-archive-doc-core">
  <img src="/images/diagrams/en/cr-path-archive-doc-en.svg" width="1280" height="720" alt="Four-step check diagram for 10-day archive documentary learning path">
- <figcaption>Read this 10-day archive documentary learning path diagram from start to finish: define one theme line and 3 time points, list changes public archive can show, deliver a topic sheet; after that, gather 8-12 archive assets, logging source, license and year for each; deliver the rights ledger.</figcaption>
+ <figcaption>Diagram at a glance — 10-day archive documentary learning path: define one theme line and 3 time points, list changes public archive can show, deliver a topic sheet; after that, gather 8-12 archive assets, logging source, license and year for each; deliver the rights ledger.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The historical answer
 <p><strong>split 10 days evenly into 2 per stage across five stages; a 3-minute film at 24fps is 4,320 frames; log source, license and year for every archive asset, and replace anything missing one item.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 3-minute film, 24fps, 400-character narration, 8-12 assets. Recalc: 3 mi
 
 ## Failure and fix
 
-The failures below are the ones that most often break 10-day archive documentary learning path; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break 10-day archive documentary learning path; each entry for “10-day archive documentary learning path” names the cause and the check that proves the fix.
 - Symptom: Asset source is unknown; Cause: Link was not saved on download; Fix: Return to the original site for a link or delete it.
 - Symptom: Subtitles cover the archive date; Cause: Date sits in the corner; Fix: Move subtitles to the lower safe area.
 - Symptom: License expires; Cause: Ledger review date has passed; Fix: Replace the asset or delay release and update the ledger.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break 10-day archive documentary
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "10-day archive documentary learning path" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “10-day archive documentary learning path” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

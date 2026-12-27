@@ -50,8 +50,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## Why it mattered
 <p><strong>Sound turned cinema from watching action to hearing people, and forced studios to change how they shot.</strong></p>
 
 ## How to use it now

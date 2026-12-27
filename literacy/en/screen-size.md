@@ -52,8 +52,7 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-screen-size-check-en.svg" width="1280" height="720" alt="Screen Size and Viewing Distance: Calculate Before Framing three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 The task is to frame one scene for different screens. **Measure diagonal, resolution and viewing distance; calculate subject angle and UI-visible area; only then choose shot size.** Size changes physical image dimensions, while PPI describes pixel density. Neither alone proves picture quality. A smaller screen does not automatically require a tighter shot: in this example, a face occupying 20% of a 55-inch screen is about 3.13°, while 20% of the phone screen at 35 cm is about 4.63°.
 
 ## When to use it

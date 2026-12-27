@@ -43,8 +43,7 @@ Starting with *Victory of the Mongolian People* in 1950, films about ethnic-mino
   <figcaption>Timeline: 1950 *Victory of the Mongolian People* → 1959–63 *Five Golden Flowers*, *Third Sister Liu*, *Serf* → 1980s *The Horse Thief* → 2000s *Tuya’s Marriage*.</figcaption>
 </figure>
 
-## Start with the answer
-
+## Why it mattered
 During the “seventeen years” from 1949 to 1966, state studios produced roughly 45 feature films about ethnic-minority life (studies vary between 45 and 47 films covering about 18 ethnic groups). Beyond political messaging, these films left songs, star images and regional imagery that are still remembered: *Five Golden Flowers*, *Third Sister Liu*, *Visitors on the Icy Mountain*, *Serf* and *Ashima* are the most frequently revived titles.
 
 The genre also developed recognisable formulas: a Han cadre or PLA soldier arrives in a border region, helps local people see through reactionary plots and improve production, and the minority characters are often written as people who need to be enlightened. From the 1980s, filmmakers began to question this outsider gaze and turn the camera back toward local everyday life and belief.

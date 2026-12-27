@@ -47,8 +47,7 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-documentary-ethics-check-en.svg" width="1280" height="720" alt="Documentary Ethics: Filming Vulnerable People three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The defensible answer
 <p><strong>Ask three things: does he know the consequence, can he withdraw, and can the film hurt him.</strong></p>
 
 ## Steps to run

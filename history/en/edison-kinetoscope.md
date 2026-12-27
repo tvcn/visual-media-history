@@ -47,8 +47,7 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-edison-kinetoscope-check-en.svg" width="1280" height="720" alt="Edison&#x27;s Kinetoscope: Cinema for One three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What changed, in short
 <p><strong>The Kinetoscope put moving images in a box for one viewer; cinema had not become a public space yet.</strong></p>
 
 ## Steps to run

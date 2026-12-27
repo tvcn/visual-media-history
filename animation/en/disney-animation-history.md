@@ -72,7 +72,7 @@ Snow White and the Seven Dwarfs (1937) runs about 83 minutes, took roughly 3 yea
 
 ## Evidence boundary
 
-This is a historical synthesis based on the public sources listed at the end; verify dates, box-office figures, awards, attributions and definitions against those primary sources before quoting them as definitive.
+This overview of Disney animation history: from shorts to features and the 3D turn synthesises the public sources listed below; confirm specific years, people, figures and definitions there before citing them as definitive.
 
 <!-- SOURCES_START -->
 ## References and further reading

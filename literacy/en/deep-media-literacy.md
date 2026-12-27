@@ -49,8 +49,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The compliance answer
 <p><strong>set the input with "the earliest account, original file and timestamp are saved", check the action with "reverse image or keyframe search found a second independent source", and judge hand-off with "at least 3 of 4 match: time, place, weather, signage". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
 <p>join source checking and the algorithm feed into a loop that finds a second independent source.</p>
 

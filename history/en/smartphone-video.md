@@ -16,7 +16,7 @@ canonical_path: /en/article/smartphone-video/
 status: published
 diagram: /images/diagrams/en/smartphone-video.svg
 diagram_alt: 'Work map for Smartphone Video: Everyone Has a Camera: old problem, steps and acceptance.'
-diagram_caption: 'Read this Smartphone Video: Everyone Has a Camera diagram from start to finish: Shoot the same scene on a phone and a large-format camera; after that, Watch HDR, stabilization, and night-mode algorithm traces.'
+diagram_caption: 'One-page diagram: Smartphone Video: Everyone Has a Camera — Shoot the same scene on a phone and a large-format camera; after that, Watch HDR, stabilization, and night-mode algorithm traces.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -45,8 +45,7 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-smartphone-video-check-en.svg" width="1280" height="720" alt="Smartphone Video: Everyone Has a Camera three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What changed, in short
 <p><strong>Smartphone video made the camera wearable; shooting moved from event to everyday.</strong></p>
 
 ## Steps to run

@@ -72,7 +72,7 @@ Journey to the West (1986) had 25 episodes over about 6 years of production; a 2
 
 ## Evidence boundary
 
-This is a historical synthesis based on the public sources listed at the end; verify dates, box-office figures, awards, attributions and definitions against those primary sources before quoting them as definitive.
+Treat this page as a guide to the history of Chinese TV drama genres: four decades, four phases, not a primary archive: every date, award and attribution should be confirmed on the linked source pages.
 
 <!-- SOURCES_START -->
 ## References and further reading

@@ -53,8 +53,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The defensible answer
 <p><strong>Look beyond the face: teeth, ears, blinks, background text, and light direction.</strong></p>
 <p>Put the history back into a job: archive, restoration, teaching or a short film</p>
 

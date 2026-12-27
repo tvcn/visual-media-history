@@ -72,7 +72,7 @@ A 3-hour e-commerce stream with 1 featured product every 15 minutes has about 12
 
 ## Evidence boundary
 
-This is a historical synthesis based on the public sources listed at the end; verify dates, box-office figures, awards, attributions and definitions against those primary sources before quoting them as definitive.
+What follows is an interpretive overview of Live streaming history: from show tipping to games, sport and commerce, built from the public references at the end; use those sources—not this summary—for exact dates, box-office numbers and credits.
 
 <!-- SOURCES_START -->
 ## References and further reading

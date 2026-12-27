@@ -56,8 +56,7 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-copyright-check-en.svg" width="1280" height="720" alt="Rights Check: Put Territory, Dates and Evidence into the Rel three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The compliance answer
 The task is to produce a rights check that another person can audit before release. Footage, music, fonts, likeness, location and AI involvement cannot be covered by one screenshot saying cleared. Each item needs a territory, use, medium, term, effective date and disclosure requirement. The workflow below uses mainland China as its example and is checked to 28 November 2026; every other region needs a new check. This is a production and publishing checklist, not legal advice or a substitute for counsel on a specific dispute, contract or statutory exception.
 
 ## When to use it

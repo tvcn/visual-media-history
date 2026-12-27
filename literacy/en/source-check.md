@@ -52,8 +52,7 @@ content_type: media-literacy
   <img src="/images/diagrams/en/context-source-check-check-en.svg" width="1280" height="720" alt="Source Check: Who Posted It First? three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical rule
 The task is not to label an entire video true or false. It is to establish how far each specific claim can be proved. Record the claim first, then assess material provenance, the event itself and publishing context separately. An original file can establish that a file exists and how it moved; it does not automatically prove the caption. Two independent sources help, but if both cite one item, there is still only one evidence chain.
 
 When the first post cannot be found, do not stop at no result. Try keywords, keyframes, account history and institutional archives. If the gap remains, narrow the claim, disclose it or drop the material.

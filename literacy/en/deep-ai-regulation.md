@@ -48,8 +48,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## What to check first
 <p><strong>set the input with "explicit labels are visible or audible", check the action with "implicit labels and metadata are retained", and judge hand-off with "editing did not remove or tamper with labels". If any one fails, repair that point; do not hide it inside the longer chain.</strong></p>
 <p>join AI labels, deepfake detection and delivery safety into one auditable loop with records that align item by item.</p>
 

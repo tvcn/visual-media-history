@@ -42,13 +42,12 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-context-fact-check-video-check-en.svg" width="1280" height="720" alt="Fact-checking news video: four time and source anchors befor three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rights answer
 <p><strong>Fact-checking keeps four anchors: time, place, person and original source, each backed by at least one direct piece of evidence; if any is missing, mark unverified before deciding to publish.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Fact-checking news video: four time and source anchors before publishing”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: one 45-second video, four anchors, at least one piece of evidence each. 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Fact-checking news video: four time and source anchors before publishing" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Fact-checking news video: four time and source anchors before publishing” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

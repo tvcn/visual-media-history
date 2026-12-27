@@ -19,7 +19,7 @@ stage: context
 format: law
 diagram: /images/diagrams/en/cr-context-influencer-disclosure-en.svg
 diagram_alt: "Four-step check diagram for Influencer disclosure: three ad labels for short video"
-diagram_caption: 'Read this Influencer disclosure: three ad labels for short video diagram from start to finish: List the facts: record the brand, payment or free product, commission and exclusivity request to judge whether it is advertising; after that, Use two signals: say in the first five seconds that the video is in partnership with the brand.'
+diagram_caption: 'One-page diagram: Influencer disclosure: three ad labels for short video — List the facts: record the brand, payment or free product, commission and exclusivity request to judge whether it is advertising; after that, Use two signals: say in the first five seconds that the video is in partnership with the brand.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: media-literacy
 
 <figure data-media-id="context-influencer-disclosure-core">
  <img src="/images/diagrams/en/cr-context-influencer-disclosure-en.svg" width="1280" height="720" alt="Four-step check diagram for Influencer disclosure: three ad labels for short video">
- <figcaption>Read this Influencer disclosure: three ad labels for short video diagram from start to finish: List the facts: record the brand, payment or free product, commission and exclusivity request to judge whether it is advertising; after that, Use two signals: say in the first five seconds that the video is in partnership with the brand.</figcaption>
+ <figcaption>One-page diagram: Influencer disclosure: three ad labels for short video — List the facts: record the brand, payment or free product, commission and exclusivity request to judge whether it is advertising; after that, Use two signals: say in the first five seconds that the video is in partnership with the brand.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-context-influencer-disclosure-deep-check">
  <img src="/images/diagrams/en/context-context-influencer-disclosure-check-en.svg" width="1280" height="720" alt="Influencer disclosure: three ad labels for short video three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical rule
 <p><strong>Commercial disclosure needs two of three: a spoken note at the start, an on-screen label or the platform's official ad tag, kept readable and never buried in folded captions or hashtags.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Outside “Influencer disclosure: three ad labels for short video”: legal advice, hardware repair, or any decision made without a baseline input and a way to retest it</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: 60-second video, a three-second spoken line, five seconds of on-screen l
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Influencer disclosure: three ad labels for short video" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Influencer disclosure: three ad labels for short video” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

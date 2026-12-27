@@ -44,8 +44,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rights answer
 <p><strong>Cross-border projects stall on "invoices": a proforma invoice is not a tax invoice. Place of service, receiving entity, permanent establishment, and withholding decide the tax. Confirm the path before quoting.</strong></p>
 
 ## Steps to run

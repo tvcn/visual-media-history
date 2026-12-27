@@ -41,8 +41,7 @@ source_kind: sourced
   <figcaption>Four tracks of 1990s documentary: co-production turning to the field, regional slots, a national daily slot, and independent films reaching international festivals. Original TVCN diagram.</figcaption>
 </figure>
 
-## Start with the answer
-
+## The historical answer
 The 1990s turn can be summarised as a move from script-and-voice-over-driven exposition to location sound and character-driven observation. <em>Beyond the Great Wall</em> (1991) pointed the camera at people living along the wall and relied on sync sound, long takes and a host interacting with people on site. In 1993, Shanghai Television’s <em>Documentary Editing Room</em> and CCTV’s <em>Orientation: Life Space</em> turned that approach into regular weekly or daily slots. By 1997–1999, films such as <em>No. 16 Barkhor South Street</em> and <em>Old Men</em> gained international festival attention, showing that the language could travel across contexts.
 
 Two paths should not be collapsed: broadcast-slot documentary inside the TV system, and independent documentary circulating through festivals and overseas exhibition. They shared a documentary aesthetic but faced very different funding, review and distribution conditions. Merging them hides how the 1990s actually worked.

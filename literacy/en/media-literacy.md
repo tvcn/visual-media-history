@@ -25,7 +25,7 @@ reviewers:
 - technical-reviewer
 diagram: /images/diagrams/en/media-literacy.svg
 diagram_alt: Four video-check branches—provenance, evidence, emotional framing and repost chain—converge on a use, narrow, disclose or pause decision.
-diagram_caption: 'Read this Media Literacy: Five Questions for Any Video diagram from start to finish: **Freeze the proposition:** write the key assertion with a person, place, time and action; after that, **Save the discovery context:** record the full link, title, account name and ID, visible publication time, time zone and discovery time.'
+diagram_caption: 'How Media Literacy: Five Questions for Any Video works, step by step: **Freeze the proposition:** write the key assertion with a person, place, time and action; after that, **Save the discovery context:** record the full link, title, account name and ID, visible publication time, time zone and discovery time.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 test_context: Desktop review of one short video with a title, captions and music, covering provenance, independent corroboration, cut points and reposting. No platform-distribution experiment or verification of any real account.
@@ -47,15 +47,14 @@ content_type: media-literacy
 
 <figure class="article-diagram" data-media-id="media-literacy-core">
  <img src="/images/diagrams/en/media-literacy.svg" width="1280" height="720" alt="Four video-check branches—provenance, evidence, emotional framing and repost chain—converge on a use, narrow, disclose or pause decision.">
- <figcaption>Read this Media Literacy: Five Questions for Any Video diagram from start to finish: **Freeze the proposition:** write the key assertion with a person, place, time and action; after that, **Save the discovery context:** record the full link, title, account name and ID, visible publication time, time zone and discovery time.</figcaption>
+ <figcaption>How Media Literacy: Five Questions for Any Video works, step by step: **Freeze the proposition:** write the key assertion with a person, place, time and action; after that, **Save the discovery context:** record the full link, title, account name and ID, visible publication time, time zone and discovery time.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-media-literacy-deep-check">
  <img src="/images/diagrams/en/context-media-literacy-check-en.svg" width="1280" height="720" alt="Media Literacy: Five Questions for Any Video three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The compliance answer
 The task is not to stamp a whole video "true" or "false." It is to establish how far each specific claim can be proved. Save traceable material, then assess **provenance, evidence, emotional framing and the repost chain** separately. Use a claim when evidence is sufficient; otherwise narrow it, disclose the gap or pause sharing. An original file proves the file and its path, not the event described by its captions. Ten accounts copying one report still form one evidence chain.
 
 ## When to use it

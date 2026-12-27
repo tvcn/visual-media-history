@@ -72,7 +72,7 @@ A 1930s studio might release about 40–50 films a year, with A pictures at high
 
 ## Evidence boundary
 
-This is a historical synthesis based on the public sources listed at the end; verify dates, box-office figures, awards, attributions and definitions against those primary sources before quoting them as definitive.
+What follows is an interpretive overview of Hollywood studio system: not a director’s cinema alone, built from the public references at the end; use those sources—not this summary—for exact dates, box-office numbers and credits.
 
 <!-- SOURCES_START -->
 ## References and further reading

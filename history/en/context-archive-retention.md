@@ -42,13 +42,12 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-context-archive-retention-check-en.svg" width="1280" height="720" alt="Project archive retention: how long to keep originals, proje three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The short history
 <p><strong>Retention has three clocks: masters and rights follow the contract, projects three years, raw footage one year or as agreed, with a review 30 days before expiry to delete or extend in writing.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Project archive retention: how long to keep originals, projects and masters”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: delivery 2026-12-16, projects kept three years, raw footage one year. Re
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Project archive retention: how long to keep originals, projects and masters" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “Project archive retention: how long to keep originals, projects and masters” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

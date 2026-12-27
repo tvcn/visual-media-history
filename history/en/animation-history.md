@@ -27,7 +27,7 @@ reviewers:
 - technical-reviewer
 diagram: /images/diagrams/en/animation-history.svg
 diagram_alt: Animation timeline from 1830s optical toys and 1908 paper animation through 1910s cels, synchronized sound in 1928, the 1995 computer-animated feature and today's real-time hybrid workflows; timing, layers and scene remain active questions beside source limits.
-diagram_caption: 'Read this Animation History: From Cels to 3D diagram from start to finish: **Write one proposition to check. ** For example: ''Cel layers let characters and backgrounds be reused separately; after that, **Classify sources. ** Separate contemporary material, institutional archives, later research and technical objects.'
+diagram_caption: 'One-page diagram: Animation History: From Cels to 3D — **Write one proposition to check. ** For example: ''Cel layers let characters and backgrounds be reused separately; after that, **Classify sources. ** Separate contemporary material, institutional archives, later research and technical objects.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 sources:
@@ -44,7 +44,7 @@ content_type: historical-analysis
 
 <figure class="article-diagram" data-media-id="animation-history-core">
  <img src="/images/diagrams/en/animation-history.svg" width="1280" height="720" alt="Animation timeline from 1830s optical toys and 1908 paper animation through 1910s cels, synchronized sound in 1928, the 1995 computer-animated feature and today's real-time hybrid workflows; timing, layers and scene remain active questions beside source limits.">
- <figcaption>Read this Animation History: From Cels to 3D diagram from start to finish: **Write one proposition to check. ** For example: 'Cel layers let characters and backgrounds be reused separately; after that, **Classify sources. ** Separate contemporary material, institutional archives, later research and technical objects.</figcaption>
+ <figcaption>One-page diagram: Animation History: From Cels to 3D — **Write one proposition to check. ** For example: 'Cel layers let characters and backgrounds be reused separately; after that, **Classify sources. ** Separate contemporary material, institutional archives, later research and technical objects.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="1895-core">
@@ -53,8 +53,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The short history
 Animation history is not a single replacement sequence from paper to cels to 3D. Optical toys, drawn frames, transparent-sheet layers, synchronized sound, computer graphics and real-time rendering competed, coexisted and hybridised. The control tools changed; control over time, spatial relations and readable action did not.
 
 Ask what a source can prove before using a historical claim. A film copy can reveal format and visible craft, credits can indicate process, and a catalogue can establish collection context. None alone proves period sound, every viewer's response or a technology's first appearance. Without a specific supporting item, replace "first," "invented" or "everyone" with a checkable qualification.

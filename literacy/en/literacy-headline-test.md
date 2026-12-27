@@ -40,8 +40,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rights answer
 <p><strong>first check whether the thumbnail was cropped or reused, then identify the specific subject and number the headline promises, and find the same subject and number in the body; one mismatch downgrades the item to a lead, not a conclusion.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: one headline with 2 numbers, one thumbnail, an 800-character body. Recal
 
 ## Failure and fix
 
-The failures below cover the most common ways Headline and thumbnail evidence check goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Headline and thumbnail evidence check goes wrong; each symptom for “Headline and thumbnail evidence check: 3 steps to spot exaggeration” names its cause and the check that proves the fix.
 - Symptom: Reverse search finds nothing; Cause: Image is a secondhand crop; Fix: Search again with an original-page screenshot.
 - Symptom: Headline unit is wrong; Cause: 10 percent written as 10 times; Fix: Correct against body and original report.
 - Symptom: Comment treated as evidence; Cause: Only the top comment was read; Fix: Check the body and linked original.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Headline and thumbnail evidence ch
 <a href="../literacy-synthetic-voice/">Recognizing synthetic voice: 3 clues and 1 verification step</a> · <a href="../case-news-verify-video/">Case breakdown: a 3-source verification flow for a 60-second news short</a>
 
 <!-- SOURCES_START -->
-Experience note: "Headline and thumbnail evidence check: 3 steps to spot exaggeration" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Headline and thumbnail evidence check: 3 steps to spot exaggeration” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

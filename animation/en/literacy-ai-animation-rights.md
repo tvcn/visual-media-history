@@ -40,8 +40,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The animation brief
 <p><strong>pause commercial use if any of three evidence layers is missing; keep one rights record per input asset, archive a screenshot of tool terms and run one reverse image search on output before writing a similarity verdict.</strong></p>
 
 ## Scope and limits
@@ -78,6 +77,6 @@ Set-up: 15 seconds, 24fps, 3 evidence layers, 1 reverse search. Recalc: 15 secon
 <a href="../article-animation-sound-sync/">Animation lip-sync and sound sync: keeping 24fps drift within 1 frame</a> · <a href="../case-stop-motion-ad/">Case breakdown: a 15-second clay stop-motion ad handoff at 24fps</a>
 
 <!-- SOURCES_START -->
-Experience note: "AI animation style and rights boundaries: 3 evidence layers before delivery" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Production note: “AI animation style and rights boundaries: 3 evidence layers before delivery” is written from TVCN's field experience, not from a published experiment. Run a small test with your own equipment before you commit time or money.
 
 <!-- SOURCES_END -->

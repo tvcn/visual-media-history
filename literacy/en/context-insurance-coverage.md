@@ -19,7 +19,7 @@ stage: context
 format: law
 diagram: /images/diagrams/en/cr-context-insurance-coverage-en.svg
 diagram_alt: "Four-step check diagram for Production gear insurance: three common exclusions and how to avoid them"
-diagram_caption: 'Read this Production gear insurance: three common exclusions and how to avoid them diagram from start to finish: Check the schedule: match serial numbers of bodies, lenses and lights to the policy schedule; add cover or leave unlisted gear at home; after that, Read three exclusions: check unattended theft, misuse, territory and natural events; buy a short-term extension when the job needs it.'
+diagram_caption: 'How Production gear insurance: three common exclusions and how to avoid them works, step by step: Check the schedule: match serial numbers of bodies, lenses and lights to the policy schedule; add cover or leave unlisted gear at home; after that, Read three exclusions: check unattended theft, misuse, territory and natural events; buy a short-term extension when the job needs it.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -35,20 +35,19 @@ content_type: media-literacy
 
 <figure data-media-id="context-insurance-coverage-core">
  <img src="/images/diagrams/en/cr-context-insurance-coverage-en.svg" width="1280" height="720" alt="Four-step check diagram for Production gear insurance: three common exclusions and how to avoid them">
- <figcaption>Read this Production gear insurance: three common exclusions and how to avoid them diagram from start to finish: Check the schedule: match serial numbers of bodies, lenses and lights to the policy schedule; add cover or leave unlisted gear at home; after that, Read three exclusions: check unattended theft, misuse, territory and natural events; buy a short-term extension when the job needs it.</figcaption>
+ <figcaption>How Production gear insurance: three common exclusions and how to avoid them works, step by step: Check the schedule: match serial numbers of bodies, lenses and lights to the policy schedule; add cover or leave unlisted gear at home; after that, Read three exclusions: check unattended theft, misuse, territory and natural events; buy a short-term extension when the job needs it.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <figure data-media-id="context-context-insurance-coverage-deep-check">
  <img src="/images/diagrams/en/context-context-insurance-coverage-check-en.svg" width="1280" height="720" alt="Production gear insurance: three common exclusions and how t three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>Three frequent exclusions are unattended theft, water damage from misuse and losses beyond territory; check the insured kit list and deductible before every job.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Not covered by “Production gear insurance: three common exclusions and how to avoid them”: legal advice, hardware repair, and projects that lack baseline inputs or a way to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: policy deductible 2,000 yuan, five insured items, per-item cap 30,000. R
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Production gear insurance: three common exclusions and how to avoid them" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Field note: this page records how TVCN handles “Production gear insurance: three common exclusions and how to avoid them” on real jobs; it is not a published study. Re-measure the key figures with your own gear and location first.
 
 <!-- SOURCES_END -->

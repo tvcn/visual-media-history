@@ -19,7 +19,7 @@ stage: context
 format: case-study
 diagram: /images/diagrams/en/cr-case-news-verify-video-en.svg
 diagram_alt: "Four-step check diagram for Case breakdown: a 3-source verification flow for a 60-second news short"
-diagram_caption: 'Read this Case breakdown: a 3-source verification flow for a 60-second news short diagram from start to finish: List 2 key facts and find 3 independent sources for each, logging source and acquisition time; after that, For every clip record shooting time, place and provider; mark it pending if any item is missing.'
+diagram_caption: 'How Case breakdown: a 3-source verification flow for a 60-second news short works, step by step: List 2 key facts and find 3 independent sources for each, logging source and acquisition time; after that, For every clip record shooting time, place and provider; mark it pending if any item is missing.'
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
@@ -36,12 +36,11 @@ content_type: media-literacy
 
 <figure data-media-id="case-news-verify-video-core">
  <img src="/images/diagrams/en/cr-case-news-verify-video-en.svg" width="1280" height="720" alt="Four-step check diagram for Case breakdown: a 3-source verification flow for a 60-second news short">
- <figcaption>Read this Case breakdown: a 3-source verification flow for a 60-second news short diagram from start to finish: List 2 key facts and find 3 independent sources for each, logging source and acquisition time; after that, For every clip record shooting time, place and provider; mark it pending if any item is missing.</figcaption>
+ <figcaption>How Case breakdown: a 3-source verification flow for a 60-second news short works, step by step: List 2 key facts and find 3 independent sources for each, logging source and acquisition time; after that, For every clip record shooting time, place and provider; mark it pending if any item is missing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The practical rule
 <p><strong>lock two verifiable facts, gather three independent sources, and keep only footage with a clear time and place; visually strong but unverified clips stay out of the 60-second cut.</strong></p>
 
 ## Scope and limits
@@ -78,6 +77,6 @@ Set-up: 60 seconds, 90 minutes, 2 facts, 3 sources each. Recalc: 60 seconds / 5 
 <a href="../case-crowdfunded-doc/">Case breakdown: budget and rights ledger for a crowdfunded documentary short</a> · <a href="../case-community-oral-history/">Case breakdown: 4 releases and archive handoff for a community oral-history short</a>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: a 3-source verification flow for a 60-second news short" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Case breakdown: a 3-source verification flow for a 60-second news short” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

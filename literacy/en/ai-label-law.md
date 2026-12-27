@@ -51,8 +51,7 @@ content_type: media-literacy
   <img src="/images/diagrams/en/context-ai-label-law-check-en.svg" width="1280" height="720" alt="AI Content Labels: Technical Marks, Platform Disclosure and  three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rights answer
 The task is to determine which label evidence an AI-generated or synthetic item needs for a particular publishing region, platform and project. Check at least three layers separately: **technical marks** (metadata, watermarking or other machine-readable measures), **audience-visible labels** (text, graphics or audio notices) and **platform disclosure** (a declaration, checkbox or platform-generated notice). One layer does not prove another is complete. Identify region and effective date before assessing role, content type and exceptions. Neither China mainland nor EU rules are universal global duties.
 
 ## When to use it

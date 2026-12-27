@@ -51,8 +51,7 @@ content_type: media-literacy
   <img src="/images/diagrams/en/context-accessibility-caption-check-en.svg" width="1280" height="720" alt="Accessible Captions: Let People Who Cannot Hear Follow three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## What to check first
 <p><strong>Accessible captions tell Deaf viewers who speaks, what happens, and how it sounds, not just the words.</strong></p>
 
 ## Steps to run

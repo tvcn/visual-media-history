@@ -17,7 +17,7 @@ canonical_path: /en/article/algorithm-feed/
 status: published
 diagram: /images/diagrams/en/algorithm-feed.svg
 diagram_alt: 'Work map for Algorithm Feed: Why the Same Thing Again?: old problem, steps and acceptance.'
-diagram_caption: 'Read this Algorithm Feed: Why the Same Thing Again? diagram from start to finish: Use two accounts on the same topic for ten minutes each and log the first twenty posts; after that, Mark repeated accounts, viewpoints, and emotions, then compare.'
+diagram_caption: 'Diagram at a glance — Algorithm Feed: Why the Same Thing Again?: Use two accounts on the same topic for ten minutes each and log the first twenty posts; after that, Mark repeated accounts, viewpoints, and emotions, then compare.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -46,8 +46,7 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-algorithm-feed-check-en.svg" width="1280" height="720" alt="Algorithm Feed: Why the Same Thing Again? three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical rule
 <p><strong>Feeds amplify what holds attention; the longer you stay, the more it assumes you like it.</strong></p>
 
 ## Steps to run

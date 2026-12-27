@@ -42,13 +42,12 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-context-music-sync-buyout-check-en.svg" width="1280" height="720" alt="Music buyouts and sync rights: telling three licence scopes three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rights answer
 <p><strong>Music rights split into recording, composition and sync; confirm use, territory, term, edit rights and buyout in writing, because one missing item can trigger a takedown.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Legal advice, hardware repair and baseline-free choices sit outside “Music buyouts and sync rights: telling three licence scopes apart”; bring inputs you can retest</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: one track, three platforms, one-year term and up to two edits. Recalc: 3
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Music buyouts and sync rights: telling three licence scopes apart" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Music buyouts and sync rights: telling three licence scopes apart” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

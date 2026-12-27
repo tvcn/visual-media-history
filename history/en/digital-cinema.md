@@ -44,8 +44,7 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-digital-cinema-check-en.svg" width="1280" height="720" alt="Digital Cinema: Film Left the Projector three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The historical answer
 <p><strong>Digital cinema removed film from projection; theaters began running from drives and servers.</strong></p>
 
 ## Steps to run

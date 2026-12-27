@@ -40,8 +40,7 @@ content_type: media-literacy
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The rights answer
 <p><strong>the four releases cover likeness, audio, location and archive deposit; record 20 minutes per elder, keep one checkable time and place per segment in the 5-minute cut, and number files OH-001 onward.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 3 elders, 20 minutes each, 5-minute film. Recalc: 3 x 20 minutes = 60 mi
 
 ## Failure and fix
 
-The failures below cover the most common ways Case breakdown goes wrong; each symptom names its cause and the check that proves the fix.
+The failures below cover the most common ways Case breakdown goes wrong; each row explains a “Case breakdown: 4 releases and archive handoff for a community oral-history short” symptom, its cause, and how to verify the fix.
 - Symptom: Location recording has wind noise; Cause: No windscreen on the mic; Fix: Add a windscreen, move out of the wind and rerecord.
 - Symptom: Elder's name is unclear; Cause: No self-introduction at the start; Fix: Record a 10-second name slate and add it to the open.
 - Symptom: Subtitles drift; Cause: Subtitles built at 25fps but footage is 24fps; Fix: Re-export at 24fps and check segment by segment.
@@ -79,6 +78,6 @@ The failures below cover the most common ways Case breakdown goes wrong; each sy
 <a href="../path-media-project/">7-day compliance path for a campus media project</a> · <a href="../path-archive-doc/">10-day archive documentary learning path</a>
 
 <!-- SOURCES_START -->
-Experience note: "Case breakdown: 4 releases and archive handoff for a community oral-history short" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Working note: what follows on “Case breakdown: 4 releases and archive handoff for a community oral-history short” reflects TVCN's production practice, not a controlled test. Reproduce the check with your own kit before relying on the numbers.
 
 <!-- SOURCES_END -->

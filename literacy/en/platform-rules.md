@@ -52,8 +52,7 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-platform-rules-check-en.svg" width="1280" height="720" alt="Platform Rules: What Gets Throttled three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The compliance answer
 <p><strong>Platform limits are not magic: reposts, exaggerated promises, engagement bait, and sensitive images get throttled.</strong></p>
 
 ## Steps to run

@@ -42,13 +42,12 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-context-model-release-minor-check-en.svg" width="1280" height="720" alt="Minors on camera: five fields every guardian consent needs three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The practical rule
 <p><strong>A minor's consent needs five fields: content filmed, use and media, territory, term and withdrawal method, signed and dated by the guardian, with use staying inside those limits.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>Use “Minors on camera: five fields every guardian consent needs” with baseline inputs you can retest; legal advice and hardware repair are out of scope here</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: one 12-year-old on camera, two-year term, two platforms. Recalc: the two
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Minors on camera: five fields every guardian consent needs" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “Minors on camera: five fields every guardian consent needs” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->

@@ -16,7 +16,7 @@ canonical_path: /en/article/case-oral-history-archive/
 status: published
 diagram: /images/diagrams/en/case-oral-history-archive.svg
 diagram_alt: 'Decision map for Community Oral History Capture and Archiving Review: task, constraint and alignment between interview timecodes and transcripts acceptance line'
-diagram_caption: 'Read this Community Oral History Capture and Archiving Review diagram from start to finish: State the task, leave a searchable, consent-cleared 90-minute oral archive and delivery boundary: 90 minutes of audio; after that, List the plan against 17000 CNY, 5 schedule slots and 12 shots, marking clear speech, informed consent and word-level timecodes.'
+diagram_caption: 'How Community Oral History Capture and Archiving Review works, step by step: State the task, leave a searchable, consent-cleared 90-minute oral archive and delivery boundary: 90 minutes of audio; after that, List the plan against 17000 CNY, 5 schedule slots and 12 shots, marking clear speech, informed consent and word-level timecodes.'
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -90,7 +90,7 @@ Set-up: oral history recording with six elders in one community, budget 17000 CN
 
 <figure data-media-id="context-case-oral-history-archive-deep-check">
  <img src="/images/diagrams/en/case-oral-history-archive-check.svg" width="1280" height="720" alt="Community Oral History Capture and Archiving Review three-step check diagram">
- <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear speech, informed consent and word-level timecodes, and step 3 reaches alignment between interview timecodes and transcripts at at least 98 percent; if you see drift or a mismatch, stop and redo.</figcaption>
+ <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with clear speech, informed consent and word-level timecodes, and step 3 reaches alignment between interview timecodes and transcripts at at least 98 percent; if “Community Oral History Capture and Archiving Review” drifts from those checkpoints, redo the step and check again.</figcaption>
 </figure>
 
 <figure class="article-diagram" data-media-id="context-case-oral-history-archive-core">

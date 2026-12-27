@@ -17,7 +17,7 @@ canonical_path: /en/article/technicolor/
 status: published
 diagram: /images/diagrams/en/technicolor.svg
 diagram_alt: 'Work map for Technicolor: Color Became a Selling Point: old problem, steps and acceptance.'
-diagram_caption: 'Read this Technicolor: Color Became a Selling Point diagram from start to finish: See how a beam splitter records three colors at once; after that, Compare a red garment with skin tone.'
+diagram_caption: 'Visual walkthrough of Technicolor: Color Became a Selling Point: See how a beam splitter records three colors at once; after that, Compare a red garment with skin tone.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -47,8 +47,7 @@ content_type: historical-analysis
  <img src="/images/diagrams/en/context-technicolor-check-en.svg" width="1280" height="720" alt="Technicolor: Color Became a Selling Point three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The core shift
 <p><strong>Technicolor was not natural color; it made color a spectacle worth buying a ticket for.</strong></p>
 
 ## Steps to run

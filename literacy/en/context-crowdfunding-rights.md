@@ -42,13 +42,12 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-context-crowdfunding-rights-check-en.svg" width="1280" height="720" alt="Crowdfunding film rewards and rights: whether backers get a three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The defensible answer
 <p><strong>Three reward types: digital viewing, screen credit and merchandise, with copyright not transferred and no default revenue share or commercial licence to backers.</strong></p>
 
 ## Scope and limits
 
-<ul><li>Legal advice or hardware repair beyond this page</li><li>Projects without baseline inputs or a way to retest</li></ul>
+<ul><li>“Crowdfunding film rewards and rights: whether backers get a copy or a credit” stops short of legal advice and hardware repair, and assumes baseline inputs you can use to retest the result</li></ul>
 
 ## How to do it
 
@@ -77,6 +76,6 @@ Set-up: three tiers at 30, 100 and 300 yuan, 100 backers each, 90-day delivery. 
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "Crowdfunding film rewards and rights: whether backers get a copy or a credit" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Editorial note: “Crowdfunding film rewards and rights: whether backers get a copy or a credit” is a TVCN working guide, not a lab result. Treat the settings as a starting point, then verify them on the equipment and schedule you actually have.
 
 <!-- SOURCES_END -->

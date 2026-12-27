@@ -17,7 +17,7 @@ canonical_path: /en/article/privacy-blur/
 status: published
 diagram: /images/diagrams/en/privacy-blur.svg
 diagram_alt: 'Work map for Privacy and Blurring: When It Is Required: old problem, steps and acceptance.'
-diagram_caption: 'Read this Privacy and Blurring: When It Is Required diagram from start to finish: Find house numbers, plates, medical records, and minors frame by frame; after that, Cover reflections and water mirroring, not just the subject.'
+diagram_caption: 'One-page diagram: Privacy and Blurring: When It Is Required — Find house numbers, plates, medical records, and minors frame by frame; after that, Cover reflections and water mirroring, not just the subject.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -47,8 +47,7 @@ content_type: media-literacy
  <img src="/images/diagrams/en/context-privacy-blur-check-en.svg" width="1280" height="720" alt="Privacy and Blurring: When It Is Required three-step field check diagram">
 </figure>
 
-## Start with the answer
-
+## The rights answer
 <p><strong>Blurring is not politeness; addresses, plates, medical records, and minors need protection when identifiable.</strong></p>
 
 ## Steps to run

@@ -40,8 +40,7 @@ content_type: historical-analysis
 </figure>
 <!-- DIAGRAM_END -->
 
-## Start with the answer
-
+## The historical answer
 <p><strong>length drops from 5-10 minutes in cinemas to 90-150 seconds on TV and 30-60 seconds vertical; verification moves from single-voice narration to multi-source lower thirds, and speed never removes checking.</strong></p>
 
 ## Scope and limits
@@ -58,7 +57,7 @@ Set-up: 60-second vertical brief, 90-second TV package, 24fps. Recalc: 60 second
 
 ## Failure and fix
 
-The failures below are the ones that most often break News short-form evolution; each one names the cause and the check that proves it is fixed.
+The failures below are the ones that most often break News short-form evolution; every row pairs a “News short-form evolution: from cinema newsreels to vertical briefs” symptom with its cause and a pass/fail check.
 - Symptom: Captions cover faces; Cause: Subtitles placed mid-frame; Fix: Move to lower safe area within 2 lines.
 - Symptom: Source misnamed in brief; Cause: Quoted an unverified secondhand screenshot; Fix: Return to the original account and log time.
 - Symptom: Framing is badly cropped; Cause: Widescreen cut straight to vertical; Fix: Use 1:1 padding or recompose.
@@ -83,6 +82,6 @@ The failures below are the ones that most often break News short-form evolution;
 </figure>
 
 <!-- SOURCES_START -->
-Experience note: "News short-form evolution: from cinema newsreels to vertical briefs" is an editorial guide from TVCN's production experience, not a published study or controlled test. Treat its figures as starting points. Verify on your own gear first.
+Practice note: “News short-form evolution: from cinema newsreels to vertical briefs” comes from TVCN's own production work rather than a controlled trial. Test the numbers on your camera, room and budget before you build a workflow around them.
 
 <!-- SOURCES_END -->
