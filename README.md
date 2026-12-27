@@ -6,7 +6,7 @@
 
 - 影像史：<https://his.tvcn.org/>（3 大栏目 · 137 组中英双语主题 · 274 篇）
 - 主站入口：<https://tvcn.org/>
-- 姊妹内容仓：[视频制作开放课程](https://github.com/tvcn/video-production-course) · [免费可商用视频资源](https://github.com/tvcn/free-video-resources)
+- 姊妹内容仓：[学视频开放课程](https://github.com/tvcn/video-production-course) · [本地 AI 做视频与实战片场](https://github.com/tvcn/local-ai-video-production) · [看视频指南与直播/短剧数据](https://github.com/tvcn/video-watch-guide) · [免费可商用视频资源](https://github.com/tvcn/free-video-resources)
 
 ## 目录结构
 
