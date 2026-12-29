@@ -28,6 +28,16 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1950
+year_end: 1959
+year_label: "1950s"
+circa: false
+era: "television-auteur"
+region: ["japan"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 50
+timeline_note: "小津的家庭空间、黑泽明的动态叙事与沟口健二的调度并存。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：1950 年代日本电影不是单一风格，而是制片厂体系内并存的多种方法；它们共同进入国际影展，改变了世界对日本电影的认识。</p>

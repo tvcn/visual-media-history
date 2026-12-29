@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1960
+year_end: 2024
+year_label: "1960–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Each immersive wave is driven by hardware, yet storytelling faces the same limits: where viewers look, how long they stay and whether they feel sick.</p>

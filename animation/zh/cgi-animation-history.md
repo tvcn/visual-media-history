@@ -28,6 +28,16 @@ deep_minutes: 10
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1994
+year_end: 1995
+year_label: "1994–1995"
+circa: false
+era: "video-digital"
+region: ["usa", "world"]
+track: ["animation", "technology"]
+timeline_node: true
+timeline_order: 60
+timeline_note: "1995 年《玩具总动员》让 CGI 从短片实验变成 3D 长片工业。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：CGI 动画不是“把 2D 换成软件”，而是把动画拆成建模、绑定、动画、模拟、灯光、渲染与合成组成的管线，每个环节都要返工。</p>

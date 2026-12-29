@@ -28,6 +28,15 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1950
+year_end: 1959
+year_label: "1950s"
+circa: false
+era: "television-auteur"
+region: ["japan"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 50
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: 1950s Japanese cinema was not one style but several methods inside the studio system; together they entered world festivals and changed outside perception.</p>

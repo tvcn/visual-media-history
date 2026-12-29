@@ -38,6 +38,14 @@ sources:
 related: [context.history.camera-obscura, context.literacy.clickbait, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1908
+year_end: 1995
+year_label: "1908–1995"
+circa: false
+era: "video-digital"
+region: ["world"]
+track: ["animation", "technology"]
+timeline_node: false
 ---
 <!-- DIAGRAM_START -->
 ## Diagram

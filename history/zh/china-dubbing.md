@@ -35,6 +35,16 @@ review_due: '2027-06-25'
 related: [context.literacy.literacy-synthetic-voice, context.history.sound-era, context.literacy.ai-label-law]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1949
+year_end: 2021
+year_label: "1949–2021"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["china-screen", "technology"]
+timeline_node: true
+timeline_order: 30
+timeline_note: "上影厂翻译片组起步，译制片形成一套工序与判断标准，如今面对 AI 配音。"
 ---
 <p>译制片在中国有一段独一份的历史：它不只是翻译对白，而是一整套“看原片、数口型、改台词、再配音”的工艺。理解这套工艺，比记住几句经典台词更有用——它告诉我们配音的门槛在哪里，也能帮我们判断今天 AI 配音能替掉哪一段、不能替掉哪一段。</p>
 <!-- DIAGRAM_START -->

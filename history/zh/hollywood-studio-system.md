@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1920
+year_end: 1955
+year_label: "1920s–1950s"
+circa: false
+era: "sound-color-studio"
+region: ["usa"]
+track: ["world-cinema"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：经典好莱坞的强大来自组织，而不是某个天才导演；制片厂把制作、发行、放映和明星合约连成一条流水线。</p>

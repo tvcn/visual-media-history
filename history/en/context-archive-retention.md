@@ -28,6 +28,14 @@ depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 content_type: historical-analysis
+year_start: 2024
+year_end: 2025
+year_label: "2020s"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["china"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <!-- DIAGRAM_START -->
 

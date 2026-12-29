@@ -28,6 +28,14 @@ depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 content_type: historical-analysis
+year_start: 1910
+year_end: 2024
+year_label: "1910s–2020s"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <p>Task: readers wondering why news video keeps getting shorter need a 10-minute comparison of length, sound and fact-checking across cinema newsreels, TV packages and vertical briefs.</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,14 @@ sources:
 - S43
 - S44
 content_type: historical-analysis
+year_start: 1968
+year_end: 2024
+year_label: "1968–2024"
+circa: false
+era: "video-digital"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <p>Old footage is restored, graded, subtitled and scored, then placed in a new film, and the audience assumes they are seeing "the image of the time". But restoration is already an edit: scratches removed, time removed; speed changed, motion changed. Archive ethics is not refusing to restore; it is letting the audience know what was restored.</p>
 <!-- DIAGRAM_START -->

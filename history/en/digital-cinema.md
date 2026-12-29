@@ -32,6 +32,15 @@ deep_minutes: 9
 related: [context.law.documentary-ethics, context.history.dslr-video, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1999
+year_end: 2012
+year_label: "1999–2012"
+circa: false
+era: "video-digital"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 70
 ---
 <p>Digital cinema turned distribution from film prints and shipping into encrypted files and server keys. Projectors, color standards and sound channels converged on a repeatable spec, and film gradually left daily exhibition.</p>
 <!-- DIAGRAM_START -->

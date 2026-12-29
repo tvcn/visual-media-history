@@ -35,6 +35,15 @@ sources:
 related: [context.history.china.new-era-1949, context.history.china.documentary, context.history.technicolor]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1978
+year_end: 1988
+year_label: "1978–1988"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 30
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-fifth-generation">
   <figcaption>Reading path for China’s Fifth Generation and the 1980s reinvention of film language: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

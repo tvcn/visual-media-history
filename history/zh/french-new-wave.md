@@ -28,6 +28,16 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1958
+year_end: 1964
+year_label: "1958–1964"
+circa: false
+era: "new-waves-blockbusters"
+region: ["france"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 10
+timeline_note: "影评人转行拍片：外景、手持、跳切与作者论改写电影语言。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：新浪潮不是一套滤镜，而是一群影评人用低成本、外景和现场感拍出的作者电影；它改变了“谁有资格拍电影”。</p>

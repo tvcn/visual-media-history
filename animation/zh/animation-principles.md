@@ -33,6 +33,14 @@ sources:
 related: [animation.history.history-cel-to-digital, animation.history.3d-pipeline, animation.history.china-sfm]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1930
+year_end: 1981
+year_label: "1930s–1981"
+circa: false
+era: "sound-color-studio"
+region: ["usa", "world"]
+track: ["animation"]
+timeline_node: false
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-principles">
   <figcaption>「动画十二法则与时间节奏」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

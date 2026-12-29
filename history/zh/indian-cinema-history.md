@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1913
+year_end: 2010
+year_label: "1913–2010s"
+circa: false
+era: "silent-cinema"
+region: ["india"]
+track: ["world-cinema"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：把印度电影等同于“宝莱坞”会漏掉大部分历史；印度有印地语、泰米尔语、泰卢固语、孟加拉语等多条工业与艺术传统。</p>

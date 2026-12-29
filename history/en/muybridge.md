@@ -34,6 +34,15 @@ deep_minutes: 9
 related: [context.literacy.news-video, context.history.photography.photo-history, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1878
+year_end: 1878
+year_label: "1878"
+circa: false
+era: "photography-moving-image"
+region: ["usa", "uk"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 20
 ---
 <p>Muybridge used multiple cameras in sequence to break a galloping horse into comparable instants. For the first time motion could be inspected frame by frame, feeding later cinema, animation and motion study.</p>
 <!-- DIAGRAM_START -->

@@ -33,6 +33,16 @@ deep_minutes: 9
 related: [context.history.16mm, context.history.photography.1839, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1956
+year_end: 1970
+year_label: "1956–1970s"
+circa: false
+era: "television-auteur"
+region: ["usa", "world"]
+track: ["technology", "media-viewing"]
+timeline_node: true
+timeline_order: 60
+timeline_note: "1956 年实用录像带出现，电视节目可以录、可以剪、可以重播。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>录像带让电视可以重播、可以归档、可以按节目单播出；拍摄不必同步直播，剪辑也不必在胶片上剪。它把“一次性的现场”变成“可以反复使用的素材”。</p>

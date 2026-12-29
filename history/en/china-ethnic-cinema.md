@@ -35,6 +35,14 @@ sources:
 related: [context.history.china.postwar-classics.en, context.history.china.fifth-generation.en, context.history.china.new-documentary.en]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1950
+year_end: 2010
+year_label: "1950s–2010s"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: false
 ---
 Starting with *Victory of the Mongolian People* in 1950, films about ethnic-minority life became a distinct and durable genre in Chinese cinema. They carried the political narrative of ethnic unity while also bringing borderland landscapes, songs, costumes and folk tales to mass audiences. From the 1980s, directors such as Tian Zhuangzhuang, Xie Fei and Wang Quan’an rewrote the genre through more personal perspectives.
 

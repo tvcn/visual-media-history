@@ -34,6 +34,16 @@ sources:
 related: [context.history.china.shanghai-silent, context.history.lumiere, context.history.edison-kinetoscope]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1905
+year_end: 1905
+year_label: "1905"
+circa: false
+era: "silent-cinema"
+region: ["china"]
+track: ["china-screen", "world-cinema"]
+timeline_node: true
+timeline_order: 30
+timeline_note: "丰泰照相馆拍摄谭鑫培《定军山》片段，中国电影从这里开始。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-cinema-1905">
   <figcaption>「1905 年《定军山》」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

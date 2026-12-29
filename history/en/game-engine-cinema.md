@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1993
+year_end: 2024
+year_label: "1993–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["technology"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Game engines change what the crew sees on set and when decisions are made; they move part of post-production onto the stage but do not remove post.</p>

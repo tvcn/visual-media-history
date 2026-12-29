@@ -34,6 +34,16 @@ sources:
 related: [context.history.china.left-wing, context.history.china.tv-1958, context.history.china.fifth-generation]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1949
+year_end: 1966
+year_label: "1949–1966"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 40
+timeline_note: "东北、北京、上海等国营制片厂建立，“十七年电影”形成自己的工业与语言。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-cinema-new-era-1949">
   <figcaption>「新中国电影与国营制片体系（1949–1966）」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

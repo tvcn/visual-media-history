@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1922
+year_end: 1969
+year_label: "1922–1960s"
+circa: false
+era: "silent-cinema"
+region: ["world"]
+track: ["world-cinema", "media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Documentary history changes who films, with what gear and to whom they answer; it is not a march toward objectivity, since every method carries the filmmaker’s position.</p>

@@ -34,6 +34,14 @@ sources:
 related: [animation.history.principles, animation.history.history-cel-to-digital, animation.history.history-stop-motion-evolution]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1995
+year_end: 2020
+year_label: "1995–2020"
+circa: false
+era: "video-digital"
+region: ["usa", "world"]
+track: ["animation", "technology"]
+timeline_node: false
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-3d-pipeline">
   <figcaption>Reading path for the 3D animation pipeline: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

@@ -33,6 +33,15 @@ sources:
 related: [animation.history.principles, animation.history.history-cel-to-digital, animation.history.history-stop-motion-evolution]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1995
+year_end: 2020
+year_label: "1995–2020"
+circa: false
+era: "video-digital"
+region: ["usa", "world"]
+track: ["animation", "technology"]
+timeline_node: false
+timeline_note: "从《玩具总动员》到实时渲染，建模、绑定、灯光与渲染组成 3D 管线。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-3d-pipeline">
   <figcaption>「3D 动画管线」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

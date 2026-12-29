@@ -28,6 +28,15 @@ deep_minutes: 10
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1994
+year_end: 1995
+year_label: "1994–1995"
+circa: false
+era: "video-digital"
+region: ["usa", "world"]
+track: ["animation", "technology"]
+timeline_node: true
+timeline_order: 60
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: CGI animation is not 2D with software; it turns animation into a pipeline of modelling, rigging, animation, simulation, lighting, rendering and compositing, where changes cascade into rework.</p>

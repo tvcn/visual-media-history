@@ -34,6 +34,16 @@ sources:
 related: [context.history.china.shanghai-silent, context.history.china.new-era-1949, context.history.china.documentary]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1930
+year_end: 1945
+year_label: "1930–1945"
+circa: false
+era: "sound-color-studio"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 30
+timeline_note: "《狂流》《神女》《马路天使》把社会现实拍进类型片，形成现实主义传统。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-left-wing-cinema">
   <figcaption>「1930 年代左翼电影与抗战影像」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

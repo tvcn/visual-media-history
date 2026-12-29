@@ -35,6 +35,15 @@ sources:
 related: [context.history.china.shanghai-silent, context.history.lumiere, context.history.edison-kinetoscope]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1905
+year_end: 1905
+year_label: "1905"
+circa: false
+era: "silent-cinema"
+region: ["china"]
+track: ["china-screen", "world-cinema"]
+timeline_node: true
+timeline_order: 30
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-cinema-1905">
   <figcaption>Reading path for 1905 Dingjunshan: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

@@ -33,6 +33,15 @@ deep_minutes: 9
 related: [context.literacy.media-literacy, context.history.montage, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1895
+year_end: 1895
+year_label: "1895"
+circa: false
+era: "silent-cinema"
+region: ["france"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 20
 ---
 <p>The Lumière train film brought the audience into a real space: fixed camera, full depth, movement from far to near. It proved cinema could record something happening, not only a stage performance.</p>
 <!-- DIAGRAM_START -->

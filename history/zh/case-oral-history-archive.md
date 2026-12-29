@@ -36,6 +36,14 @@ related:
 - tools.deep.deep-one-light-kit
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2024
+year_end: 2025
+year_label: "2020s"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["china"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 六位老人的口述史要在五天里完成录音、授权和归档，方言与家庭隐私都必须被认真处理。 现场条件写着：录音须在受访者家中完成且敏感家庭信息不得公开；现有资源约 17000 元预算、5 次排期、12 条镜头和 3 个岗位，最终交付是90 分钟口述史音频、转录稿与授权归档包。
 

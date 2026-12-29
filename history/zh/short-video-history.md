@@ -28,6 +28,16 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2011
+year_end: 2024
+year_label: "2011–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["china", "world"]
+track: ["media-viewing"]
+timeline_node: true
+timeline_order: 60
+timeline_note: "从 2011 年短视频应用到抖音/TikTok 推荐流，竖屏成为主流媒介。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：短视频不是“更短的视频”，而是推荐流、竖屏与创作者工具共同形成的新语法；平台决定观众看到什么。</p>

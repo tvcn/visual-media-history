@@ -34,6 +34,14 @@ sources:
 related: [context.history.china.postwar-classics, context.history.china.fifth-generation, context.history.china.new-documentary]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1950
+year_end: 2010
+year_label: "1950s–2010s"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: false
 ---
 从 1950 年《内蒙人民的胜利》开始，少数民族题材逐渐成为中国电影中一个稳定而特殊的类型。它既承担“民族团结”的政治叙事，也给边地风光、民族音乐、服饰与民间传说提供了进入大众银幕的通道。到了 1980 年代以后，田壮壮、谢飞、王全安等导演又用更个人化的视角重写这片题材。
 

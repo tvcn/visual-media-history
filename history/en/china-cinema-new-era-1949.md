@@ -35,6 +35,15 @@ sources:
 related: [context.history.china.left-wing, context.history.china.tv-1958, context.history.china.fifth-generation]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1949
+year_end: 1966
+year_label: "1949–1966"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 40
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-cinema-new-era-1949">
   <figcaption>Reading path for New China’s studio system, 1949–1966: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

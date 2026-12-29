@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1922
+year_end: 1969
+year_label: "1922–1960s"
+circa: false
+era: "silent-cinema"
+region: ["world"]
+track: ["world-cinema", "media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：纪录片史是“谁在拍、用什么设备、对谁负责”的变化，不是越来越接近客观真实；每一种方法都带着拍摄者的位置。</p>

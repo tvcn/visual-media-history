@@ -35,6 +35,15 @@ sources:
 related: [animation.history.china-sfm, animation.history.china-ink, animation.history.history-stop-motion-evolution]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1958
+year_end: 1980
+year_label: "1958–1980"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 100
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-paper-puppet">
   <figcaption>Reading path for paper-cut and puppet animation: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

@@ -33,6 +33,16 @@ deep_minutes: 9
 related: [context.history.vfx-history, context.history.video-tape, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1932
+year_end: 1955
+year_label: "1932–1955"
+circa: false
+era: "sound-color-studio"
+region: ["usa", "world"]
+track: ["technology", "world-cinema"]
+timeline_node: true
+timeline_order: 40
+timeline_note: "三色特艺彩色不是自然色，它把颜色变成奇观与卖点。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>特艺彩色把颜色变成可销售的奇观：红裙、蓝天、肤色都能成为海报卖点。它依赖分色底片和复杂洗印，成本高，却让“彩色”从技术实验变成主流叙事工具。</p>

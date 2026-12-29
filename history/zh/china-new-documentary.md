@@ -34,6 +34,16 @@ sources:
 related: [context.history.china-documentary-1990s.zh, context.history.china.ethnic-cinema, context.history.china.fifth-generation]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1988
+year_end: 1999
+year_label: "1988–1999"
+circa: false
+era: "video-digital"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: true
+timeline_order: 10
+timeline_note: "从《流浪北京》到《纪录片编辑室》，现场同期声与平视视角成为方法。"
 ---
 1990 年代前后，中国纪录片出现了一次明显的语言转向：解说过多、画面配诗的“专题片”逐渐让位于带着摄影机进入现场的记录方式——长时间跟拍、同期声、平视普通人的生活、允许作者保留个人视角。这一转向后来被称为“新纪录片运动”，并与电视栏目的开播互相推动。
 

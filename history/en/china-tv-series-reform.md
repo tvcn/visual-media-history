@@ -35,6 +35,15 @@ sources:
 related: [context.history.china.tv-1958.en, context.history.china.spring-gala.en, context.history.china.new-documentary.en]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1980
+year_end: 1999
+year_label: "1980–1999"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: true
+timeline_order: 40
 ---
 Between the 1980s and 1990s Chinese TV drama changed from a self-produced, self-broadcast programme into a market product with costs, advertising and rights trading. Episodes grew longer; genres expanded from single plays to family melodrama, urban romance, historical epics and sitcom; and the evening drama slot became a fixed ritual in living rooms across the country.
 

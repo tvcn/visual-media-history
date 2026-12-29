@@ -34,6 +34,16 @@ sources:
 related: [animation.history.china-1980s, animation.history.china-sfm, animation.history.principles]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1986
+year_end: 1999
+year_label: "1986–1990s"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 80
+timeline_note: "1986 年《葫芦兄弟》让中国动画从短片与长片走向电视系列与市场化。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-tv-series">
   <figcaption>「《葫芦兄弟》与电视动画」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

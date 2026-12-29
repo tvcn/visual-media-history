@@ -28,6 +28,15 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1967
+year_end: 1980
+year_label: "1967–1980"
+circa: false
+era: "new-waves-blockbusters"
+region: ["usa"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 20
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: New Hollywood was a reorganisation after the old studio system declined, not simply “the director returns”; it produced auteurs and also seeded the high-concept blockbuster.</p>

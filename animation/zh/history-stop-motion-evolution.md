@@ -27,6 +27,14 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: historical-analysis
+year_start: 1898
+year_end: 2010
+year_label: "1898–2010s"
+circa: false
+era: "silent-cinema"
+region: ["world"]
+track: ["animation", "technology"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：想了解定格动画拍摄方式变化的读者，需要在 10 分钟内看清手工逐帧、机械与电子控制、数字合成 3 个阶段的帧率选择、拍摄工具和检查重点。</p>

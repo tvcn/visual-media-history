@@ -34,6 +34,15 @@ deep_minutes: 9
 related: [context.literacy.edit-manipulation, context.law.insurance-equipment, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1891
+year_end: 1894
+year_label: "1891–1894"
+circa: false
+era: "photography-moving-image"
+region: ["usa"]
+track: ["technology", "world-cinema"]
+timeline_node: true
+timeline_order: 30
 ---
 <p>In 1894, Edison Kinetoscope showed a 50-foot film loop frame by frame inside a wooden cabinet to one viewer at a time; the first public parlour in New York had 10 machines.</p>
 <p>The Kinetoscope made cinema a coin-operated machine for one viewer, not a crowd in a theater. It established a private "lens-box-audience" relationship and exposed early cinema&#x27;s reliance on repeated action and short duration.</p>

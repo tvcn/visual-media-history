@@ -35,6 +35,15 @@ sources:
 related: [context.history.china-documentary-1990s.en, context.history.china.ethnic-cinema.en, context.history.china.fifth-generation.en]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1988
+year_end: 1999
+year_label: "1988–1999"
+circa: false
+era: "video-digital"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: true
+timeline_order: 10
 ---
 Around 1990 Chinese documentary underwent a visible shift in language: voice-over-heavy “special-topic” films gave way to cameras entering the field — long observation, sync sound, an equal gaze at ordinary life and room for the author’s own perspective. The shift was later called the “New Documentary movement”, and it fed on and was pushed by new TV slots.
 

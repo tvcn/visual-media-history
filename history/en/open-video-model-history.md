@@ -37,6 +37,15 @@ review_due: '2027-06-25'
 related: [context.history.ai-video-history, context.history.generative-vfx, context.literacy.ai-label-law]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2022
+year_end: 2025
+year_label: "2022–2025"
+circa: false
+era: "ai-generated-image"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 20
 ---
 <p>Open video generation did not appear on a single day. Three lines moved together: research papers turned video generation into a trainable engineering problem, open communities lowered the barrier with reproducible code, and model makers released billion-parameter weights under public licences between late 2024 and 2025. Keeping these lines apart makes marketing claims much easier to judge.</p>
 <!-- DIAGRAM_START -->

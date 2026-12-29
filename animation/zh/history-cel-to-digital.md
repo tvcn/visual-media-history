@@ -27,6 +27,14 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: historical-analysis
+year_start: 1937
+year_end: 2010
+year_label: "1937–2010s"
+circa: false
+era: "video-digital"
+region: ["world"]
+track: ["animation", "technology"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：想理解传统动画流程为何影响今天分工的读者，需要在 10 分钟内看清赛璐珞、扫描上色、全数码 3 个阶段各自的分层方式与交接文件。</p>

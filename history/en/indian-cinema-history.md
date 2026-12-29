@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1913
+year_end: 2010
+year_label: "1913–2010s"
+circa: false
+era: "silent-cinema"
+region: ["india"]
+track: ["world-cinema"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Equating Indian cinema with Bollywood misses most of its history; Hindi, Tamil, Telugu, Bengali and other industries each have their own traditions.</p>

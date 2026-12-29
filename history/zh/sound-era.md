@@ -34,6 +34,16 @@ review_due: '2027-05-29'
 related: [context.literacy.source-check, context.literacy.sponsorship-disclosure, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1927
+year_end: 1930
+year_label: "1927–1930"
+circa: false
+era: "sound-color-studio"
+region: ["usa", "world"]
+track: ["technology", "world-cinema"]
+timeline_node: true
+timeline_order: 10
+timeline_note: "1927 年有声片让电影从“看动作”变成“听人说话”，也重写了拍摄方式。"
 ---
 <p>有声片让对白成为叙事核心，也把摄影棚、录音设备和演员台词训练绑在一起。镜头不再能随意移动，因为早期麦克风会收到机器噪声；声音先限制了画面，后来才被画面驯服。</p>
 <!-- DIAGRAM_START -->

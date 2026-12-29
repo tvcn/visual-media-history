@@ -33,6 +33,14 @@ sources:
 - S22
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2020
+year_end: 2025
+year_label: "2020s"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <p>版权不是一句“已授权”；版权、合同和音乐许可要能对上使用场景、期限和地域。 本页把「copyright」「合同范围：把“再改一版”写进价格之前」「音乐授权：同步权、表演权与平台曲库」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

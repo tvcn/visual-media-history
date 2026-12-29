@@ -35,6 +35,14 @@ review_due: '2027-06-25'
 related: [context.history.sound-era, context.history.vfx-history, context.history.china-dubbing]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1930
+year_end: 2014
+year_label: "1930–2014"
+circa: false
+era: "sound-color-studio"
+region: ["world"]
+track: ["technology"]
+timeline_node: false
 ---
 <p>影院声音的升级经常被讲成“声道越来越多”，但真正变化的是三件事：声音放在哪（声道还是对象）、影院怎么回放（还音系统与校准）、制作端怎么验收（监听环境与交付标准）。把这三件事和年份对上，就能看懂为什么今天做短视频的人也需要懂一点沉浸声的常识。</p>
 <!-- DIAGRAM_START -->

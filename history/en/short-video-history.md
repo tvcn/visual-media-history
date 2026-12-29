@@ -28,6 +28,15 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2011
+year_end: 2024
+year_label: "2011–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["china", "world"]
+track: ["media-viewing"]
+timeline_node: true
+timeline_order: 60
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Short video is not just shorter video; recommendation feeds, vertical format and creation tools form a new grammar, and platforms decide what viewers see.</p>

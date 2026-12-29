@@ -35,6 +35,15 @@ sources:
 related: [context.history.china.tv-1958, context.history.china.fifth-generation, context.history.streaming]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1983
+year_end: 1983
+year_label: "1983"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: true
+timeline_order: 70
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-spring-festival-gala">
   <figcaption>Reading path for The 1983 Spring Festival Gala: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

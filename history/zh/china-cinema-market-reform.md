@@ -34,6 +34,16 @@ sources:
 - S-CH20
 - S-CH21
 source_kind: sourced
+year_start: 1993
+year_end: 2002
+year_label: "1993–2002"
+circa: false
+era: "video-digital"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 50
+timeline_note: "从 3 号文件到院线制，四次制度拆墙重塑中国电影发行放映。"
 ---
 <p>中国电影在 1990 年代经历的不是一次单纯“放开票价”的改革，而是发行权、放映组织、进口片结构和制片准入四条制度链条依次松动。它的起点是观众流失与制片厂亏损，终点是 2002 年 6 月 1 日首批 30 条院线挂牌。理解这条链，比记住“哪年引进大片”更能解释今天中国电影市场的结构。</p>
 

@@ -28,6 +28,16 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1990
+year_end: 2019
+year_label: "1990–2019"
+circa: false
+era: "video-digital"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 40
+timeline_note: "从光学标记、2002 年咕噜到 2009 年《阿凡达》，动作捕捉变成表演方法。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：动作捕捉不是“动画替代演员”，而是把演员的表演转成数据，再由动画、灯光与合成重新塑造；关键在于谁贡献了表演、如何署名与付费。</p>

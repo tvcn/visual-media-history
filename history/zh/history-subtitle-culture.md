@@ -27,6 +27,14 @@ depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 content_type: historical-analysis
+year_start: 1920
+year_end: 2024
+year_label: "1920s–2020s"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["technology", "media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：想知道自动字幕为何仍要人校对的读者，需要在 10 分钟内看清影院字幕、电视隐藏字幕、网络自动字幕 3 个阶段的制作方式与校对责任。</p>

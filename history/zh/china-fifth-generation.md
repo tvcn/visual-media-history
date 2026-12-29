@@ -34,6 +34,16 @@ sources:
 related: [context.history.china.new-era-1949, context.history.china.documentary, context.history.technicolor]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1978
+year_end: 1988
+year_label: "1978–1988"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 30
+timeline_note: "北京电影学院恢复招生后，《黄土地》《红高粱》用构图与色彩重构中国电影美学。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-fifth-generation">
   <figcaption>「第五代导演与 1980 年代电影语言革新」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

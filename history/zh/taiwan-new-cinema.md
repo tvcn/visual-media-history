@@ -28,6 +28,16 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1982
+year_end: 1984
+year_label: "1982–1984"
+circa: false
+era: "new-waves-blockbusters"
+region: ["taiwan"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 60
+timeline_note: "长镜头、自然光、非戏剧化叙事，把日常时间放回银幕。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：台湾新电影用克制的镜头与日常时间对抗强情节，它不是“慢”，而是让家庭关系与空间在镜头里慢慢显现。</p>

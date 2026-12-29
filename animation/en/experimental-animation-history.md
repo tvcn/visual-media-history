@@ -28,6 +28,14 @@ deep_minutes: 10
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1920
+year_end: 2010
+year_label: "1920s–2000s"
+circa: false
+era: "silent-cinema"
+region: ["world", "europe"]
+track: ["animation"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Experimental animation treats frame-by-frame work as drawing, sculpture and visual music; it explores motion, material and rhythm rather than character plot.</p>

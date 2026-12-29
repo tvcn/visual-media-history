@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1993
+year_end: 2024
+year_label: "1993–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["technology"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：游戏引擎改变的是“现场看到什么、什么时候决定”，它把部分后期工作提前到拍摄现场，但并没有消除后期。</p>

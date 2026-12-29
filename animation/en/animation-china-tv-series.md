@@ -35,6 +35,15 @@ sources:
 related: [animation.history.china-1980s, animation.history.china-sfm, animation.history.principles]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1986
+year_end: 1999
+year_label: "1986–1990s"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 80
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-tv-series">
   <figcaption>Reading path for Hulu Brothers and TV animation: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

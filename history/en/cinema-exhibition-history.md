@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1905
+year_end: 2024
+year_label: "1905–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Exhibition history is not just technology upgrading; it is a history of why viewers leave home. Space, sociability, format and release windows together set cinema’s value.</p>

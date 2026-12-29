@@ -33,6 +33,14 @@ sources:
 - S50
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1839
+year_end: 1895
+year_label: "1839–1895"
+circa: false
+era: "photography-moving-image"
+region: ["world"]
+track: ["technology"]
+timeline_node: false
 ---
 <p>影像史不是年份表；1839、1895 和摄影史放在一起，才看得出“记录”如何变成“叙事”。 本页把「1839」「1895」「photo-history」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DIAGRAM_START -->

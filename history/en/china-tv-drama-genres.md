@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1980
+year_end: 2015
+year_label: "1980–2015"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Genre change tracks broadcast systems: studio in-house production shaped the 1980s, separated production drove 1990s marketisation, and platform licensing brought niche and web drama in the 2010s.</p>

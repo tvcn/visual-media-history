@@ -33,6 +33,14 @@ sources:
 - S10
 - S14
 content_type: historical-analysis
+year_start: 1973
+year_end: 2024
+year_label: "1973–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <p>同一条 3 分钟片子，放在电视频道、视频网站和推荐流里，开头应该不一样。不是观众变了，是入口变了：频道靠节目单，网站靠搜索和列表，推荐流靠前三秒。平台史不是界面史，是观看条件的历史。</p>
 <!-- DIAGRAM_START -->

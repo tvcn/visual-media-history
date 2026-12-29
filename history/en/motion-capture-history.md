@@ -28,6 +28,15 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1990
+year_end: 2019
+year_label: "1990–2019"
+circa: false
+era: "video-digital"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 40
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Motion capture does not replace actors with animation; it turns performance into data that animation, lighting and compositing reshape. The key questions are who performed and how they are credited and paid.</p>

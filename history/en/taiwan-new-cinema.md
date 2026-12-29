@@ -28,6 +28,15 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1982
+year_end: 1984
+year_label: "1982–1984"
+circa: false
+era: "new-waves-blockbusters"
+region: ["taiwan"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 60
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Taiwan New Cinema used restrained cameras and everyday duration against strong plot; it is not merely slow, but lets family relations and space emerge inside the shot.</p>

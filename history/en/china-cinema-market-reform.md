@@ -34,6 +34,15 @@ sources:
 - S-CH20
 - S-CH21
 source_kind: sourced
+year_start: 1993
+year_end: 2002
+year_label: "1993–2002"
+circa: false
+era: "video-digital"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 50
 ---
 <p>Chinese cinema in the 1990s did not simply “free ticket prices.” Four institutional chains were loosened one after another: distribution rights, exhibition organisation, the structure of imported films and access to production. The starting pressure was collapsing audiences and loss-making studios; the end point was the first 30 cinema chains on 1 June 2002. Following that chain explains today’s market structure better than memorising the year “blockbusters arrived.”</p>
 

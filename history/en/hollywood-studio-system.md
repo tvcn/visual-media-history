@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1920
+year_end: 1955
+year_label: "1920s–1950s"
+circa: false
+era: "sound-color-studio"
+region: ["usa"]
+track: ["world-cinema"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Classical Hollywood was strong because of organisation, not one genius; studios linked production, distribution, exhibition and star contracts into a pipeline.</p>

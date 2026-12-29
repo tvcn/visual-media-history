@@ -33,6 +33,15 @@ deep_minutes: 9
 related: [context.history.sound-era, context.literacy.source-check, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2007
+year_end: 2020
+year_label: "2007–2020"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 30
 ---
 <p>The phone put camera, editing, upload and viewing into one device. The barrier dropped, and vertical framing, close distance and instant sharing became a new grammar that professional production had to answer.</p>
 <!-- DIAGRAM_START -->

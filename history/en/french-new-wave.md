@@ -28,6 +28,15 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1958
+year_end: 1964
+year_label: "1958–1964"
+circa: false
+era: "new-waves-blockbusters"
+region: ["france"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 10
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: The New Wave was not a filter; it was a group of critics making authored films cheaply on location and changing who was allowed to direct.</p>

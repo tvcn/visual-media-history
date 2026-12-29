@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1993
+year_end: 2017
+year_label: "1993–2017"
+circa: false
+era: "video-digital"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：电影节展不是“颁奖礼”，而是影片交易、首映、创投与城市文化交汇的场域；看影展要看它的单元、市场和观众。</p>

@@ -28,6 +28,16 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1945
+year_end: 1952
+year_label: "1945–1952"
+circa: false
+era: "television-auteur"
+region: ["italy"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 10
+timeline_note: "在废墟与街头拍普通人的事，新现实主义不是“写实滤镜”。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：新现实主义把镜头从摄影棚搬到战后街道，用普通人的处境替代明星情节，但它同样依赖制片条件与后期声音。</p>

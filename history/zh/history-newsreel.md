@@ -27,6 +27,14 @@ depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 content_type: historical-analysis
+year_start: 1910
+year_end: 2024
+year_label: "1910s–2020s"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：想理解新闻短片为何越剪越短的读者，需要在 10 分钟内对比影院新闻片、电视新闻条、竖屏快讯 3 个阶段的时长、声音和事实核实方式。</p>

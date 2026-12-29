@@ -28,6 +28,16 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1920
+year_end: 1927
+year_label: "1920–1927"
+circa: false
+era: "silent-cinema"
+region: ["germany"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 40
+timeline_note: "把心理画在布景与光影上，影响后来的黑色电影与恐怖片。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：表现主义不是“画得怪”，而是用变形空间、硬阴影和主观镜头把人物心理外化；它诞生于魏玛时期的制片条件与绘画传统。</p>

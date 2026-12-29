@@ -32,6 +32,16 @@ review_due: '2027-05-28'
 related: [context.literacy.algorithm-feed, context.history.animation.animation-history, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2014
+year_end: 2022
+year_label: "2014–2022"
+circa: false
+era: "ai-generated-image"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 10
+timeline_note: "GAN（2014）与 DDPM（2020）把生成变成一条可追溯的工程路线。"
 ---
 <!-- DIAGRAM_START -->
 ## 图解

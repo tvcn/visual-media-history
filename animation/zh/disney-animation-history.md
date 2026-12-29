@@ -28,6 +28,16 @@ deep_minutes: 10
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1928
+year_end: 1995
+year_label: "1928–1995"
+circa: false
+era: "sound-color-studio"
+region: ["usa"]
+track: ["animation", "world-cinema"]
+timeline_node: true
+timeline_order: 20
+timeline_note: "1928 年米奇有声短片起步，1937 年首部手绘长片确立歌舞结构。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：迪士尼的优势不只是画得好，而是把动画变成可复制的长片工业：故事板、歌舞段落、角色品牌与发行体系一起工作。</p>

@@ -35,6 +35,15 @@ sources:
 related: [context.history.china.new-era-1949, context.history.china.spring-gala, context.history.video-tape]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1958
+year_end: 1958
+year_label: "1958"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: true
+timeline_order: 90
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-tv-1958">
   <figcaption>Reading path for China’s TV launch in 1958: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

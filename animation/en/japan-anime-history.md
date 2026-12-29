@@ -28,6 +28,15 @@ deep_minutes: 10
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1963
+year_end: 1999
+year_label: "1963–1990s"
+circa: false
+era: "television-auteur"
+region: ["japan"]
+track: ["animation", "world-cinema"]
+timeline_node: true
+timeline_order: 130
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Anime’s global reach came from two capacities: TV limited animation kept costs low, while auteur studios built brands through dense drawing and world-building.</p>

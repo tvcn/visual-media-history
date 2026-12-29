@@ -33,6 +33,16 @@ sources:
 - S-CH20
 - S-CH21
 source_kind: sourced
+year_start: 1990
+year_end: 1999
+year_label: "1990–1999"
+circa: false
+era: "video-digital"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: true
+timeline_order: 30
+timeline_note: "《望长城》《纪录片编辑室》《生活空间》把镜头转向普通人的日常。"
 ---
 <p>1990 年代中国纪录片最明显的变化，不是题材突然变多，而是拍法变了：主持人走进现场找人物，摄影机跟着人走，声音录下现场原声，剪辑允许生活留下停顿和枝节。它同时发生在大型合拍片、地方电视台栏目和独立纪录片三条线上，并共同塑造了“平视普通人”的纪实美学。</p>
 

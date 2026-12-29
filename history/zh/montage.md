@@ -36,6 +36,16 @@ known_failures: 已知失败：公开案例信息不全；平台规格与片长�
 verified: 2026-11-22
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1920
+year_end: 1930
+year_label: "1920–1930"
+circa: false
+era: "silent-cinema"
+region: ["soviet-union", "world"]
+track: ["world-cinema", "technology"]
+timeline_node: true
+timeline_order: 50
+timeline_note: "两个不相干的镜头剪在一起，观众开始自己造因果。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>蒙太奇让两个镜头并置产生第三个意思：观众不是被动接收画面，而是在剪辑点之间建立因果。它把电影从“记录”推进到“论证”和“情绪构造”。</p>

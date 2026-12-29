@@ -32,6 +32,16 @@ deep_minutes: 9
 related: [context.literacy.media-literacy, context.history.montage, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1895
+year_end: 1895
+year_label: "1895"
+circa: false
+era: "silent-cinema"
+region: ["france"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 20
+timeline_note: "把机器带出棚外拍火车、工厂与街道，形成最早的可复制生产模式。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>卢米埃尔的“火车进站”把观众带进一个真实空间：镜头固定、景深完整、动作从远到近。它证明电影可以记录“正在发生的事”，而不只是舞台表演。</p>

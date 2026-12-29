@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1979
+year_end: 2010
+year_label: "1979–2010s"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Advertising and music video are the most market-facing branches of Chinese moving image, teaching audiences rhythm, songs and brands in 30 seconds to 4 minutes.</p>

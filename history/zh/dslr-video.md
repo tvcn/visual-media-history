@@ -33,6 +33,16 @@ deep_minutes: 9
 related: [context.history.edison-kinetoscope, context.literacy.edit-manipulation, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2008
+year_end: 2015
+year_label: "2008–2010s"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 40
+timeline_note: "2008 年单反开始拍视频，大传感器与可换镜头把“电影感”交到普通人手里。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>单反拍视频把大传感器、可换镜头和浅景深带到低成本制作。它让独立创作者第一次用一台相机同时拍照片和视频，也让“电影感”从设备门槛变成视觉选择。</p>

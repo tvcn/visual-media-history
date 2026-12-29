@@ -34,6 +34,16 @@ sources:
 related: [context.history.china.wartime-cinema, context.history.china.new-era-1949, context.history.china.fifth-generation]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1945
+year_end: 1949
+year_label: "1945–1949"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 20
+timeline_note: "《一江春水向东流》《小城之春》在通胀与器材短缺中完成中国电影叙事成熟。"
 ---
 1945 年抗战胜利后，上海影人从重庆等地返回，在通货膨胀、胶片短缺和审查压力中重新搭起制片公司。短短四年，却留下了《八千里路云和月》《一江春水向东流》《万家灯火》《小城之春》《生死恨》等一批在叙事、表演与镜头语言上都高度成熟的片子；这段时期也常被称为中国电影的“战后黄金时代”。
 

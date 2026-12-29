@@ -39,6 +39,14 @@ deep_minutes: 9
 related: [context.literacy.platform-rules, context.law.portrait-rights, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1839
+year_end: 2007
+year_label: "1839–2007"
+circa: false
+era: "photography-moving-image"
+region: ["world"]
+track: ["technology"]
+timeline_node: false
 ---
 <!-- DIAGRAM_START -->
 

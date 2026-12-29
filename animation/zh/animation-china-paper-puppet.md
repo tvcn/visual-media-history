@@ -34,6 +34,16 @@ sources:
 related: [animation.history.china-sfm, animation.history.china-ink, animation.history.history-stop-motion-evolution]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1958
+year_end: 1980
+year_label: "1958–1980"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 100
+timeline_note: "1958 年《猪八戒吃西瓜》把民间剪纸与木偶戏改造成逐格动画工艺。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-paper-puppet">
   <figcaption>「剪纸片与木偶片」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

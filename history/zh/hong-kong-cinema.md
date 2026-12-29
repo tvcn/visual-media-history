@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1950
+year_end: 1997
+year_label: "1950s–1997"
+circa: false
+era: "new-waves-blockbusters"
+region: ["hong-kong"]
+track: ["world-cinema"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：香港电影的力量来自高度工业化的类型生产与灵活的城市感受；它既输出功夫、警匪与喜剧，也不断在类型里改写身份议题。</p>

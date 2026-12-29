@@ -35,6 +35,15 @@ sources:
 related: [context.history.china.left-wing.en, context.history.china.postwar-classics.en, context.history.china-documentary-1990s.en]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1937
+year_end: 1945
+year_label: "1937–1945"
+circa: false
+era: "sound-color-studio"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 50
 ---
 After full-scale war broke out in 1937, Shanghai’s concentrated studio system collapsed almost overnight. Filmmakers moved west to Wuhan and Chongqing, north to Yan’an, or south to Hong Kong, while film stock, cameras and projection units became strategic goods. Wartime Chinese cinema is best understood not as a list of titles but as a production network torn apart and re-stitched by war.
 

@@ -28,6 +28,15 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1920
+year_end: 1927
+year_label: "1920–1927"
+circa: false
+era: "silent-cinema"
+region: ["germany"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 40
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Expressionism is not “weird drawings”; it externalises psychology through distorted space, hard shadows and subjective framing, born from Weimar production conditions and painting traditions.</p>

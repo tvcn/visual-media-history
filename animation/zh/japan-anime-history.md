@@ -28,6 +28,16 @@ deep_minutes: 10
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1963
+year_end: 1999
+year_label: "1963–1990s"
+circa: false
+era: "television-auteur"
+region: ["japan"]
+track: ["animation", "world-cinema"]
+timeline_node: true
+timeline_order: 130
+timeline_note: "1963 年电视有限动画起步，1984 年吉卜力与制作委员会制度成形。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：日本动画的全球影响力来自两种能力：电视有限动画用低帧数控制成本，作者工作室用高密度作画与世界观做品牌。</p>

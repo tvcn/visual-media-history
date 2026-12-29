@@ -35,6 +35,14 @@ review_due: '2027-06-25'
 related: [context.history.sound-era, context.history.vfx-history, context.history.china-dubbing]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1930
+year_end: 2014
+year_label: "1930–2014"
+circa: false
+era: "sound-color-studio"
+region: ["world"]
+track: ["technology"]
+timeline_node: false
 ---
 <p>Cinema sound upgrades are often told as "more channels", but three things actually changed: where sound is placed (channels or objects), how cinemas play it back (sound systems and calibration), and how producers accept it (monitoring rooms and delivery specs). Match these three to dates and it becomes clear why even short-video makers benefit from understanding immersive sound.</p>
 <!-- DIAGRAM_START -->

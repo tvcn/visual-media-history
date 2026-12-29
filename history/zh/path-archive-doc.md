@@ -27,6 +27,14 @@ depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 content_type: historical-analysis
+year_start: 2024
+year_end: 2025
+year_label: "2020s"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["china"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务：第一次做档案短片的创作者要在 10 天内完成 3 分钟成片，按选题、授权、解说、粗剪、交付 5 个阶段各交 1 件文件，并逐条登记素材许可。</p>

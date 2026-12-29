@@ -28,6 +28,15 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1945
+year_end: 1952
+year_label: "1945–1952"
+circa: false
+era: "television-auteur"
+region: ["italy"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 10
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Neorealism moved the camera from studios to post-war streets and replaced star plots with ordinary circumstances, while still depending on production conditions and post-sync sound.</p>

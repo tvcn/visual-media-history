@@ -35,6 +35,15 @@ sources:
 related: [context.history.china.1905, context.history.china.left-wing, context.history.sound-era]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1922
+year_end: 1931
+year_label: "1922–1931"
+circa: false
+era: "silent-cinema"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 60
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-cinema-shanghai-silent">
   <figcaption>Reading path for shanghai’s silent era: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

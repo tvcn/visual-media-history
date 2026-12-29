@@ -34,6 +34,16 @@ sources:
 related: [animation.history.china-sfm, animation.history.china-ink, animation.history.china-1980s]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1961
+year_end: 1979
+year_label: "1961–1979"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 120
+timeline_note: "《大闹天宫》与《哪吒闹海》把手绘长片推到中国动画的美学高峰。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-havoc-nezha">
   <figcaption>「《大闹天宫》与《哪吒闹海》」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

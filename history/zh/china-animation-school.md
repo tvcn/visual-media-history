@@ -34,6 +34,16 @@ sources:
 - S-CH20
 - S-CH21
 source_kind: sourced
+year_start: 1957
+year_end: 1979
+year_label: "1957–1979"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 70
+timeline_note: "上海美术电影制片厂建厂，水墨、剪纸与手绘长片形成“中国动画学派”。"
 ---
 <p>“中国动画学派”常被概括成“水墨加京剧”，但真正支撑它成立的是 1957 年之后形成的一套制作机制：专业厂集中人才、按片种试制新工艺、在计划生产里保留创作实验，再把民族美术语言转成可量产的动画流程。本文用 1957、1961、1979 三个节点，把机构、工艺与作品放回同一条时间线上。</p>
 

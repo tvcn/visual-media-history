@@ -35,6 +35,15 @@ review_due: '2027-05-29'
 related: [context.literacy.source-check, context.literacy.sponsorship-disclosure, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1927
+year_end: 1930
+year_label: "1927–1930"
+circa: false
+era: "sound-color-studio"
+region: ["usa", "world"]
+track: ["technology", "world-cinema"]
+timeline_node: true
+timeline_order: 10
 ---
 <p>Sound film made dialogue central and tied the stage, recording gear and actor vocal training together. Cameras lost freedom because early microphones picked up machine noise; sound constrained the image before the image tamed sound.</p>
 <!-- DIAGRAM_START -->

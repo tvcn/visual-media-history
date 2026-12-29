@@ -34,6 +34,14 @@ sources:
 related: [animation.history.history-cel-to-digital, animation.history.3d-pipeline, animation.history.china-sfm]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1930
+year_end: 1981
+year_label: "1930s–1981"
+circa: false
+era: "sound-color-studio"
+region: ["usa", "world"]
+track: ["animation"]
+timeline_node: false
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-principles">
   <figcaption>Reading path for the twelve principles and timing: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

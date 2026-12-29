@@ -34,6 +34,14 @@ deep_minutes: 9
 related: [context.history.video-tape, context.history.16mm, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1933
+year_end: 2010
+year_label: "1933–2010"
+circa: false
+era: "sound-color-studio"
+region: ["world"]
+track: ["technology"]
+timeline_node: false
 ---
 <p>Effects moved from glass paintings, miniatures and optical compositing to digital matte painting, CG and real-time engines. The tools changed; the core did not: shoot a believable plate, then make the composite obey the same light, shadow, haze and lens.</p>
 <!-- DIAGRAM_START -->

@@ -28,6 +28,14 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: historical-analysis
+year_start: 1937
+year_end: 2010
+year_label: "1937–2010s"
+circa: false
+era: "video-digital"
+region: ["world"]
+track: ["animation", "technology"]
+timeline_node: false
 ---
 <p>Task: for readers who want to see why traditional animation workflow still shapes today's roles, this page compares layering and handoff files across cel, scan-and-paint and fully digital eras in 10 minutes.</p>
 <!-- DIAGRAM_START -->

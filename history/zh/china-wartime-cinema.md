@@ -34,6 +34,16 @@ sources:
 related: [context.history.china.left-wing, context.history.china.postwar-classics, context.history.china-documentary-1990s.zh]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1937
+year_end: 1945
+year_label: "1937–1945"
+circa: false
+era: "sound-color-studio"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 50
+timeline_note: "上海影人西迁，武汉、重庆与延安成为多中心，战争重排中国电影机构与题材。"
 ---
 1937 年全面抗战爆发后，上海原本集中的制片体系迅速瓦解。电影人一部分向西撤往武汉、重庆，一部分北上延安，一部分南下香港；资金、胶片、摄影机和放映队都成了战略物资。理解战时中国电影，关键不是背一串片名，而是看清这张被战争撕开又重新拼起的制作网络。
 

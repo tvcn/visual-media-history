@@ -35,6 +35,14 @@ sources:
 related: [context.history.china.left-wing, context.history.china.fifth-generation, context.history.history-newsreel]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1905
+year_end: 2020
+year_label: "1905–2020"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: false
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-documentary">
   <figcaption>Reading path for chinese documentary: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

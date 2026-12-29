@@ -33,6 +33,16 @@ deep_minutes: 9
 related: [context.history.sound-era, context.literacy.source-check, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2007
+year_end: 2020
+year_label: "2007–2020"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 30
+timeline_note: "2007 年手机把拍照变成默认动作，拍摄从事件变成日常。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>手机把摄影机、剪辑、上传和观看放进同一个设备。拍摄门槛降低的同时，竖屏、近距离和即时分享成为新的语法，专业制作也不得不回应这种观看方式。</p>

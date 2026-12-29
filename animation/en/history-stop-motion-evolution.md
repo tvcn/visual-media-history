@@ -28,6 +28,14 @@ depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 content_type: historical-analysis
+year_start: 1898
+year_end: 2010
+year_label: "1898–2010s"
+circa: false
+era: "silent-cinema"
+region: ["world"]
+track: ["animation", "technology"]
+timeline_node: false
 ---
 <p>Task: readers curious about how stop-motion capture changed need a 10-minute view of frame rate choices, capture tools and check priorities across manual posing, electronic control and digital compositing.</p>
 <!-- DIAGRAM_START -->

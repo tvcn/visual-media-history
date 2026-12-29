@@ -34,6 +34,16 @@ sources:
 related: [animation.history.china-havoc-nezha, animation.history.china-tv-series, animation.history.china-sfm]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1980
+year_end: 1989
+year_label: "1980–1989"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 50
+timeline_note: "《九色鹿》《三个和尚》《天书奇谭》让改革开放初期的美影厂风格百花齐放。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-1980s">
   <figcaption>「1980 年代动画多元风格」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

@@ -28,6 +28,15 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1990
+year_end: 1999
+year_label: "1990s"
+circa: false
+era: "video-digital"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 20
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: The Sixth Generation was not one group but a 1990s cohort making low-budget, independently financed films about city margins; they brought marginal youth and county towns to the screen.</p>

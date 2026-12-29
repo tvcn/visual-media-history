@@ -36,6 +36,16 @@ review_due: '2027-03-27'
 related: [context.history.china-short-film, context.literacy.ai-label-law, context.literacy.deep-ai-regulation]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2022
+year_end: 2025
+year_label: "2022–2025"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: true
+timeline_order: 70
+timeline_note: "微短剧四年走完野蛮生长到分类分层监管，2024 年市场规模 504.4 亿元。"
 ---
 <p>微短剧是近年中国视听行业变化最快的品类：每集 1 至 2 分钟、竖屏、强钩子的形式，在几年内从小程序投流生意长成了千亿级市场，也迅速被纳入分类分层的审核与备案体系。它的历史只有几年，但监管、平台与商业模式三条线已经交错了好几轮，值得单独记一笔。</p>
 <!-- DIAGRAM_START -->

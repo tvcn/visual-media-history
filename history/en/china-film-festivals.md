@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1993
+year_end: 2017
+year_label: "1993–2017"
+circa: false
+era: "video-digital"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Film festivals are not award shows; they connect sales, premieres, project markets and urban culture. Read their sections, markets and audiences.</p>

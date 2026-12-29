@@ -35,6 +35,15 @@ sources:
 related: [animation.history.china-sfm, animation.history.china-ink, animation.history.china-1980s]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1961
+year_end: 1979
+year_label: "1961–1979"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 120
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-havoc-nezha">
   <figcaption>Reading path for Havoc in Heaven and Nezha Conquers the Dragon King: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

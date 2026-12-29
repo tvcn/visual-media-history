@@ -34,6 +34,14 @@ sources:
 related: [context.history.china.left-wing, context.history.china.fifth-generation, context.history.history-newsreel]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1905
+year_end: 2020
+year_label: "1905–2020"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: false
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-documentary">
   <figcaption>「中国纪录片」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

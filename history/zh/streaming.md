@@ -33,6 +33,16 @@ deep_minutes: 9
 related: [context.history.technicolor, context.history.vfx-history, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2007
+year_end: 2020
+year_label: "2007–2020"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: true
+timeline_order: 20
+timeline_note: "流媒体把观看从频道时间表变成一张列表，片长和开头都被重新设计。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>流媒体把观看从“频道和时间表”变成“列表和推荐”。片头、首帧、标题和元数据开始决定观众是否点开；发行不再只靠院线和电视窗口。</p>

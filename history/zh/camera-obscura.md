@@ -34,6 +34,16 @@ known_failures: 已知失败：公开案例信息不全；平台规格与片长�
 verified: 2026-11-22
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1500
+year_end: 1838
+year_label: "1500–1838"
+circa: true
+era: "prehistory-camera-obscura"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 10
+timeline_note: "暗箱把光变成可以描摹的图像——摄影术之前最后的光学准备。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>暗箱证明图像可以先被投影、再被描绘或记录。它把“观看”变成一个可以被装置化的过程，为镜头、取景和后来的摄影提供了物理基础。</p>

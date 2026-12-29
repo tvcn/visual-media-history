@@ -33,6 +33,16 @@ deep_minutes: 9
 related: [context.literacy.news-video, context.history.photography.photo-history, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1878
+year_end: 1878
+year_label: "1878"
+circa: false
+era: "photography-moving-image"
+region: ["usa", "uk"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 20
+timeline_note: "一排相机拆开马跑的动作，人第一次看见肉眼来不及看的瞬间。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>迈布里奇用多台相机连续拍摄，把奔跑的马拆成可比较的瞬间。它第一次让“运动”可以被逐帧检查，也为后来的电影、动画和运动研究提供了参考。</p>

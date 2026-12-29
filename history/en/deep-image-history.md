@@ -33,6 +33,14 @@ sources:
 - S50
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1839
+year_end: 1895
+year_label: "1839–1895"
+circa: false
+era: "photography-moving-image"
+region: ["world"]
+track: ["technology"]
+timeline_node: false
 ---
 <p>Image history is not a year list; 1839, 1895 and photography together show how recording became narrative. This page joins 1839, 1895 and photo-history into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DIAGRAM_START -->

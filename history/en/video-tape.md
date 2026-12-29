@@ -34,6 +34,15 @@ deep_minutes: 9
 related: [context.history.16mm, context.history.photography.1839, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1956
+year_end: 1970
+year_label: "1956–1970s"
+circa: false
+era: "television-auteur"
+region: ["usa", "world"]
+track: ["technology", "media-viewing"]
+timeline_node: true
+timeline_order: 60
 ---
 <p>Video tape let television replay, archive and schedule programs; shooting no longer had to be live, and editing no longer had to happen on film. It turned a one-time event into reusable material.</p>
 <!-- DIAGRAM_START -->

@@ -36,6 +36,14 @@ review_due: '2027-06-25'
 related: [context.history.china-microdrama, context.history.china-cinema-market-reform, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1990
+year_end: 2024
+year_label: "1990s–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: false
 ---
 <p>In China the word "short film" is used loosely: graduation films from film academies, competition entries under 30 minutes, branded commercials, and vertical micro-dramas on apps are all called shorts. They travel through completely different distribution channels and are judged by different standards. Keep the lines apart, or you end up judging festival shorts by view counts and commercial micro-dramas by arthouse taste.</p>
 <!-- DIAGRAM_START -->

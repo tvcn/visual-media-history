@@ -36,6 +36,15 @@ review_due: '2027-06-25'
 related: [context.history.vfx-history, context.history.open-video-model-history, context.literacy.ai-label-law]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2023
+year_end: 2024
+year_label: "2023–2024"
+circa: false
+era: "ai-generated-image"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 30
 ---
 <p>Generative methods entered film post-production through patching and erasing before they were used to remake whole scenes. Documented public cases usually treat generated output as one layer of material that artists, compositors and colourists bring back into the existing pipeline by hand. Disputes tend to arise not from the tool itself but from missing disclosure, missing records, or generated images standing in for work that should have been done by people.</p>
 <!-- DIAGRAM_START -->

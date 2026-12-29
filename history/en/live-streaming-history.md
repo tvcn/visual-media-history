@@ -28,6 +28,15 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2005
+year_end: 2024
+year_label: "2005–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world", "china"]
+track: ["media-viewing"]
+timeline_node: true
+timeline_order: 50
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Live streaming is defined less by real time than by live interaction and a tipping or transaction loop; each format rests on different revenue and rights structures.</p>

@@ -28,6 +28,15 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2002
+year_end: 2020
+year_label: "2002–2020"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 10
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: The Chinese blockbuster era came from marketisation and cinema expansion; box-office leaps show industrial scale, not automatically artistic quality.</p>

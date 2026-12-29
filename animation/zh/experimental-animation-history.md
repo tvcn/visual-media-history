@@ -28,6 +28,14 @@ deep_minutes: 10
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1920
+year_end: 2010
+year_label: "1920s–2000s"
+circa: false
+era: "silent-cinema"
+region: ["world", "europe"]
+track: ["animation"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：实验动画把逐帧当成绘画、雕刻与音乐的可视化工具；它不追求角色叙事，而探索运动、材料与节奏本身。</p>

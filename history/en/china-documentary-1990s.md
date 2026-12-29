@@ -33,6 +33,15 @@ sources:
 - S-CH20
 - S-CH21
 source_kind: sourced
+year_start: 1990
+year_end: 1999
+year_label: "1990–1999"
+circa: false
+era: "video-digital"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: true
+timeline_order: 30
 ---
 <p>The clearest change in 1990s Chinese documentary was not a sudden expansion of subject matter but a shift in method: hosts entered locations to find people, cameras followed them, sync sound captured what was said on site, and editing allowed everyday pauses and loose ends to remain. This happened across three tracks at once — large co-productions, regional and national TV slots, and independent films — and together they made “looking at ordinary people as equals” a working documentary language.</p>
 

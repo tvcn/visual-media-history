@@ -34,6 +34,15 @@ deep_minutes: 9
 related: [context.history.technicolor, context.history.vfx-history, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2007
+year_end: 2020
+year_label: "2007–2020"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: true
+timeline_order: 20
 ---
 <p>Streaming turned viewing from channels and schedules into lists and recommendations. Titles, first frames, artwork and metadata began deciding whether anyone clicked; distribution no longer depended only on cinemas and TV windows.</p>
 <!-- DIAGRAM_START -->

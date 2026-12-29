@@ -28,6 +28,16 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1967
+year_end: 1980
+year_label: "1967–1980"
+circa: false
+era: "new-waves-blockbusters"
+region: ["usa"]
+track: ["world-cinema"]
+timeline_node: true
+timeline_order: 20
+timeline_note: "青年观众、作者导演与类型翻新，旧片厂被新电影改写。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：新好莱坞是旧制片厂体系衰退后的一次重组，不是简单的“导演回归”；它既带来作者电影，也孕育了后来高概念大片。</p>

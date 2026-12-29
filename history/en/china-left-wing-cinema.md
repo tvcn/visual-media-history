@@ -35,6 +35,15 @@ sources:
 related: [context.history.china.shanghai-silent, context.history.china.new-era-1949, context.history.china.documentary]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1930
+year_end: 1945
+year_label: "1930–1945"
+circa: false
+era: "sound-color-studio"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 30
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-left-wing-cinema">
   <figcaption>Reading path for Left-wing and wartime cinema in 1930s China: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

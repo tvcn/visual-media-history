@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1950
+year_end: 1997
+year_label: "1950s–1997"
+circa: false
+era: "new-waves-blockbusters"
+region: ["hong-kong"]
+track: ["world-cinema"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Hong Kong cinema drew strength from industrial genre production and a flexible urban feeling; it exported kung fu, crime and comedy while rewriting identity inside genre.</p>

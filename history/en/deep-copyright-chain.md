@@ -33,6 +33,14 @@ sources:
 - S22
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2020
+year_end: 2025
+year_label: "2020s"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <p>Before publishing, record the copyright chain for the shoot: the script, the camera footage, the music cue and the performer release, then check each licence date against the delivery deadline.</p>
 <p>Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory. This page joins copyright, Contract Scope: Price the "One More Revision" Before It Happens and Music Licensing: Sync, Performance, and Platform Libraries into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>

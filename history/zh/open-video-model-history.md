@@ -37,6 +37,16 @@ review_due: '2027-06-25'
 related: [context.history.ai-video-history, context.history.generative-vfx, context.literacy.ai-label-law]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2022
+year_end: 2025
+year_label: "2022–2025"
+circa: false
+era: "ai-generated-image"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 20
+timeline_note: "2022 扩散模型进入视频，2025 年 7 月 Wan 2.2 以 Apache 2.0 开源。"
 ---
 <p>开源视频生成模型不是某一天突然出现的。它沿着三条线推进：研究论文把视频生成变成可训练的工程问题，开源社区用可复现的代码降低门槛，模型厂商在 2024 年底到 2025 年把十亿参数级模型放到公开许可下。把这三条线分开看，就不容易被“最强模型”之类的宣传词带偏。</p>
 <!-- DIAGRAM_START -->

@@ -34,6 +34,15 @@ deep_minutes: 9
 related: [context.history.vfx-history, context.history.video-tape, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1932
+year_end: 1955
+year_label: "1932–1955"
+circa: false
+era: "sound-color-studio"
+region: ["usa", "world"]
+track: ["technology", "world-cinema"]
+timeline_node: true
+timeline_order: 40
 ---
 <p>Technicolor three-strip camera split light into red, green and blue negatives; the 1935 feature Becky Sharp was the first film released in the process.</p>
 <p>Technicolor turned color into a marketable spectacle: a red dress, a blue sky and skin tone could sell a poster. It depended on separation negatives and complex printing; expensive, but it moved color from experiment to mainstream storytelling.</p>

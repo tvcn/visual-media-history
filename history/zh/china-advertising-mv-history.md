@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1979
+year_end: 2010
+year_label: "1979–2010s"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：广告与 MV 是中国影像工业里最贴近市场的一支；它们用 30 秒到 4 分钟训练了观众对节奏、歌曲与品牌的记忆。</p>

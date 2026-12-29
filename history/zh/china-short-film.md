@@ -36,6 +36,14 @@ review_due: '2027-06-25'
 related: [context.history.china-microdrama, context.history.china-cinema-market-reform, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1990
+year_end: 2024
+year_label: "1990s–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: false
 ---
 <p>“短片”在中国常被混着用：电影学院的毕业作业、影展里 30 分钟以内的竞赛片、品牌拍的广告短片、平台上的竖屏微短剧，都有人叫它短片。但它们走的是完全不同的发行渠道，评价标准也不同。不先把线分清，就会用“播放量”去评价影展短片，或者用“艺术性”去要求商业微短剧。</p>
 <!-- DIAGRAM_START -->

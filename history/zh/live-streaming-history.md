@@ -28,6 +28,16 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2005
+year_end: 2024
+year_label: "2005–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world", "china"]
+track: ["media-viewing"]
+timeline_node: true
+timeline_order: 50
+timeline_note: "从秀场打赏到 Twitch 游戏直播、电商直播与赛事版权。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：直播的核心不是“实时”，而是实时互动与打赏/交易闭环；不同内容形态靠不同的变现与版权结构支撑。</p>

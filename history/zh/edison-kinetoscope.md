@@ -33,6 +33,16 @@ deep_minutes: 9
 related: [context.literacy.edit-manipulation, context.law.insurance-equipment, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1891
+year_end: 1894
+year_label: "1891–1894"
+circa: false
+era: "photography-moving-image"
+region: ["usa"]
+track: ["technology", "world-cinema"]
+timeline_node: true
+timeline_order: 30
+timeline_note: "活动电影放映机把影像装进盒子，一次只给一个人看。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>Kinetoscope 把电影变成一个人投币观看的机器，而不是一群人坐在剧场里。它确立了“镜头—柜体—观众”的私密观看关系，也暴露了早期电影对重复动作和短时长的依赖。</p>

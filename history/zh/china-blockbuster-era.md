@@ -28,6 +28,16 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2002
+year_end: 2020
+year_label: "2002–2020"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 10
+timeline_note: "2002 年《英雄》开启中国商业大片时代，市场化与档期营销成为工业标准。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：中国大片时代是电影市场化与院线扩张的产物；票房飞跃说明产业规模，但不自动等于单部影片的艺术质量。</p>

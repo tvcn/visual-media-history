@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1905
+year_end: 2024
+year_label: "1905–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：影院史不是技术升级史，而是“观众为什么出门看”的历史：空间、社交、格式与窗口期一起决定影院价值。</p>

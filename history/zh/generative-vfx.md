@@ -36,6 +36,16 @@ review_due: '2027-06-25'
 related: [context.history.vfx-history, context.history.open-video-model-history, context.literacy.ai-label-law]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2023
+year_end: 2024
+year_label: "2023–2024"
+circa: false
+era: "ai-generated-image"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 30
+timeline_note: "从《犬与少年》的 AI 背景画到 2024 年插卡争议，生成式后期进入披露与留证阶段。"
 ---
 <p>生成式方法进入影视后期，先从“补”和“擦”开始，而不是“重拍整场”。真正有记录的公开案例，往往把生成结果当成一层素材，再由美术、合成与调色人员手工接回原流程；问题也多发在这里——观众不接受的通常不是工具本身，而是没有说明、没有留证、或者用生成图替代本该由人完成的工作。</p>
 <!-- DIAGRAM_START -->

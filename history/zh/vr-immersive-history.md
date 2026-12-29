@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1960
+year_end: 2024
+year_label: "1960–2024"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：沉浸影像每次热潮都由硬件推动，但叙事一直受同一组问题限制：观众看哪、看多久、会不会晕。</p>

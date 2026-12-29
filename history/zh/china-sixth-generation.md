@@ -28,6 +28,16 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1990
+year_end: 1999
+year_label: "1990s"
+circa: false
+era: "video-digital"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 20
+timeline_note: "第六代导演以独立制作把镜头对准城市边缘与个人经验。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：第六代不是统一团体，而是 1990 年代一批以低成本、独立融资和城市经验拍片的导演；他们让边缘青年与县城进入银幕。</p>

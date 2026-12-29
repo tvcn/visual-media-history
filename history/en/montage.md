@@ -38,6 +38,15 @@ known_failures: 'Known failures: public case data is incomplete; platform specs 
 verified: 2026-11-22
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1920
+year_end: 1930
+year_label: "1920–1930"
+circa: false
+era: "silent-cinema"
+region: ["soviet-union", "world"]
+track: ["world-cinema", "technology"]
+timeline_node: true
+timeline_order: 50
 ---
 <p>Montage made two shots produce a third meaning: the viewer is not passively receiving images but building cause and effect across the cut. It moved cinema from recording toward argument and emotional construction.</p>
 <!-- DIAGRAM_START -->

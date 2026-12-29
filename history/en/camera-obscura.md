@@ -37,6 +37,15 @@ known_failures: 'Known failures: public case data is incomplete; platform specs 
 verified: 2026-11-22
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1500
+year_end: 1838
+year_label: "1500–1838"
+circa: true
+era: "prehistory-camera-obscura"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 10
 ---
 <p>The camera obscura proved an image could be projected before it was drawn or recorded. It turned viewing into a process that could be built as a device, laying the physical basis for lenses, framing and photography.</p>
 <!-- DIAGRAM_START -->

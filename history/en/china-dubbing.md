@@ -35,6 +35,15 @@ review_due: '2027-06-25'
 related: [context.literacy.literacy-synthetic-voice, context.history.sound-era, context.literacy.ai-label-law]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1949
+year_end: 2021
+year_label: "1949–2021"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["china-screen", "technology"]
+timeline_node: true
+timeline_order: 30
 ---
 <p>Dubbing in China has a history of its own: not simply translating dialogue, but a full craft of watching the original, counting lip movements, rewriting lines to fit, and then performing them. Understanding this craft matters more than memorising famous lines: it shows where the bar for voice work sits, and what AI voices can and cannot replace today.</p>
 <!-- DIAGRAM_START -->

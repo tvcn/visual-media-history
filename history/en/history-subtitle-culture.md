@@ -28,6 +28,14 @@ depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 content_type: historical-analysis
+year_start: 1920
+year_end: 2024
+year_label: "1920s–2020s"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["technology", "media-viewing"]
+timeline_node: false
 ---
 <p>Task: for readers wondering why automatic captions still need human review, compare production method and proofreading responsibility across cinema titles, TV closed captions and online automatic captions.</p>
 <!-- DIAGRAM_START -->

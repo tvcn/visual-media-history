@@ -34,6 +34,16 @@ sources:
 related: [context.history.china.new-era-1949, context.history.china.spring-gala, context.history.video-tape]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1958
+year_end: 1958
+year_label: "1958"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: true
+timeline_order: 90
+timeline_note: "北京电视台 5 月试播、9 月 2 日正式播出，中国电视从简陋演播室起步。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-tv-1958">
   <figcaption>「1958 年中国电视开播」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

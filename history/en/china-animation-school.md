@@ -34,6 +34,15 @@ sources:
 - S-CH20
 - S-CH21
 source_kind: sourced
+year_start: 1957
+year_end: 1979
+year_label: "1957–1979"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 70
 ---
 <p>“The Chinese animation school” is often reduced to “ink-wash painting plus Peking opera.” What actually made it possible was a production system built after 1957: a specialised studio that pooled artists and technicians, tried out new craft processes, and turned traditional visual languages into repeatable frame-by-frame workflows. This guide follows three dated milestones — 1957, 1961 and 1979 — and keeps institutions, craft and films on the same timeline.</p>
 

@@ -34,6 +34,16 @@ sources:
 related: [context.history.china.tv-1958, context.history.china.spring-gala, context.history.china.new-documentary]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1980
+year_end: 1999
+year_label: "1980–1999"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: true
+timeline_order: 40
+timeline_note: "从《敌营十八年》到《渴望》，电视剧在改革开放中成为全民叙事。"
 ---
 1980 年代到 1990 年代，电视剧从电视台自制自播的“节目”变成一项有成本、有广告、有交易的市场产品。它的集数越来越长，题材从单本剧扩展到家庭伦理、都市情感、历史演义与情景喜剧，并成为每晚客厅里的“法定时间”。
 

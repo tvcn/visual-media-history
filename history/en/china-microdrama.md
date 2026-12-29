@@ -36,6 +36,15 @@ review_due: '2027-03-27'
 related: [context.history.china-short-film, context.literacy.ai-label-law, context.literacy.deep-ai-regulation]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2022
+year_end: 2025
+year_label: "2022–2025"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: true
+timeline_order: 70
 ---
 <p>Micro-drama is the fastest-changing category in Chinese audiovisual media in recent years. Episodes of one to two minutes, shot vertically with hard hooks, grew from an ad-funded mini-program business into a market worth over a hundred billion yuan, and were quickly brought into a tiered review and filing system. Its history is only a few years long, yet regulation, platforms and business models have already crossed several rounds.</p>
 <!-- DIAGRAM_START -->

@@ -35,6 +35,15 @@ sources:
 related: [animation.history.china-sfm, animation.history.china-paper-puppet, animation.history.china-havoc-nezha]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1960
+year_end: 1988
+year_label: "1960–1988"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 110
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-ink">
   <figcaption>Reading path for ink-wash animation: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

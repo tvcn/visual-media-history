@@ -35,6 +35,15 @@ sources:
 related: [context.history.china.wartime-cinema.en, context.history.china.new-era-1949.en, context.history.china.fifth-generation.en]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1945
+year_end: 1949
+year_label: "1945–1949"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 20
 ---
 After Japan’s surrender in 1945, Shanghai filmmakers returned from Chongqing and rebuilt production companies amid inflation, scarce film stock and censorship. In only four years they produced *Eight Thousand Li of Cloud and Moon*, *The Spring River Flows East*, *Myriads of Lights*, *Spring in a Small Town* and *Sing-Song Girl Red Peony* — films whose narrative craft, performance and camera language are still studied. This short period is often called the “postwar golden age” of Chinese cinema.
 

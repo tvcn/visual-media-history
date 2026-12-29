@@ -34,6 +34,16 @@ sources:
 related: [context.history.china.1905, context.history.china.left-wing, context.history.sound-era]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1922
+year_end: 1931
+year_label: "1922–1931"
+circa: false
+era: "silent-cinema"
+region: ["china"]
+track: ["china-screen"]
+timeline_node: true
+timeline_order: 60
+timeline_note: "明星、联华等公司与院线把电影变成有明星、有观众的中国都市产业。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-cinema-shanghai-silent">
   <figcaption>「上海无声片时代」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

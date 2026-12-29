@@ -33,6 +33,14 @@ deep_minutes: 9
 related: [context.history.video-tape, context.history.16mm, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1933
+year_end: 2010
+year_label: "1933–2010"
+circa: false
+era: "sound-color-studio"
+region: ["world"]
+track: ["technology"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>特效从玻璃绘景、模型和光学合成，走到数字绘景、CG 和实时引擎。工具变了，但核心没变：先拍一个可信的板，再让合成遵守同一套光、影、雾和镜头。</p>

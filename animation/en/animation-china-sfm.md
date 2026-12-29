@@ -36,6 +36,15 @@ sources:
 related: [animation.history.china-ink, animation.history.china-havoc-nezha, animation.history.history-cel-to-digital]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1957
+year_end: 1957
+year_label: "1957"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 80
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-sfm">
   <figcaption>Reading path for Shanghai Animation Film Studio and the “Chinese animation school”: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

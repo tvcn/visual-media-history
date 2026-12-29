@@ -28,6 +28,14 @@ deep_minutes: 9
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1980
+year_end: 2015
+year_label: "1980–2015"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: false
 ---
 <!-- DEEP_DIVE_START -->
 <p>任务与结论：结论：国产剧的类型变化与播出制度同步：自产自播塑造了 1980 年代，制播分离推动 1990 年代市场化，平台采购带来 2010 年代分众与网剧。</p>

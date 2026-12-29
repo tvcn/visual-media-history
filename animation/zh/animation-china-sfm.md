@@ -35,6 +35,16 @@ sources:
 related: [animation.history.china-ink, animation.history.china-havoc-nezha, animation.history.history-cel-to-digital]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1957
+year_end: 1957
+year_label: "1957"
+circa: false
+era: "television-auteur"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 80
+timeline_note: "上海美术电影制片厂建厂，民族美术资源成为一套区别于迪士尼的动画语言。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-sfm">
   <figcaption>「上海美术电影制片厂与“中国动画学派”」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

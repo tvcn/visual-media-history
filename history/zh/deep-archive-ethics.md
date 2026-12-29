@@ -33,6 +33,14 @@ sources:
 - S43
 - S44
 content_type: historical-analysis
+year_start: 1968
+year_end: 2024
+year_label: "1968–2024"
+circa: false
+era: "video-digital"
+region: ["world"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 <p>一段老影像被修复、调色、加字幕、配上音乐，放进新片，观众会以为看到的是“当时的画面”。但修复本身已经是一次编辑：去掉了划痕，也去掉了时间；改了速度，也改了动作。档案伦理不是不修，是让观众知道你修了什么。</p>
 <!-- DIAGRAM_START -->

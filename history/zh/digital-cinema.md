@@ -31,6 +31,16 @@ deep_minutes: 9
 related: [context.law.documentary-ethics, context.history.dslr-video, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1999
+year_end: 2012
+year_label: "1999–2012"
+circa: false
+era: "video-digital"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 70
+timeline_note: "数字放映把胶片从影院拿掉，硬盘与服务器成为新的放映机。"
 ---
 <!-- DEEP_DIVE_START -->
 <p>数字影院把发行从洗印和运输胶片，变成加密文件和服务器密钥。影院的放映机、色彩标准和声道被统一到一套可复制的规格，胶片逐渐退出日常放映。</p>

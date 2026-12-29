@@ -28,6 +28,15 @@ deep_minutes: 10
 related: []
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1928
+year_end: 1995
+year_label: "1928–1995"
+circa: false
+era: "sound-color-studio"
+region: ["usa"]
+track: ["animation", "world-cinema"]
+timeline_node: true
+timeline_order: 20
 ---
 <!-- DEEP_DIVE_START -->
 <p>Task and bottom line: Disney’s edge was not just drawing quality but turning animation into a repeatable feature industry: storyboards, musical numbers, character brands and distribution working together.</p>

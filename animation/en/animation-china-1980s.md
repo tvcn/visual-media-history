@@ -35,6 +35,15 @@ sources:
 related: [animation.history.china-havoc-nezha, animation.history.china-tv-series, animation.history.china-sfm]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1980
+year_end: 1989
+year_label: "1980–1989"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["animation", "china-screen"]
+timeline_node: true
+timeline_order: 50
 ---
 <figure class="article-diagram" data-media-id="reading-path-animation-china-1980s">
   <figcaption>Reading path for 1980s animation pluralism: key takeaway → timeline → production shifts → common misreadings and evidence limits → how to use it today (with a self-check list).</figcaption>

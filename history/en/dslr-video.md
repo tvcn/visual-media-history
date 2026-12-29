@@ -34,6 +34,15 @@ deep_minutes: 9
 related: [context.history.edison-kinetoscope, context.literacy.edit-manipulation, formats.documentary.documentary-template]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 2008
+year_end: 2015
+year_label: "2008–2010s"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["world"]
+track: ["technology"]
+timeline_node: true
+timeline_order: 40
 ---
 <p>DSLR video brought a large sensor, interchangeable lenses and shallow depth of field to low-budget production. Independent makers could shoot stills and video with one camera, and "cinematic" moved from an equipment threshold to a visual choice.</p>
 <!-- DIAGRAM_START -->

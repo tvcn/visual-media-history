@@ -34,6 +34,16 @@ sources:
 related: [context.history.china.tv-1958, context.history.china.fifth-generation, context.history.streaming]
 source_kind: sourced
 content_type: historical-analysis
+year_start: 1983
+year_end: 1983
+year_label: "1983"
+circa: false
+era: "new-waves-blockbusters"
+region: ["china"]
+track: ["china-screen", "media-viewing"]
+timeline_node: true
+timeline_order: 70
+timeline_note: "1983 年 2 月 12 日首届现场直播春晚，电视制造出全民共同时间。"
 ---
 <figure class="article-diagram" data-media-id="reading-path-china-spring-festival-gala">
   <figcaption>「1983 年首届春晚」阅读路线：先看结论 → 关键时间线 → 制作变化 → 常见误读与证据边界 → 今天怎么用（含自检清单）。</figcaption>

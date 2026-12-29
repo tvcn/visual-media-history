@@ -37,6 +37,14 @@ related:
 source_kind: sourced
 translation_reviewed: '2026-12-17'
 content_type: historical-analysis
+year_start: 2024
+year_end: 2025
+year_label: "2020s"
+circa: false
+era: "internet-streaming-microdrama"
+region: ["china"]
+track: ["media-viewing"]
+timeline_node: false
 ---
 Six elders' oral histories must be recorded, consented and archived within five days while handling dialect and family privacy carefully. The field conditions are: recordings happen at home and sensitive family details must stay private. Available resources are about 17000 CNY, 5 schedule slots, 12 shots and 3 crew positions, with 90 minutes of audio, transcripts and a consent archive package as the final deliverable.
 
