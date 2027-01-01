@@ -100,20 +100,20 @@ content_type: media-literacy
 <a href="../../assets/templates/deep-media-literacy-record.zh.md" download>下载媒介素养核对模板（Markdown）</a> 模板包含本页专属字段：最早账号/原始文件/时间戳 3 项、第 2 个独立来源的搜索步骤、4 项核对与至少 3 项一致、第 2 个账号的 2 项重复行为、待查标记。每份只记录可观察事实，不用「很多人都转」这类无法核实的结论。
 
 <figure class="article-photo" data-media-id="photo-context-behind-the-scenes-of-the-soteu-broadcast-in-the-audi" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-behind-the-scenes-of-the-soteu-broadcast-in-the-audi-400.webp 640w, /assets/media/derived/photo-context-behind-the-scenes-of-the-soteu-broadcast-in-the-audi-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-behind-the-scenes-of-the-soteu-broadcast-in-the-audi-800.webp" alt="媒介素养：素养、来源、算法 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：媒介素养：素养、来源、算法。 <span class="media-credit">摄影：Europäische Kommission - Audiovisueller Dienst, Jennifer Jacquemart, Yügen, CE - Service audiovisuel, EC - Audiovisual Service · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-behind-the-scenes-of-the-soteu-broadcast-in-the-audi-400.webp 640w, /assets/media/derived/photo-context-behind-the-scenes-of-the-soteu-broadcast-in-the-audi-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-behind-the-scenes-of-the-soteu-broadcast-in-the-audi-800.webp" alt="媒介素养：素养、来源、算法 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：媒介素养：素养、来源、算法。 <span class="media-credit">摄影：Europäische Kommission - Audiovisueller Dienst, Jennifer Jacquemart, Yügen, CE - Service audiovisuel, EC - Audiovisual Service · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-kennedy-library-digital-archives-launch-team-joh" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-kennedy-library-digital-archives-launch-team-joh-400.webp 640w, /assets/media/derived/photo-context-kennedy-library-digital-archives-launch-team-joh-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-kennedy-library-digital-archives-launch-team-joh-800.webp" alt="媒介素养：素养、来源、算法 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：媒介素养：素养、来源、算法。 <span class="media-credit">摄影：archivesnews · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-kennedy-library-digital-archives-launch-team-joh-400.webp 640w, /assets/media/derived/photo-context-kennedy-library-digital-archives-launch-team-joh-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-kennedy-library-digital-archives-launch-team-joh-800.webp" alt="媒介素养：素养、来源、算法 相关场景与器材的图库示意照片" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：媒介素养：素养、来源、算法。 <span class="media-credit">摄影：archivesnews · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（路透社信任原则，不是一般创作建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+- [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（媒体与信息素养框架）。 · [存档快照](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则）。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（路透社信任原则）。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 
 <!-- SOURCES_END -->

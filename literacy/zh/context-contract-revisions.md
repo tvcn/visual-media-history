@@ -80,8 +80,8 @@ content_type: media-literacy
 ## 同站延伸
 <a href="../context-archive-retention/">项目归档保留：原始素材、工程与成片各留多久怎么定</a> · <a href="../context-influencer-disclosure/">品牌合作披露：短视频里 3 种广告标识怎么写</a>
 <figure class="article-photo" data-media-id="photo-context-cicr-icrc-publicarchives-readingroom-bookshelves" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cicr-icrc-publicarchives-readingroom-bookshelves-400.webp 640w, /assets/media/derived/photo-context-cicr-icrc-publicarchives-readingroom-bookshelves-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cicr-icrc-publicarchives-readingroom-bookshelves-800.webp" alt="改片条款：合同里 2 轮修改怎么写清不扯皮 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：改片条款：合同里 2 轮修改怎么写清不扯皮。 <span class="media-credit">摄影：RomanDeckert · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cicr-icrc-publicarchives-readingroom-bookshelves-400.webp 640w, /assets/media/derived/photo-context-cicr-icrc-publicarchives-readingroom-bookshelves-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cicr-icrc-publicarchives-readingroom-bookshelves-800.webp" alt="改片条款：合同里 2 轮修改怎么写清不扯皮 相关场景与器材的图库示意照片" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：改片条款：合同里 2 轮修改怎么写清不扯皮。 <span class="media-credit">摄影：RomanDeckert · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

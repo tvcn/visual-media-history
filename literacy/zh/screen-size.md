@@ -158,21 +158,21 @@ content_type: media-literacy
 - 最终构图以目标设备、目标 App、实际观看距离和交付文件验收，不以英寸或 PPI 排名。
 
 <figure class="article-photo" data-media-id="photo-context-lrt-tv-studios" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-lrt-tv-studios-400.webp 640w, /assets/media/derived/photo-context-lrt-tv-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-lrt-tv-studios-800.webp" alt="屏幕尺寸与观看距离：先算，再定景别 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：屏幕尺寸与观看距离：先算，再定景别。 <span class="media-credit">摄影：Erwin Verbruggen · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-lrt-tv-studios-400.webp 640w, /assets/media/derived/photo-context-lrt-tv-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-lrt-tv-studios-800.webp" alt="屏幕尺寸与观看距离：先算，再定景别 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：屏幕尺寸与观看距离：先算，再定景别。 <span class="media-credit">摄影：Erwin Verbruggen · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-israel-film-archive-04" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-04-400.webp 640w, /assets/media/derived/photo-context-israel-film-archive-04-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-04-800.webp" alt="屏幕尺寸与观看距离：先算，再定景别 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：屏幕尺寸与观看距离：先算，再定景别。 <span class="media-credit">摄影：Daryag · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-04-400.webp 640w, /assets/media/derived/photo-context-israel-film-archive-04-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-04-800.webp" alt="屏幕尺寸与观看距离：先算，再定景别 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：屏幕尺寸与观看距离：先算，再定景别。 <span class="media-credit">摄影：Daryag · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S74] [WIPO：《伯尔尼公约》](https://www.wipo.int/treaties/en/ip/berne/)。参考资料核对日期：2026-12-16。用于核对版权保护范围与国际条约文本；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S78] [电子前哨基金会：版权议题](https://www.eff.org/issues/dmca)。参考资料核对日期：2026-12-16。用于核对数字版权与平台执法背景；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S79] [UNESCO：媒介与信息素养](https://www.unesco.org/en/media-information-literacy)。参考资料核对日期：2026-12-16。用于核对媒介素养框架与辨伪议题；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
-- [S76] [Creative Commons：CC 常见问题](https://creativecommons.org/faq/)。参考资料核对日期：2026-12-16。用于核对商用、改编与署名边界；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S74] [WIPO：《伯尔尼公约》](https://www.wipo.int/treaties/en/ip/berne/)。参考资料核对日期：2026-12-16。核对版权保护范围与国际条约文本。
+- [S78] [电子前哨基金会：版权议题](https://www.eff.org/issues/dmca)。参考资料核对日期：2026-12-16。核对数字版权与平台执法背景。
+- [S79] [UNESCO：媒介与信息素养](https://www.unesco.org/en/media-information-literacy)。参考资料核对日期：2026-12-16。核对媒介素养框架与辨伪议题。 · [存档快照](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
+- [S76] [Creative Commons：CC 常见问题](https://creativecommons.org/faq/)。参考资料核对日期：2026-12-16。核对商用、改编与署名边界。
 
 <!-- SOURCES_END -->

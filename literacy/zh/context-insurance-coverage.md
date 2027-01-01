@@ -80,8 +80,8 @@ content_type: media-literacy
 ## 同站延伸
 <a href="../context-trademark-background/">画面里的商标与品牌：3 种处理不侵权也不失真</a> · <a href="../context-crowdfunding-rights/">众筹短片回报与版权：支持者要成片还是署名怎么约定</a>
 <figure class="article-photo" data-media-id="photo-context-onomichi-cinema-museum-film-projector-ac-6" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-6-400.webp 640w, /assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-6-800.webp" alt="拍摄器材保险：3 类常见不赔情形怎么提前避开 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：拍摄器材保险：3 类常见不赔情形怎么提前避开。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-6-400.webp 640w, /assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-6-800.webp" alt="拍摄器材保险：3 类常见不赔情形怎么提前避开 相关场景与器材的图库示意照片" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：拍摄器材保险：3 类常见不赔情形怎么提前避开。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

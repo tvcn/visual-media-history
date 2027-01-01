@@ -124,20 +124,20 @@ timeline_note: "活动电影放映机把影像装进盒子，一次只给一个�
 <ul><li>模型有窥孔，观看方式是一人一次。</li><li>片长控制在约 20 秒并循环。</li><li>能说清它与投影放映的差别：没有银幕和集体观众。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-400.webp 640w, /assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-800.webp" alt="爱迪生 Kinetoscope：一个人看的电影 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：爱迪生 Kinetoscope：一个人看的电影。 <span class="media-credit">摄影：SunOfErat · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-400.webp 640w, /assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-800.webp" alt="爱迪生 Kinetoscope：一个人看的电影 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：爱迪生 Kinetoscope：一个人看的电影。 <span class="media-credit">摄影：SunOfErat · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-maine-state-library-museum-and-archives-in-augusta-i" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-maine-state-library-museum-and-archives-in-augusta-i-400.webp 640w, /assets/media/derived/photo-context-maine-state-library-museum-and-archives-in-augusta-i-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-maine-state-library-museum-and-archives-in-augusta-i-800.webp" alt="爱迪生 Kinetoscope：一个人看的电影 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：爱迪生 Kinetoscope：一个人看的电影。 <span class="media-credit">摄影：Billy Hathorn · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-maine-state-library-museum-and-archives-in-augusta-i-400.webp 640w, /assets/media/derived/photo-context-maine-state-library-museum-and-archives-in-augusta-i-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-maine-state-library-museum-and-archives-in-augusta-i-800.webp" alt="爱迪生 Kinetoscope：一个人看的电影 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：爱迪生 Kinetoscope：一个人看的电影。 <span class="media-credit">摄影：Billy Hathorn · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S10] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「不要误用」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
-- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+- [S10] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料）。
+- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。核对「不要误用」一节的术语/方法/规则（Britannica 摄影史条目）。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Kodak 胶片与动态影像资料）。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 
 <!-- SOURCES_END -->

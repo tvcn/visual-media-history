@@ -118,7 +118,7 @@ timeline_node: false
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S10] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S14] [YouTube Community Guidelines: YouTube Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — accessed 2026-11-26. Used to check terms, method and boundaries; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S10] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — accessed 2026-11-26. Checks the terms, method or rule in the "What to look for" section.
+- [S14] [YouTube Community Guidelines: YouTube Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — accessed 2026-11-26. Checks terms, method and boundaries. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 
 <!-- SOURCES_END -->

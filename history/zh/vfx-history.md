@@ -122,15 +122,15 @@ timeline_node: false
 <ul><li>时间线覆盖玻璃绘景、微缩、光学合成、CG 四段。</li><li>能指出《星球大战》里一处光学打印痕迹。</li><li>每段都写了一个当时未解、后来才解的问题。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-context-graetz-dg-5-microphone-case-opened-0030" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-400.webp 640w, /assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-800.webp" alt="特效史：从玻璃绘景到 CG 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：特效史：从玻璃绘景到 CG。 <span class="media-credit">摄影：Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-400.webp 640w, /assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-800.webp" alt="特效史：从玻璃绘景到 CG 相关场景与器材的图库示意照片" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：特效史：从玻璃绘景到 CG。 <span class="media-credit">摄影：Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S10] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「不要误用」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
-- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+- [S10] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料）。
+- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。核对「不要误用」一节的术语/方法/规则（Britannica 摄影史条目）。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Kodak 胶片与动态影像资料）。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 
 <!-- SOURCES_END -->

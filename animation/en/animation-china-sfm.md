@@ -89,7 +89,7 @@ For example, a small Shanghai Animation Film Studio crew of 3 animators, 2 inbet
 - [S-AN04] [Shanghai Animation Film Studio official site](https://ani-sh.com/) — Used as an entry point to the Shanghai Animation Film Studio film library and institutional history; exact dates should be checked against credits and archive catalogues. Accessed 18 December 2026.
 - [S-AN01] [Workers' Daily (workercn.cn): China's animation century](https://www.workercn.cn/c/2025-02-18/8458338.shtml) — Checks the early-1960s development of ink-wash animation and the Qi Baishi reference behind *Baby Tadpoles Look for Their Mother*; a secondary survey report. Accessed 18 December 2026.
 - [S-AN02] [CCTV.com: "Baby Tadpoles Look for Their Mother" programme page](https://www.cntv.cn/program/txhf/20051017/101805.shtml) — Used for the 1960 Shanghai Animation Film Studio release, colour ink technique and award information. Accessed 18 December 2026.
-- [S-AN05] [China Film Archive (China Film Art Research Center)](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the national film archive and screening context; not a substitute for original prints. Accessed 18 December 2026.
+- [S-AN05] [China Film Archive (China Film Art Research Center)](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the national film archive and screening context. Accessed 18 December 2026.
 - [S-AN06] [China National Film Museum: about and exhibitions](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film and animation history context. Accessed 18 December 2026.
 
 <!-- SOURCES_END -->

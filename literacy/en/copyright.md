@@ -240,8 +240,8 @@ Download the [copyright and related-rights release checklist](../../../assets/te
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-28. Used for general concepts of protected subject matter, economic rights and moral rights. It is not Chinese statute and does not decide the example's exception. · [Archived snapshot](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
-- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Registry access date 2026-11-26; workflow reviewed 2026-11-28. Used for personal-data processing, sensitive data, notice and consent. Effective 1 November 2021; it is not a content copyright licence.
+- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-28. Used for general concepts of protected subject matter, economic rights and moral rights. · [Archived snapshot](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Registry access date 2026-11-26; workflow reviewed 2026-11-28. Used for personal-data processing, sensitive data, notice and consent. Effective 1 November 2021.
 - [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Registry access date 2026-11-26; workflow reviewed 2026-11-28. Used for likeness, privacy, contract and location-related rights. Effective 1 January 2021; specific disputes still depend on facts. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 
 <!-- SOURCES_END -->

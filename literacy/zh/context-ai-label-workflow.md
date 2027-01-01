@@ -80,8 +80,8 @@ content_type: media-literacy
 ## 同站延伸
 <a href="../context-music-sync-buyout/">配乐买断与同步权：1 首曲子 3 种授权范围怎么区分</a> · <a href="../context-model-release-minor/">未成年人出镜授权：监护人同意书要写清的 5 个字段</a>
 <figure class="article-photo" data-media-id="photo-context-clark-filio-shirel-kozak-and-allie-viti-at-the-h" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-clark-filio-shirel-kozak-and-allie-viti-at-the-h-400.webp 640w, /assets/media/derived/photo-context-clark-filio-shirel-kozak-and-allie-viti-at-the-h-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-clark-filio-shirel-kozak-and-allie-viti-at-the-h-800.webp" alt="AI 生成镜头进广告：3 道标识与授权核对怎么留痕 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：AI 生成镜头进广告：3 道标识与授权核对怎么留痕。 <span class="media-credit">摄影：TheGhostOfKyoto · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-clark-filio-shirel-kozak-and-allie-viti-at-the-h-400.webp 640w, /assets/media/derived/photo-context-clark-filio-shirel-kozak-and-allie-viti-at-the-h-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-clark-filio-shirel-kozak-and-allie-viti-at-the-h-800.webp" alt="AI 生成镜头进广告：3 道标识与授权核对怎么留痕 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：AI 生成镜头进广告：3 道标识与授权核对怎么留痕。 <span class="media-credit">摄影：TheGhostOfKyoto · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -122,7 +122,7 @@ timeline_order: 20
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S09] [Institut Lumière: Cinematograph and Museum](https://www.institut-lumiere.org/en/lumiere-museum) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The Lumières' value is not "the first screening" but taking the camera into the street" section against Lumière cinematograph history, not modern shooting rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261029072932/https://www.institut-lumiere.org/en/lumiere-museum)
-- [S10] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S09] [Institut Lumière: Cinematograph and Museum](https://www.institut-lumiere.org/en/lumiere-museum) — Accessed 2026-11-26. Checks the terminology/method/rule in the "The Lumières' value is not "the first screening" but taking the camera into the street" section against Lumière cinematograph history, not modern shooting rules. · [Archived snapshot](https://web.archive.org/web/20261029072932/https://www.institut-lumiere.org/en/lumiere-museum)
+- [S10] [No Film School: How to Start a Video Production Company](https://nofilmschool.com/how-start-video-production-company) — Accessed 2026-11-26. Checks the terminology and method in “How to use it now” against BFI film history and archive.
 
 <!-- SOURCES_END -->

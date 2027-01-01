@@ -80,8 +80,8 @@ content_type: media-literacy
 ## 同站延伸
 <a href="../context-model-release-minor/">未成年人出镜授权：监护人同意书要写清的 5 个字段</a> · <a href="../context-location-permit-guerilla/">街拍与场地许可：3 种场地要哪一级书面同意</a>
 <figure class="article-photo" data-media-id="photo-context-onomichi-cinema-museum-film-projector-ac-8" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-8-400.webp 640w, /assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-8-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-8-800.webp" alt="配乐买断与同步权：1 首曲子 3 种授权范围怎么区分 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：配乐买断与同步权：1 首曲子 3 种授权范围怎么区分。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-8-400.webp 640w, /assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-8-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-8-800.webp" alt="配乐买断与同步权：1 首曲子 3 种授权范围怎么区分 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：配乐买断与同步权：1 首曲子 3 种授权范围怎么区分。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

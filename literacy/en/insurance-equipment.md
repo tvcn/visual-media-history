@@ -167,9 +167,9 @@ Download and duplicate the [equipment insurance and claim record](../../../asset
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S81] [AP: AP Fact Check](https://apnews.com/hub/ap-fact-check). Reference checked 2026-12-16. Covers evidence practice in public fact checks; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S74] [WIPO: Berne Convention](https://www.wipo.int/treaties/en/ip/berne/). Reference checked 2026-12-16. Covers copyright scope and treaty text; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S79] [UNESCO: Media and Information Literacy](https://www.unesco.org/en/media-information-literacy). Reference checked 2026-12-16. Covers media literacy framework and verification; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
-- [S75] [Creative Commons: Creative Commons Licenses](https://creativecommons.org/licenses/). Reference checked 2026-12-16. Covers CC licence types and attribution; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215214557/https://creativecommons.org/licenses/)
+- [S81] [AP: AP Fact Check](https://apnews.com/hub/ap-fact-check). Reference checked 2026-12-16. Covers evidence practice in public fact checks.
+- [S74] [WIPO: Berne Convention](https://www.wipo.int/treaties/en/ip/berne/). Reference checked 2026-12-16. Covers copyright scope and treaty text.
+- [S79] [UNESCO: Media and Information Literacy](https://www.unesco.org/en/media-information-literacy). Reference checked 2026-12-16. Covers media literacy framework and verification. · [Archived snapshot](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
+- [S75] [Creative Commons: Creative Commons Licenses](https://creativecommons.org/licenses/). Reference checked 2026-12-16. Covers CC licence types and attribution. · [Archived snapshot](https://web.archive.org/web/20261215214557/https://creativecommons.org/licenses/)
 
 <!-- SOURCES_END -->

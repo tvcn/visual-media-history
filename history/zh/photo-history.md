@@ -132,20 +132,20 @@ iPhone 之后，相机不再是一个目的地，而是说话的一部分。计�
 <ul><li>从银版到手机：摄影的五次转身</li><li>能说出 1839、1888、1925、1975、2007 各发生了什么。</li><li>能解释“照片是证据”为什么从一开始就不稳。</li><li>知道手机改变的不只是器材，还有发布速度。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-context-camera-and-film" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-camera-and-film-400.webp 640w, /assets/media/derived/photo-context-camera-and-film-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-camera-and-film-800.webp" alt="从银版到手机：摄影的五次转身 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="768" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：从银版到手机：摄影的五次转身。 <span class="media-credit">摄影：Sidheeq · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-camera-and-film-400.webp 640w, /assets/media/derived/photo-context-camera-and-film-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-camera-and-film-800.webp" alt="从银版到手机：摄影的五次转身 相关场景与器材的图库示意照片" width="1280" height="768" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：从银版到手机：摄影的五次转身。 <span class="media-credit">摄影：Sidheeq · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-archive-consultation-space-03" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archive-consultation-space-03-400.webp 640w, /assets/media/derived/photo-context-archive-consultation-space-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archive-consultation-space-03-800.webp" alt="从银版到手机：摄影的五次转身 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：从银版到手机：摄影的五次转身。 <span class="media-credit">摄影：Vatbunchanthona · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archive-consultation-space-03-400.webp 640w, /assets/media/derived/photo-context-archive-consultation-space-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archive-consultation-space-03-800.webp" alt="从银版到手机：摄影的五次转身 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：从银版到手机：摄影的五次转身。 <span class="media-credit">摄影：Vatbunchanthona · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S07] [美国国会图书馆：银版摄影资料](https://www.loc.gov/pictures/collection/dag/background.html) — 2026-11-26 访问。用于核对「1839：先让人相信照片」一节的术语/方法/规则（国会图书馆银版摄影史料，不是拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250808144835/https://www.loc.gov/pictures/collection/dag/background.html)
-- [S08] [大都会博物馆：达盖尔与摄影发明](https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm) — 2026-11-26 访问。用于核对「1888：相机从工作室走到街上」一节的术语/方法/规则（大都会博物馆摄影史资料，不是当代参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250221213129/https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm)
-- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「1925：小相机跟着人走」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+- [S07] [美国国会图书馆：银版摄影资料](https://www.loc.gov/pictures/collection/dag/background.html) — 2026-11-26 访问。核对「1839：先让人相信照片」一节的术语/方法/规则（国会图书馆银版摄影史料）。 · [存档快照](https://web.archive.org/web/20250808144835/https://www.loc.gov/pictures/collection/dag/background.html)
+- [S08] [大都会博物馆：达盖尔与摄影发明](https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm) — 2026-11-26 访问。核对「1888：相机从工作室走到街上」一节的术语/方法/规则（大都会博物馆摄影史资料）。 · [存档快照](https://web.archive.org/web/20250221213129/https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm)
+- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。核对「1925：小相机跟着人走」一节的术语/方法/规则（Britannica 摄影史条目）。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 
 <!-- SOURCES_END -->

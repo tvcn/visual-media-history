@@ -121,6 +121,6 @@ timeline_order: 10
 ## References and further reading
 
 - [S-EXT1] [Smithsonian American Art Museum: Camera Obscura (Abelardo Morell)](https://americanart.si.edu/exhibitions/our-america/online/camera-obscura) — checked 2026-12-27. Supports the the optics and artistic practice of the camera obscura statements in "Camera Obscura: The Image Learned to Stand Upside Down"; follow the current official page for exact terms and values.
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The camera obscura is not an ancient camera; it is projection geometry" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Checks the terminology and method in “The camera obscura is not an ancient camera; it is projection geometry” against Britannica photography entry.
 
 <!-- SOURCES_END -->

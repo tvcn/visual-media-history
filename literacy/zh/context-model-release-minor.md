@@ -80,8 +80,8 @@ content_type: media-literacy
 ## 同站延伸
 <a href="../context-location-permit-guerilla/">街拍与场地许可：3 种场地要哪一级书面同意</a> · <a href="../context-fact-check-video/">新闻视频事实核对：发布前 4 个时间与来源锚点</a>
 <figure class="article-photo" data-media-id="photo-context-archive-shelves-41054237191" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archive-shelves-41054237191-400.webp 640w, /assets/media/derived/photo-context-archive-shelves-41054237191-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archive-shelves-41054237191-800.webp" alt="未成年人出镜授权：监护人同意书要写清的 5 个字段 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：未成年人出镜授权：监护人同意书要写清的 5 个字段。 <span class="media-credit">摄影：Luke McKernan · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archive-shelves-41054237191-400.webp 640w, /assets/media/derived/photo-context-archive-shelves-41054237191-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archive-shelves-41054237191-800.webp" alt="未成年人出镜授权：监护人同意书要写清的 5 个字段 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：未成年人出镜授权：监护人同意书要写清的 5 个字段。 <span class="media-credit">摄影：Luke McKernan · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

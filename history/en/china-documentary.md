@@ -92,8 +92,8 @@ For example, *Bumming in Beijing* (1990) followed 5 artists over roughly 3 years
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S-CH03] [China Film Archive (China Film Art Research Center)](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the role of the national film archive and academic screenings; not a substitute for prints or period press. Accessed 18 December 2026.
-- [S-CH02] [China National Film Museum: about and exhibitions](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film-history context; not a primary archive for a single film. Accessed 18 December 2026.
+- [S-CH03] [China Film Archive (China Film Art Research Center)](https://www.cfa.org.cn/cfa/fy/ysyy/index.html) — Used for the role of the national film archive and academic screenings. Accessed 18 December 2026.
+- [S-CH02] [China National Film Museum: about and exhibitions](http://www.cnfm.org.cn/2020-09/14/cms18377article.shtml) — Used for museum collection and general Chinese film-history context. Accessed 18 December 2026.
 - [S-CH05] [CCTV News: 100 Moments — CCTV goes on air](https://m.news.cctv.com/2021/09/01/ARTIVW0qykkmDb12WhokHqbB210901.shtml) — Used for the 2 September 1958 launch of Beijing Television, Shen Li’s broadcast and early studio conditions. Accessed 18 December 2026.
 - [S-CH08] [China News Release: 120 years of Chinese cinema](https://www.zgxwfb.cn/2026/01/30/7c7daf5401e0422fb8228f477e9079a2.html) — Used for periodisation, industry and representative works since 1905; a survey article rather than a primary archive. Accessed 18 December 2026.
 

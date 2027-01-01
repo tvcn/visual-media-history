@@ -124,20 +124,20 @@ content_type: media-literacy
 <a href="../../assets/templates/contract-scope-record.zh.md" download>下载contract scope工作记录模板（Markdown）</a>
 
 <figure class="article-photo" data-media-id="photo-context-souleymane-ciss-with-film-reel" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-souleymane-ciss-with-film-reel-400.webp 640w, /assets/media/derived/photo-context-souleymane-ciss-with-film-reel-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-souleymane-ciss-with-film-reel-800.webp" alt="合同范围：把“再改一版”写进价格之前 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：合同范围：把“再改一版”写进价格之前。 <span class="media-credit">摄影：Cines del Sur Granada Film Festival · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-souleymane-ciss-with-film-reel-400.webp 640w, /assets/media/derived/photo-context-souleymane-ciss-with-film-reel-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-souleymane-ciss-with-film-reel-800.webp" alt="合同范围：把“再改一版”写进价格之前 相关场景与器材的图库示意照片" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：合同范围：把“再改一版”写进价格之前。 <span class="media-credit">摄影：Cines del Sur Granada Film Festival · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-8-mm-kodak-reel-01" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-8-mm-kodak-reel-01-400.webp 640w, /assets/media/derived/photo-context-8-mm-kodak-reel-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-8-mm-kodak-reel-01-800.webp" alt="合同范围：把“再改一版”写进价格之前 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：合同范围：把“再改一版”写进价格之前。 <span class="media-credit">摄影：Coyau · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-8-mm-kodak-reel-01-400.webp 640w, /assets/media/derived/photo-context-8-mm-kodak-reel-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-8-mm-kodak-reel-01-800.webp" alt="合同范围：把“再改一版”写进价格之前 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：合同范围：把“再改一版”写进价格之前。 <span class="media-credit">摄影：Coyau · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
-- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对「关键条款：八个必须写清」一节的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「执行流程：从报价到变更单」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（WIPO 版权常见问题）。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。核对「关键条款：八个必须写清」一节的术语/方法/规则（《个人信息保护法》条文）。
+- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。核对「执行流程：从报价到变更单」一节的术语/方法/规则（《民法典》条文）。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 
 <!-- SOURCES_END -->

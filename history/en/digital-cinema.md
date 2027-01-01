@@ -121,6 +121,6 @@ timeline_order: 70
 ## References and further reading
 
 - [S-EXT1] [SMPTE: Standards and engineering resources](https://www.smpte.org/standards) — checked 2026-12-27. Supports the digital-cinema packaging, projection and delivery standards statements in "Digital Cinema: Film Left the Projector"; follow the current official page for exact terms and values.
-- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Digital cinema is not "film replaced by a sensor"; delivery standards changed" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
+- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Checks the terminology/method/rule in the "Digital cinema is not "film replaced by a sensor"; delivery standards changed" section against DCI digital-cinema specification, not streaming upload rules. · [Archived snapshot](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
 
 <!-- SOURCES_END -->

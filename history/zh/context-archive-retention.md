@@ -88,8 +88,8 @@ timeline_node: false
 ## 同站延伸
 <a href="../context-influencer-disclosure/">品牌合作披露：短视频里 3 种广告标识怎么写</a> · <a href="../context-font-license-video/">字体商用授权：片头标题用错字体怎么赔</a>
 <figure class="article-photo" data-media-id="photo-context-vitascope" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-vitascope-400.webp 640w, /assets/media/derived/photo-context-vitascope-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-vitascope-800.webp" alt="项目归档保留：原始素材、工程与成片各留多久怎么定 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="962" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：项目归档保留：原始素材、工程与成片各留多久怎么定。 <span class="media-credit">摄影：Metropolitan Print Company; Copyright 1896 by Raff &amp; Gammon · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-vitascope-400.webp 640w, /assets/media/derived/photo-context-vitascope-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-vitascope-800.webp" alt="项目归档保留：原始素材、工程与成片各留多久怎么定 相关场景与器材的图库示意照片" width="1280" height="962" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：项目归档保留：原始素材、工程与成片各留多久怎么定。 <span class="media-credit">摄影：Metropolitan Print Company; Copyright 1896 by Raff &amp; Gammon · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -228,20 +228,20 @@ content_type: media-literacy
 - 最终验收以适用法律、书面许可、项目合同、目标平台政策和证据文件为准；平台是否放行只是其中一项。
 
 <figure class="article-photo" data-media-id="photo-context-cinema-museum-london-object-102" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cinema-museum-london-object-102-400.webp 640w, /assets/media/derived/photo-context-cinema-museum-london-object-102-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cinema-museum-london-object-102-800.webp" alt="版权核查：把地区、期限和证据写进发布决定 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：版权核查：把地区、期限和证据写进发布决定。 <span class="media-credit">摄影：Edwardx · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cinema-museum-london-object-102-400.webp 640w, /assets/media/derived/photo-context-cinema-museum-london-object-102-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cinema-museum-london-object-102-800.webp" alt="版权核查：把地区、期限和证据写进发布决定 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：版权核查：把地区、期限和证据写进发布决定。 <span class="media-credit">摄影：Edwardx · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-huntley-film-archive-at-old-king-street-farm-geograp" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-400.webp 640w, /assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-800.webp" alt="版权核查：把地区、期限和证据写进发布决定 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：版权核查：把地区、期限和证据写进发布决定。 <span class="media-credit">摄影：Roger Davies · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-400.webp 640w, /assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-800.webp" alt="版权核查：把地区、期限和证据写进发布决定 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：版权核查：把地区、期限和证据写进发布决定。 <span class="media-credit">摄影：Roger Davies · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-28 访问。用于核对版权保护对象、经济权利与精神权利的一般概念；它不是中国法条，也不判断本页示例是否构成例外。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
-- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。用于核对个人信息处理、敏感信息与告知同意的法律文本；该法于2021年11月1日施行，但它不是内容版权许可。
-- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。用于核对肖像、隐私、合同和场地相关权利的法律文本；该法于2021年1月1日施行，具体争议仍须结合事实判断。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-28 访问。核对版权保护对象、经济权利与精神权利的一般概念；它不是中国法条，也不判断本页示例是否构成例外。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。核对个人信息处理、敏感信息与告知同意的法律文本；该法于2021年11月1日施行，但它不是内容版权许可。
+- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。核对肖像、隐私、合同和场地相关权利的法律文本；该法于2021年1月1日施行，具体争议仍须结合事实判断。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 
 <!-- SOURCES_END -->

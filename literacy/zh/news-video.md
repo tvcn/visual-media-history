@@ -113,20 +113,20 @@ content_type: media-literacy
 <ul><li>标清了记者现场和网友转载。</li><li>第二独立来源、原始上传者和时间地点找过。</li><li>无法核实的画面标了“未核实”，没配确定结论。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-context-archives-and-the-port" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archives-and-the-port-400.webp 640w, /assets/media/derived/photo-context-archives-and-the-port-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archives-and-the-port-800.webp" alt="新闻视频：现场、二手信源与核实 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="990" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：新闻视频：现场、二手信源与核实。 <span class="media-credit">摄影：Jalal Volker · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archives-and-the-port-400.webp 640w, /assets/media/derived/photo-context-archives-and-the-port-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archives-and-the-port-800.webp" alt="新闻视频：现场、二手信源与核实 相关场景与器材的图库示意照片" width="1280" height="990" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：新闻视频：现场、二手信源与核实。 <span class="media-credit">摄影：Jalal Volker · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-film-reel" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-film-reel-400.webp 640w, /assets/media/derived/photo-context-film-reel-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-film-reel-800.webp" alt="新闻视频：现场、二手信源与核实 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1086" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：新闻视频：现场、二手信源与核实。 <span class="media-credit">摄影：Runner1616 · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-film-reel-400.webp 640w, /assets/media/derived/photo-context-film-reel-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-film-reel-800.webp" alt="新闻视频：现场、二手信源与核实 相关场景与器材的图库示意照片" width="1280" height="1086" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：新闻视频：现场、二手信源与核实。 <span class="media-credit">摄影：Runner1616 · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「把“正在发生”放在第一帧」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
-- [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（路透社信任原则，不是一般创作建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
+- [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。核对「把“正在发生”放在第一帧」一节的术语/方法/规则（媒体与信息素养框架）。 · [存档快照](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BBC 编辑准则）。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（路透社信任原则）。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 
 <!-- SOURCES_END -->

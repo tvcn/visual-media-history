@@ -80,8 +80,8 @@ content_type: media-literacy
 ## 同站延伸
 <a href="../context-insurance-coverage/">拍摄器材保险：3 类常见不赔情形怎么提前避开</a> · <a href="../context-trademark-background/">画面里的商标与品牌：3 种处理不侵权也不失真</a>
 <figure class="article-photo" data-media-id="photo-context-edison-s-greatest-marvel-the-vitascope-restorati" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-edison-s-greatest-marvel-the-vitascope-restorati-400.webp 640w, /assets/media/derived/photo-context-edison-s-greatest-marvel-the-vitascope-restorati-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-edison-s-greatest-marvel-the-vitascope-restorati-800.webp" alt="字体商用授权：片头标题用错字体怎么赔 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="962" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：字体商用授权：片头标题用错字体怎么赔。 <span class="media-credit">摄影：Metropolitan Print Company; Copyright 1896 by Raff &amp; Gammon · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-edison-s-greatest-marvel-the-vitascope-restorati-400.webp 640w, /assets/media/derived/photo-context-edison-s-greatest-marvel-the-vitascope-restorati-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-edison-s-greatest-marvel-the-vitascope-restorati-800.webp" alt="字体商用授权：片头标题用错字体怎么赔 相关场景与器材的图库示意照片" width="1280" height="962" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：字体商用授权：片头标题用错字体怎么赔。 <span class="media-credit">摄影：Metropolitan Print Company; Copyright 1896 by Raff &amp; Gammon · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -131,19 +131,19 @@ timeline_note: "数字放映把胶片从影院拿掉，硬盘与服务器成为�
 <ul><li>放映分辨率明确是 DCI 2K 或 4K。</li><li>P3 色域和密钥有效期都有记录。</li><li>能说出一个数字放映的新失败点，如密钥或压缩。</li></ul>
 
 <figure class="article-photo" data-media-id="photo-context-bangladesh-film-archive-theatre-lobby-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-400.webp 640w, /assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-800.webp" alt="数字影院：胶片退场 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：数字影院：胶片退场。 <span class="media-credit">摄影：Tausheef Hassan Auntu · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-400.webp 640w, /assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-800.webp" alt="数字影院：胶片退场 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：数字影院：胶片退场。 <span class="media-credit">摄影：Tausheef Hassan Auntu · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-the-film-museum-4" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-the-film-museum-4-400.webp 640w, /assets/media/derived/photo-context-the-film-museum-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-the-film-museum-4-800.webp" alt="数字影院：胶片退场 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：数字影院：胶片退场。 <span class="media-credit">摄影：Gerarus · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-the-film-museum-4-400.webp 640w, /assets/media/derived/photo-context-the-film-museum-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-the-film-museum-4-800.webp" alt="数字影院：胶片退场 相关场景与器材的图库示意照片" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：数字影院：胶片退场。 <span class="media-credit">摄影：Gerarus · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
 - [S-EXT1] [SMPTE：标准与工程资源](https://www.smpte.org/standards) — 2026-12-27 核对。用于支撑《数字影院：胶片退场》中数字电影封装、放映与交付标准相关表述；具体条款与参数以官方现行页面为准。
-- [S13] [DCI：数字电影系统规范](https://www.dcimovies.com/dci-specification/) — 2026-11-26 访问。用于核对「数字电影不是“把胶片换成传感器”，是交付标准变了」一节的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
+- [S13] [DCI：数字电影系统规范](https://www.dcimovies.com/dci-specification/) — 2026-11-26 访问。核对「数字电影不是“把胶片换成传感器”，是交付标准变了」一节的术语/方法/规则（DCI 数字电影规范）。 · [存档快照](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
 
 <!-- SOURCES_END -->

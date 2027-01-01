@@ -83,8 +83,8 @@ timeline_note: "从《玩具总动员》到实时渲染，建模、绑定、灯�
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S-AN08] [Pixar Animation Studios 官网](https://www.pixar.com/) — 用于核对《玩具总动员》等片目与工作室制作背景；不是技术白皮书。 2026-12-18 访问。
-- [S-AN10] [ACM SIGGRAPH 官网](https://www.siggraph.org/) — 用于检索计算机图形与数字动画技术资料；不替代具体论文或软件文档。 2026-12-18 访问。
-- [S-AN09] [Walt Disney Animation Studios 官网](https://www.disneyanimation.com/) — 用于核对迪士尼动画长片与制作传统背景。 2026-12-18 访问。
+- [S-AN08] [Pixar Animation Studios 官网](https://www.pixar.com/) — 核对《玩具总动员》等片目与工作室制作背景。 2026-12-18 访问。
+- [S-AN10] [ACM SIGGRAPH 官网](https://www.siggraph.org/) — 用于检索计算机图形与数字动画技术资料。 2026-12-18 访问。
+- [S-AN09] [Walt Disney Animation Studios 官网](https://www.disneyanimation.com/) — 核对迪士尼动画长片与制作传统背景。 2026-12-18 访问。
 
 <!-- SOURCES_END -->

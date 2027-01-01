@@ -107,7 +107,7 @@ What goes wrong: if 1 implicit label field disappears after export in step 2, re
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check terminology and method against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
-- [S05] [European Commission: AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — Accessed 2026-11-26. Used to check terminology and method against EU AI Act policy page, not Chinese law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214224343/https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Checks terminology and method against China's generative-AI service rules.
+- [S05] [European Commission: AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — Accessed 2026-11-26. Checks terminology and method against EU AI Act policy page.
 
 <!-- SOURCES_END -->

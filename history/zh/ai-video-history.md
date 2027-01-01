@@ -187,16 +187,16 @@ timeline_note: "GAN（2014）与 DDPM（2020）把生成变成一条可追溯的
 - 最终验收以项目原始素材、可追溯项目文件、目标屏幕回放和适用交付标准为准，不以一张精选输出代替全片。
 
 <figure class="article-photo" data-media-id="photo-context-israel-film-archive-7" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-7-400.webp 640w, /assets/media/derived/photo-context-israel-film-archive-7-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-7-800.webp" alt="AI 影像前史：从自动处理走到可追溯生成 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：AI 影像前史：从自动处理走到可追溯生成。 <span class="media-credit">摄影：Daryag · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-7-400.webp 640w, /assets/media/derived/photo-context-israel-film-archive-7-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-7-800.webp" alt="AI 影像前史：从自动处理走到可追溯生成 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：AI 影像前史：从自动处理走到可追溯生成。 <span class="media-credit">摄影：Daryag · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
 - [S-EXT1] [OpenAI：视频生成模型作为世界模拟器（技术报告）](https://openai.com/index/video-generation-models-as-world-simulators/) — 2026-12-27 核对。用于支撑《AI 影像前史：从自动处理走到可追溯生成》中视频生成模型的技术路线与时间线相关表述；具体条款与参数以官方现行页面为准。
-- [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-28 访问。用于核对时间线中的2014年节点、生成器与判别器关系；它是原始研究论文，不是具体视频产品评测。 · [存档快照](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
-- [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-28 访问。用于核对时间线中的2020年节点、加噪与去噪路径；它不证明某款现代视频模型的全部能力。 · [存档快照](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
+- [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-28 访问。核对时间线中的2014年节点、生成器与判别器关系；它是原始研究论文，不是具体视频产品评测。 · [存档快照](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
+- [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-28 访问。核对时间线中的2020年节点、加噪与去噪路径；它不证明某款现代视频模型的全部能力。 · [存档快照](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - 方法分支、迁移表和24秒计划是TVCN提供的可复用工作模型，不是项目复盘；未申报客户、生成次数、成功率或效果数据。
 
 <!-- SOURCES_END -->

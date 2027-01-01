@@ -83,8 +83,8 @@ For example, a 90-second 3D short at 24 fps needs 2,160 frames; if a 12-frame te
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S-AN08] [Pixar Animation Studios official site](https://www.pixar.com/) — Used for filmography and studio background such as Toy Story; not a technical white paper. Accessed 18 December 2026.
-- [S-AN10] [ACM SIGGRAPH official site](https://www.siggraph.org/) — Used to locate computer graphics and digital animation resources; not a substitute for specific papers or software documentation. Accessed 18 December 2026.
+- [S-AN08] [Pixar Animation Studios official site](https://www.pixar.com/) — Used for filmography and studio background such as Toy Story. Accessed 18 December 2026.
+- [S-AN10] [ACM SIGGRAPH official site](https://www.siggraph.org/) — Used to locate computer graphics and digital animation resources. Accessed 18 December 2026.
 - [S-AN09] [Walt Disney Animation Studios official site](https://www.disneyanimation.com/) — Used for Disney animated features and studio tradition context. Accessed 18 December 2026.
 
 <!-- SOURCES_END -->

@@ -99,19 +99,19 @@ content_type: media-literacy
 <a href="../../assets/templates/deep-ai-regulation-record.zh.md" download>下载 AI 合规记录模板（Markdown）</a> 模板包含本页专属字段：抽 3 个生成镜头的角标/声明/元数据对齐、导出前后 2 张属性截图、1 个时间点的 4 处异常、争议镜头 1 条授权替代、废片清除记录。每份只记录可观察事实，不用「差不多合规」这类无法复核的结论。
 
 <figure class="article-photo" data-media-id="photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-400.webp 640w, /assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-800.webp" alt="AI 合规：标识、深伪、数据 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：AI 合规：标识、深伪、数据。 <span class="media-credit">摄影：Gabriel Brooks · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-400.webp 640w, /assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-800.webp" alt="AI 合规：标识、深伪、数据 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：AI 合规：标识、深伪、数据。 <span class="media-credit">摄影：Gabriel Brooks · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-8-mm-kodak-safety-film-reel-06" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-06-400.webp 640w, /assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-06-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-06-800.webp" alt="AI 合规：标识、深伪、数据 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：AI 合规：标识、深伪、数据。 <span class="media-credit">摄影：Coyau · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-06-400.webp 640w, /assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-06-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-06-800.webp" alt="AI 合规：标识、深伪、数据 相关场景与器材的图库示意照片" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：AI 合规：标识、深伪、数据。 <span class="media-credit">摄影：Coyau · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（生成式 AI 服务管理规则，不是技术实现）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
-- [S05] [欧盟委员会：AI Act 政策页](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（欧盟 AI Act 政策页，不是中国法规）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214224343/https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
+- [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（生成式 AI 服务管理规则）。 · [存档快照](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+- [S05] [欧盟委员会：AI Act 政策页](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（欧盟 AI Act 政策页）。 · [存档快照](https://web.archive.org/web/20261214224343/https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
 
 <!-- SOURCES_END -->

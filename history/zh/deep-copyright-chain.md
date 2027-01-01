@@ -107,20 +107,20 @@ timeline_node: false
 <a href="../../assets/templates/deep-copyright-chain-record.zh.md" download>下载版权链记录模板（Markdown）</a> 模板包含本页专属字段：每项权利的场景/期限/地域 3 列、含 2 轮修改与超出单价、曲库平台核对 1 行、唯一审片人 1 位、交付物 4 项数值。每份只记录可观察事实，不用「已授权」这类无法定位条款的结论。
 
 <figure class="article-photo" data-media-id="photo-context-new-york-transit-museum-archives-shelves-of-videos" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-new-york-transit-museum-archives-shelves-of-videos-400.webp 640w, /assets/media/derived/photo-context-new-york-transit-museum-archives-shelves-of-videos-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-new-york-transit-museum-archives-shelves-of-videos-800.webp" alt="版权链：版权、合同、音乐 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="903" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：版权链：版权、合同、音乐。 <span class="media-credit">摄影：infrastructureemily · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-new-york-transit-museum-archives-shelves-of-videos-400.webp 640w, /assets/media/derived/photo-context-new-york-transit-museum-archives-shelves-of-videos-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-new-york-transit-museum-archives-shelves-of-videos-800.webp" alt="版权链：版权、合同、音乐 相关场景与器材的图库示意照片" width="1280" height="903" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：版权链：版权、合同、音乐。 <span class="media-credit">摄影：infrastructureemily · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-8-mm-kodak-safety-film-reel-03" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-03-400.webp 640w, /assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-03-800.webp" alt="版权链：版权、合同、音乐 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：版权链：版权、合同、音乐。 <span class="media-credit">摄影：Coyau · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-03-400.webp 640w, /assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-03-800.webp" alt="版权链：版权、合同、音乐 相关场景与器材的图库示意照片" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：版权链：版权、合同、音乐。 <span class="media-credit">摄影：Coyau · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
-- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（WIPO 版权常见问题）。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（《个人信息保护法》条文）。
+- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（《民法典》条文）。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 
 <!-- SOURCES_END -->

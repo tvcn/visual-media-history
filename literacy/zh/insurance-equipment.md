@@ -155,21 +155,21 @@ content_type: media-literacy
 - 最终以签发的保单版本、事故证据和保险公司书面核定为准；本页不保证赔付金额、时效或结果。
 
 <figure class="article-photo" data-media-id="photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra-400.webp 640w, /assets/media/derived/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra-800.webp" alt="器材与制作保险：按保单核对，不猜赔付 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="823" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：器材与制作保险：按保单核对，不猜赔付。 <span class="media-credit">摄影：E Photos · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra-400.webp 640w, /assets/media/derived/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra-800.webp" alt="器材与制作保险：按保单核对，不猜赔付 相关场景与器材的图库示意照片" width="1280" height="823" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：器材与制作保险：按保单核对，不猜赔付。 <span class="media-credit">摄影：E Photos · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-35mm-blank-film-6498625859" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-35mm-blank-film-6498625859-400.webp 640w, /assets/media/derived/photo-context-35mm-blank-film-6498625859-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-35mm-blank-film-6498625859-800.webp" alt="器材与制作保险：按保单核对，不猜赔付 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="834" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：器材与制作保险：按保单核对，不猜赔付。 <span class="media-credit">摄影：DRs Kulturarvsprojekt from Copenhagen, Danmark Danmarks Radios arkiv af DRs Kulturarvsprojekt / The archive of the Danish Broadcasting Corporation · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-35mm-blank-film-6498625859-400.webp 640w, /assets/media/derived/photo-context-35mm-blank-film-6498625859-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-35mm-blank-film-6498625859-800.webp" alt="器材与制作保险：按保单核对，不猜赔付 相关场景与器材的图库示意照片" width="1280" height="834" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：器材与制作保险：按保单核对，不猜赔付。 <span class="media-credit">摄影：DRs Kulturarvsprojekt from Copenhagen, Danmark Danmarks Radios arkiv af DRs Kulturarvsprojekt / The archive of the Danish Broadcasting Corporation · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S81] [AP：AP 事实核查](https://apnews.com/hub/ap-fact-check)。参考资料核对日期：2026-12-16。用于核对事实核查公开报道的举证方式；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S74] [WIPO：《伯尔尼公约》](https://www.wipo.int/treaties/en/ip/berne/)。参考资料核对日期：2026-12-16。用于核对版权保护范围与国际条约文本；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S79] [UNESCO：媒介与信息素养](https://www.unesco.org/en/media-information-literacy)。参考资料核对日期：2026-12-16。用于核对媒介素养框架与辨伪议题；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
-- [S75] [Creative Commons：CC 许可协议](https://creativecommons.org/licenses/)。参考资料核对日期：2026-12-16。用于核对 CC 许可类型与署名要求；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261215214557/https://creativecommons.org/licenses/)
+- [S81] [AP：AP 事实核查](https://apnews.com/hub/ap-fact-check)。参考资料核对日期：2026-12-16。核对事实核查公开报道的举证方式。
+- [S74] [WIPO：《伯尔尼公约》](https://www.wipo.int/treaties/en/ip/berne/)。参考资料核对日期：2026-12-16。核对版权保护范围与国际条约文本。
+- [S79] [UNESCO：媒介与信息素养](https://www.unesco.org/en/media-information-literacy)。参考资料核对日期：2026-12-16。核对媒介素养框架与辨伪议题。 · [存档快照](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
+- [S75] [Creative Commons：CC 许可协议](https://creativecommons.org/licenses/)。参考资料核对日期：2026-12-16。核对 CC 许可类型与署名要求。 · [存档快照](https://web.archive.org/web/20261215214557/https://creativecommons.org/licenses/)
 
 <!-- SOURCES_END -->

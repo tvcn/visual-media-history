@@ -107,20 +107,20 @@ timeline_node: false
 <a href="../../assets/templates/deep-image-history-record.zh.md" download>下载影像史梳理记录模板（Markdown）</a> 模板包含本页专属字段：1839 条件 1 行、1895 设备/观众 2 项条件、放映条件 1 个变量的 2 版对照、失败 3 行与 1 个年份标注、静态与连续帧 2 处差别。每份只记录可观察事实，不用「感觉上」这类无法复核的结论。
 
 <figure class="article-photo" data-media-id="photo-context-the-bill-douglas-cinema-museum-exeter-uk-03" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-the-bill-douglas-cinema-museum-exeter-uk-03-400.webp 640w, /assets/media/derived/photo-context-the-bill-douglas-cinema-museum-exeter-uk-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-the-bill-douglas-cinema-museum-exeter-uk-03-800.webp" alt="影像史：1839、1895、摄影史 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：影像史：1839、1895、摄影史。 <span class="media-credit">摄影：Ridiculopathy · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-the-bill-douglas-cinema-museum-exeter-uk-03-400.webp 640w, /assets/media/derived/photo-context-the-bill-douglas-cinema-museum-exeter-uk-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-the-bill-douglas-cinema-museum-exeter-uk-03-800.webp" alt="影像史：1839、1895、摄影史 相关场景与器材的图库示意照片" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：影像史：1839、1895、摄影史。 <span class="media-credit">摄影：Ridiculopathy · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-nmp-central-library-archives-manila-aug-2024" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-nmp-central-library-archives-manila-aug-2024-400.webp 640w, /assets/media/derived/photo-context-nmp-central-library-archives-manila-aug-2024-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-nmp-central-library-archives-manila-aug-2024-800.webp" alt="影像史：1839、1895、摄影史 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="964" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：影像史：1839、1895、摄影史。 <span class="media-credit">摄影：Ralff Nestor Nacor · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-nmp-central-library-archives-manila-aug-2024-400.webp 640w, /assets/media/derived/photo-context-nmp-central-library-archives-manila-aug-2024-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-nmp-central-library-archives-manila-aug-2024-800.webp" alt="影像史：1839、1895、摄影史 相关场景与器材的图库示意照片" width="1280" height="964" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：影像史：1839、1895、摄影史。 <span class="media-credit">摄影：Ralff Nestor Nacor · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S10] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
-- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对本页方法与适用边界的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+- [S10] [No Film School：如何起步一家视频制作公司](https://nofilmschool.com/how-start-video-production-company) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（BFI 电影史与档案资料）。
+- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Britannica 摄影史条目）。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。核对本页方法与适用边界的术语/方法/规则（Kodak 胶片与动态影像资料）。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 
 <!-- SOURCES_END -->

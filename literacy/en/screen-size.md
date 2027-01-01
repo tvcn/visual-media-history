@@ -169,9 +169,9 @@ Download and duplicate the [screen-size and UI crop worksheet](../../../assets/t
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S74] [WIPO: Berne Convention](https://www.wipo.int/treaties/en/ip/berne/). Reference checked 2026-12-16. Covers copyright scope and treaty text; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S78] [Electronic Frontier Foundation: Copyright](https://www.eff.org/issues/dmca). Reference checked 2026-12-16. Covers digital copyright and enforcement context; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S79] [UNESCO: Media and Information Literacy](https://www.unesco.org/en/media-information-literacy). Reference checked 2026-12-16. Covers media literacy framework and verification; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
-- [S76] [Creative Commons: Creative Commons FAQ](https://creativecommons.org/faq/). Reference checked 2026-12-16. Covers commercial use, adaptation and attribution limits; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S74] [WIPO: Berne Convention](https://www.wipo.int/treaties/en/ip/berne/). Reference checked 2026-12-16. Covers copyright scope and treaty text.
+- [S78] [Electronic Frontier Foundation: Copyright](https://www.eff.org/issues/dmca). Reference checked 2026-12-16. Covers digital copyright and enforcement context.
+- [S79] [UNESCO: Media and Information Literacy](https://www.unesco.org/en/media-information-literacy). Reference checked 2026-12-16. Covers media literacy framework and verification. · [Archived snapshot](https://web.archive.org/web/20261213112227/https://www.unesco.org/en/media-information-literacy)
+- [S76] [Creative Commons: Creative Commons FAQ](https://creativecommons.org/faq/). Reference checked 2026-12-16. Covers commercial use, adaptation and attribution limits.
 
 <!-- SOURCES_END -->

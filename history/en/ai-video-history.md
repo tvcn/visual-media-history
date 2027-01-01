@@ -194,7 +194,7 @@ Download the [AI video lineage and generation record](../../../assets/templates/
 ## References and further reading
 
 - [S-EXT1] [OpenAI: Video generation models as world simulators](https://openai.com/index/video-generation-models-as-world-simulators/) — checked 2026-12-27. Supports the technical lineage and timeline of video-generation models statements in "AI Video Prehistory: From Automatic Processing to Traceable Generation"; follow the current official page for exact terms and values.
-- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-28. Used for the 2014 timeline node and the generator-discriminator relationship. It is original research, not an evaluation of a particular video product. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-28. Used for the 2020 timeline node and the noising-to-denoising path. It does not prove the full capability of a modern video model. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
+- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-28. Used for the 2014 timeline node and the generator-discriminator relationship. It is original research. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-28. Used for the 2020 timeline node and the noising-to-denoising path. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 
 <!-- SOURCES_END -->

@@ -114,7 +114,7 @@ timeline_note: "《望长城》《纪录片编辑室》《生活空间》把镜�
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S-CH20] [央视网纪实频道：国家·民族·大众·市场——中国电视纪录片 50 年](https://jishi.cntv.cn/program/gongzuofang/zhangtongdao/20120118/100487_2.shtml) — 核对《望长城》、1993 年《纪录片编辑室》与《生活空间》的纪实转向，2026-12-18 访问。
+- [S-CH20] [央视网纪实频道：国家。 ·民族。 ·大众。 ·市场——中国电视纪录片 50 年](https://jishi.cntv.cn/program/gongzuofang/zhangtongdao/20120118/100487_2.shtml) — 核对《望长城》、1993 年《纪录片编辑室》与《生活空间》的纪实转向，2026-12-18 访问。
 - [S-CH21] [《新闻与传播评论》：改革开放 40 年与中国纪录片的发展谱系（PDF）](http://xwcbpl.whu.edu.cn/d/file/p/2019/04-19/4a2a23a9ad09c2a4395af5c8c57b67c4.pdf) — 核对 1993–1999 年平民化时期栏目、作品与国际获奖，2026-12-18 访问。
 - [S-CH22] [中国网络电视台：关于电视纪录片 20 年回顾](https://big5.cctv.com/gate/big5/jishi.cntv.cn/program/gongzuofang/gaofeng/20111020/100385.shtml) — 核对《望长城》拍摄过程与声音观念变化，2026-12-18 访问。
 - [S-CH23] [新华网：中国电影的改革开放 40 年](https://www.xinhuanet.com/zgjx/2018-11/29/c_137639176.htm) — 提供 1990 年代电视普及与文化市场变化的背景数据，2026-12-18 访问。

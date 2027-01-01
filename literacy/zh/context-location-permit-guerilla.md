@@ -80,8 +80,8 @@ content_type: media-literacy
 ## 同站延伸
 <a href="../context-fact-check-video/">新闻视频事实核对：发布前 4 个时间与来源锚点</a> · <a href="../context-data-privacy-footage/">拍摄素材里的个人信息：车牌、门牌与屏幕怎么打码</a>
 <figure class="article-photo" data-media-id="photo-context-onomichi-cinema-museum-2021-08-ac-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-onomichi-cinema-museum-2021-08-ac-2-400.webp 640w, /assets/media/derived/photo-context-onomichi-cinema-museum-2021-08-ac-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-onomichi-cinema-museum-2021-08-ac-2-800.webp" alt="街拍与场地许可：3 种场地要哪一级书面同意 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
-<figcaption>图库/纪实示意，不是本页实测：街拍与场地许可：3 种场地要哪一级书面同意。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-onomichi-cinema-museum-2021-08-ac-2-400.webp 640w, /assets/media/derived/photo-context-onomichi-cinema-museum-2021-08-ac-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-onomichi-cinema-museum-2021-08-ac-2-800.webp" alt="街拍与场地许可：3 种场地要哪一级书面同意 相关场景与器材的图库示意照片" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>题图（图库照片）：街拍与场地许可：3 种场地要哪一级书面同意。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

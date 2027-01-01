@@ -116,7 +116,7 @@ This page covers general billing/invoicing for China mainland producers serving 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S38] [State Taxation Administration of China: Tax Policy Documents](https://www.chinatax.gov.cn/chinatax/n810341/n810755/index.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: ask tax before quoting" section against tax authority site, not a quote; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+- [S38] [State Taxation Administration of China: Tax Policy Documents](https://www.chinatax.gov.cn/chinatax/n810341/n810755/index.html) — Accessed 2026-11-26. Checks the terminology and method in “Process: ask tax before quoting” against tax authority site.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Checks the terminology and method in “Scope” against China's Civil Code.
 
 <!-- SOURCES_END -->
