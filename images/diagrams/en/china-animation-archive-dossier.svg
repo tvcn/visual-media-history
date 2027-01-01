@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="t d">
+  <title id="t">Four archival questions about Chinese animation: date, credit, craft, version</title>
+  <desc id="d">Before writing Chinese animation history, separate four layers: which date you mean (production, completion, release or restoration); who the title cards credit; which craft line the film used (ink-wash, paper-cut, puppet or cel); and which version you watched.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF8E8"/><stop offset="1" stop-color="#EEF7F3"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1e2430" flood-opacity=".10"/></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1184" cy="76" r="48" fill="#FFD76A" opacity=".42"/>
+  <circle cx="1224" cy="142" r="22" fill="#8FE3C6" opacity=".5"/>
+  <text x="56" y="60" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#258B82">VISUAL HISTORY · ARCHIVE METHOD</text>
+  <text x="56" y="112" font-family="'Segoe UI',Arial,sans-serif" font-size="38" font-weight="800" fill="#1e2430">Four archival questions about Chinese animation</text>
+  <text x="56" y="150" font-family="'Segoe UI',Arial,sans-serif" font-size="18" fill="#5d665f">Why does one film carry three years? Separate these four layers before you write.</text>
+
+  <g font-family="'Segoe UI',Arial,sans-serif">
+    <rect x="56" y="196" width="270" height="330" rx="20" fill="#ffffff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="56" y="196" width="270" height="10" rx="5" fill="#F4A261"/>
+    <text x="80" y="250" font-size="42" font-weight="800" fill="#F4A261">01</text>
+    <text x="80" y="296" font-size="24" font-weight="800" fill="#1e2430">Date</text>
+    <text x="80" y="334" font-size="16" fill="#3d4a44">Which date do you mean?</text>
+    <text x="80" y="362" font-size="16" fill="#3d4a44">Production / completion</text>
+    <text x="80" y="388" font-size="16" fill="#3d4a44">Release / restoration</text>
+    <text x="80" y="438" font-size="14" fill="#8a5a2b">E.g. Havoc in Heaven:</text>
+    <text x="80" y="462" font-size="14" fill="#8a5a2b">part 1 in 1961, part 2 in 1964</text>
+
+    <rect x="356" y="196" width="270" height="330" rx="20" fill="#ffffff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="356" y="196" width="270" height="10" rx="5" fill="#2A9D8F"/>
+    <text x="380" y="250" font-size="42" font-weight="800" fill="#2A9D8F">02</text>
+    <text x="380" y="296" font-size="24" font-weight="800" fill="#1e2430">Credit</text>
+    <text x="380" y="334" font-size="16" fill="#3d4a44">What do the title cards list?</text>
+    <text x="380" y="362" font-size="16" fill="#3d4a44">Director / art design</text>
+    <text x="380" y="388" font-size="16" fill="#3d4a44">Animation / trace / camera</text>
+    <text x="380" y="438" font-size="14" fill="#1d6f67">List checkable roles first,</text>
+    <text x="380" y="462" font-size="14" fill="#1d6f67">then discuss collective style.</text>
+
+    <rect x="656" y="196" width="270" height="330" rx="20" fill="#ffffff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="656" y="196" width="270" height="10" rx="5" fill="#457B9D"/>
+    <text x="680" y="250" font-size="42" font-weight="800" fill="#457B9D">03</text>
+    <text x="680" y="296" font-size="24" font-weight="800" fill="#1e2430">Craft</text>
+    <text x="680" y="334" font-size="16" fill="#3d4a44">Which craft line is it?</text>
+    <text x="680" y="362" font-size="16" fill="#3d4a44">Ink-wash / paper-cut</text>
+    <text x="680" y="388" font-size="16" fill="#3d4a44">Puppet / folded paper / cel</text>
+    <text x="680" y="438" font-size="14" fill="#2c5873">A craft name is not a style:</text>
+    <text x="680" y="462" font-size="14" fill="#2c5873">describe the shooting process.</text>
+
+    <rect x="956" y="196" width="270" height="330" rx="20" fill="#ffffff" stroke="#e3d9c6" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="956" y="196" width="270" height="10" rx="5" fill="#8E6BBF"/>
+    <text x="980" y="250" font-size="42" font-weight="800" fill="#8E6BBF">04</text>
+    <text x="980" y="296" font-size="24" font-weight="800" fill="#1e2430">Version</text>
+    <text x="980" y="334" font-size="16" fill="#3d4a44">Which copy did you watch?</text>
+    <text x="980" y="362" font-size="16" fill="#3d4a44">Runtime / subtitles / framing</text>
+    <text x="980" y="388" font-size="16" fill="#3d4a44">New titles / restoration grade</text>
+    <text x="980" y="438" font-size="14" fill="#5f4687">Name the copy you used;</text>
+    <text x="980" y="462" font-size="14" fill="#5f4687">mark other versions to be checked.</text>
+  </g>
+
+  <rect x="56" y="566" width="1168" height="94" rx="18" fill="#1e2430"/>
+  <text x="84" y="608" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Writing order: fix the date → check title-card credits → name the craft → note the version watched</text>
+  <text x="84" y="640" font-family="'Segoe UI',Arial,sans-serif" font-size="16" fill="#cfe6df">No archive reference? Keep the lead marked “to be checked” instead of filling gaps from memory. · Original TVCN diagram</text>
+</svg>

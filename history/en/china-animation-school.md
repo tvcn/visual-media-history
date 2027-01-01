@@ -51,10 +51,11 @@ timeline_order: 70
   <figcaption>Three shifts from 1957 to 1979: an independent studio, new craft processes, then feature-length widescreen capacity. Original TVCN diagram based on the sources below.</figcaption>
 </figure>
 
-## The short history
-The school emerged when three conditions met at once: a dedicated animation studio, parallel experiments across multiple film crafts, and a working method for translating Chinese visual arts into frame-by-frame production. Shanghai Animation Film Studio became independent in 1957, giving animation, puppet, paper-cut and ink-wash teams shared camera, recording, processing and distribution facilities. In 1961, <em>Where Is Mama</em> turned ink-wash painting into a layered shooting process. In 1979, <em>Nezha Conquers the Dragon King</em> showed that the aesthetic could carry a colour widescreen feature.
+## Why the 1957 studio matters
 
-The limits matter too. Reducing the school to ink-wash animation misses puppet, paper-cut and feature production; treating later recollections as production records turns workflow history into legend. Check dates, studio credits, production roles and surviving prints against more than one source.
+Reducing the Chinese animation school to “ink-wash plus Peking opera” misses what held it up: one specialised studio that could test animation, puppets, paper-cut and ink-wash inside a shared camera, sound, processing and distribution system. When Shanghai Animation Film Studio became independent in April 1957, artists including the Wan brothers, Te Wei, Jin Xi and Qian Jiajun were concentrated in Shanghai. That concentration made it possible for *Where Is Mama* to break ink diffusion into layered painting and frame-by-frame exposure, for *Havoc in Heaven* to turn opera masks, percussion and decorative painting into feature pacing, and for *Nezha Conquers the Dragon King* to take on colour widescreen composition and water effects in 1979. Each date answers a different production question — organisation, craft, industrial format.
+
+It also explains why later works could look like ink-wash painting yet rarely reproduce the studio’s camera texture. Designs can be copied; layered exposure, jointed paper puppets, frame-by-frame shooting and team division take years to learn. The useful question today is not which film looks most Chinese, but how a specific production problem was broken into steps — and what that cost.
 
 ## Timeline: institutions, craft and films
 
@@ -68,7 +69,6 @@ The limits matter too. Reducing the school to ink-wash animation misses puppet, 
 
 The table deliberately places films beside production mechanisms. 1957 is an organisational milestone; 1961 is a craft milestone; 1979 is an industrial-format milestone. Read only as a list of titles, the style looks like a matter of personal taste. Put back into time, each breakthrough rests on testing, division of labour and equipment.
 
-For example, 1957 is the organisational milestone, 1961 the ink-wash craft breakthrough, and 1979 the widescreen feature milestone; each rests on a different part of the production system.
 
 ## Three milestones, three different production problems
 
@@ -96,18 +96,23 @@ It helps to separate three layers instead of reciting a slogan:
 
 The last two layers are hardest to copy. Designs can be imitated; movement timing and frame-by-frame craft require long training and team coordination. That is why many later works can look like ink-wash painting yet fail to reproduce the camera texture of the studio’s golden period.
 
-## Common misconceptions and evidence limits
+## Three myths worth unlearning
 
-- **Myth 1: the school equals ink-wash animation.** Puppet, paper-cut, folded-paper and feature animation all belong to the same story; ink-wash is simply its most internationally visible branch.
-- **Myth 2: everything began in 1957.** The Wan brothers had been making animation since the 1920s; 1957 brought professionalisation, collective production and parallel craft programmes.
-- **Myth 3: every detail in a retrospective is archival fact.** Directors’ memoirs, studio histories, press reports and film credits can disagree on dates, shot counts and restoration status. Separate checkable dates and institutions from later evaluation.
-- **Evidence limits:** public sources support the founding year, main crafts and key films, but exact production schedules, working hours, box-office figures and survival status of prints require archive catalogues, museum records and period newspapers.
+- **“The school is ink-wash animation.”** Puppet, paper-cut, folded-paper and feature animation all belong to the same story; ink-wash is simply its most internationally visible branch.
+- **“Everything began in 1957.”** The Wan brothers had been making animation since the 1920s; 1957 brought professionalisation, collective production and parallel craft programmes.
+- **“Every detail in a retrospective is archival fact.”** Directors’ memoirs, studio histories, press reports and film credits can disagree on dates, shot counts and restoration status.
 
-## Verification checklist
+Founding dates, studio credits, production roles and surviving prints are hard facts. Exact schedules, working hours, box-office figures and print survival require archive catalogues, museum records and period newspapers. Memoirs and later evaluation are worth reading — just keep them separate from what can be checked; this article does not settle those production details, and its limits are the published sources dated 2026-12-18.
 
-- [ ] Pair every date with an institution, film or event rather than quoting a bare year.
-- [ ] Cross-check with two kinds of source: industry paper or institutional page plus film credits or archive catalogue.
-- [ ] Keep factual statements separate from aesthetic judgement; mark evaluative passages as TVCN analysis.
+## Checks before you file copy
+
+Use this checklist before handing in an essay or publishing a timeline:
+
+- [ ] Every year states its basis. For example, write <em>Havoc in Heaven</em> as “part one in 1961, part two in 1964” rather than choosing one of the two years; when dating <em>Nezha Conquers the Dragon King</em> to its 1979 release, do not fold earlier script discussions into the release year.
+- [ ] Key credits list the roles visible on the title cards; when calling the film a collective work, say whether that rests on credits, studio history or a memoir.
+- [ ] Craft labels map to specific films — ink-wash, paper-cut, puppet, folded-paper and cel feature are kept apart rather than sealed under “Chinese style”.
+- [ ] Claims such as “first colour widescreen animated feature” name the institution and the date accessed.
+- [ ] Memoirs are checked against archive catalogues and title cards; where dates disagree, write “to be checked” instead of silently picking the tidiest one.
 
 <!-- SOURCES_START -->
 ## References and further reading
