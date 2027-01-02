@@ -90,6 +90,22 @@ Ink-wash animation was not made by placing a whole sheet of rice paper under the
 
 For example, *Where Is Mama* (1960) and *Three Monks* (1981) both used layered ink painting and frame-by-frame shooting, running about 15 and 20 minutes. To test a remake, shoot 1 short passage on 3 transparent layers at 24 fps, check whether ink edges stay stable, then decide whether to scale up.
 
+<!-- data-animation-section="animation-china-ink" data-segment="2" -->
+<p class="v5-eyebrow">Part 2 · Studio era and national styles</p>
+
+## Where this page sits
+
+The hard part of ink-wash animation is not making a watercolour look; it is keeping ink tone consistent frame by frame: the background is a static ink painting, while moving parts are drawn in sections, painted on layers and photographed frame by frame, with ink density and bleed depending on multiple drawings and exposure. Where Is Mama (1960) used Qi Baishi’s tadpoles, frogs and shrimp as models and proved ink could move; Feelin’ Fidelity (1988) put figures, landscape and guqin into a fuller narrative. It was expensive and slow, a poor fit for weekly television, which is one reason output fell after the 1980s.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **Where Is Mama (1960, Shanghai Animation Film Studio)** — the starting point of ink-wash animation; look for licensed restorations or official screenings.
+- **The Cowherd’s Flute (1963, Shanghai Animation Film Studio)** — ink-wash lyricism and negative space as storytelling.
+- **Feelin’ Fidelity (1988, Shanghai Animation Film Studio)** — a late ink-wash landmark with guqin; check official exhibitions and archive records.
+
+
 <!-- SOURCES_START -->
 ## References and further reading
 

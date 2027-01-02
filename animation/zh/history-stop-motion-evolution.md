@@ -22,7 +22,7 @@ diagram_caption: "看 3 个阶段共用的 3 个检查：机位、逐帧位移�
 authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
-source_kind: experience
+source_kind: commentary
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
@@ -89,6 +89,22 @@ timeline_node: false
 - [ ] 没有把未核对的具体影片年份写入正文
 - [ ] 3 项检查都给出可操作做法
 - [ ] 结尾写清 1 条对当前制作的结论
+
+<!-- data-animation-section="history-stop-motion-evolution" data-segment="1" -->
+<p class="v5-eyebrow">第一段 · 前史、光学玩具与赛璐珞</p>
+
+## 这一段该看什么
+
+定格动画常被误当成“低成本的赛璐珞替代”，其实它从一开始就是另一套工业：摄影机、布景、偶体关节、逐格运动控制和后期合成缺一不可。读这页时抓住三个迁移——30 年代用背景放映把巨型生物和真人放进同一画面；80–90 年代用更轻的偶体和可替换面部做长片；2000 年后把运动控制、数字擦除和合成接进流程，但每一格仍要现场摆。想自己试，先拍 12 格/秒的 3 秒动作，确认灯具不发热、脚架不碰、每格标记清楚，再谈角色。
+
+## 延伸看什么
+
+下面只列片名、年份、制作机构或馆藏线索，不给非官方播放地址；有正版、馆藏或影展入口的，以机构官网当期信息为准。
+
+- **《金刚》（King Kong，1933，RKO）**——早期定格与背景放映结合的代表；查官方修复版或电影资料馆记录。
+- **《圣诞夜惊魂》（The Nightmare Before Christmas，1993，Touchstone）**——长片定格的角色替换与布景规模；官方幕后纪录可对照。
+- **莱卡工作室（Laika）官方制作特辑**——看《魔弦传说》（Kubo and the Two Strings，2016）等片怎样把实体偶体与数字擦除接起来。
+
 
 ## 同站延伸
 <a href="../literacy-animation-claim/">动画演示里的夸大识别：3 个问题拆穿效果示意</a> · <a href="../literacy-ai-animation-rights/">AI 动画风格与授权边界：交付前要查的 3 层证据</a>

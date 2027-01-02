@@ -25,7 +25,7 @@ review_due: 2027-07-01
 depth: deep
 deep_minutes: 10
 content_type: historical-analysis
-source_kind: experience
+source_kind: commentary
 year_start: 1957
 year_end: 1980
 year_label: "1957–1980"
@@ -76,6 +76,34 @@ Before speaking of “national style”, state which craft line a film used. Do 
 Circulating old animation goes through cuts in running time, re-dubbed soundtracks, cropped framing, rebuilt title cards and restoration grading. The same film on a TV recording, a festival print, a DVD and a restored edition can differ in shot length, music entry points and subtitle wording. Be careful when using today’s restoration to discuss the editing rhythm of its own era frame by frame.
 
 Write only what can be checked: title cards, screening records, restoration notes and distribution materials. If they cannot be found, say “this article relies on the version watched; other versions remain to be checked” instead of filling gaps from memory.
+
+## Turn the four questions into a reusable checklist
+
+The four questions are not just for reading this page. When you check a film, work in three passes — before viewing, while viewing, after viewing — and keep only records someone else can verify. If a fact cannot be checked, write “to be checked” and where you would look next; do not fill the gap from memory.
+
+| Pass | What to keep | What counts as done |
+| --- | --- | --- |
+| Before viewing | Title and aliases, director/art designer, studio, catalogue category | You can name the source: catalogue, studio history or archive index |
+| While viewing | Opening/end credits (still or timecode), runtime, aspect ratio, subtitle language, viewing copy | Date watched and copy type (TV recording, festival print, DVD, restoration) recorded |
+| Writing check | Year convention, credited roles, craft line, version note | Every “first”, “only” or “pioneering” claim has a source; otherwise downgrade to “commonly described as” |
+
+<figure class="article-diagram" data-media-id="china-animation-timeline">
+<svg viewBox="0 0 960 260" role="img" aria-label="China animation archive timeline: Wan brothers shorts 1920s to 1930s, Princess Iron Fan 1941, Shanghai Animation Film Studio founded 1957, Where Is Mama 1960, Havoc in Heaven parts 1961 and 1964, Nezha Conquers the Dragon King 1979, Three Monks 1981, Feeling from Mountain and Water 1988, Monkey King: Hero Is Back 2015" style="width:100%;height:auto;display:block">
+<title>China animation archive timeline for cross-checking</title>
+<line x1="46" y1="130" x2="914" y2="130" stroke="currentColor" stroke-opacity=".28" stroke-width="3"/>
+<g style="fill:var(--v5-teal,#258B82)">
+<circle cx="60" cy="130" r="8"/><circle cx="166" cy="130" r="8"/><circle cx="272" cy="130" r="8"/><circle cx="378" cy="130" r="8"/><circle cx="484" cy="130" r="8"/><circle cx="590" cy="130" r="8"/><circle cx="696" cy="130" r="8"/><circle cx="802" cy="130" r="8"/><circle cx="900" cy="130" r="8"/>
+</g>
+<g fill="currentColor" font-size="15" font-weight="700" text-anchor="middle">
+<text x="60" y="104">1920s–30s</text><text x="166" y="160">1941</text><text x="272" y="104">1957</text><text x="378" y="160">1960</text><text x="484" y="104">1961/1964</text><text x="590" y="160">1979</text><text x="696" y="104">1981</text><text x="802" y="160">1988</text><text x="900" y="104">2015</text>
+</g>
+<g fill="currentColor" font-size="12" opacity=".86" text-anchor="middle">
+<text x="60" y="86">Wan brothers shorts</text><text x="166" y="178">Princess Iron Fan</text><text x="272" y="86">SAFS founded</text><text x="378" y="178">Where Is Mama</text><text x="484" y="86">Havoc in Heaven I/II</text><text x="590" y="178">Nezha (1979)</text><text x="696" y="86">Three Monks</text><text x="802" y="178">Feeling from Mountain…</text><text x="900" y="86">Hero Is Back</text>
+<text x="480" y="232" font-size="12" opacity=".7">A starting line for cross-checking, not a complete filmography; check each node against year convention, credits, craft and version.</text>
+</g>
+</svg>
+<figcaption>A checking timeline for China animation archives: anchor years and representative films, used with the four questions on year convention, credits, craft and version.</figcaption>
+</figure>
 
 ## Put the four questions into a writing order
 

@@ -25,7 +25,7 @@ review_due: 2027-07-01
 depth: deep
 deep_minutes: 10
 content_type: historical-analysis
-source_kind: experience
+source_kind: commentary
 year_start: 1957
 year_end: 1980
 year_label: "1957–1980"
@@ -76,6 +76,34 @@ related:
 老动画在流传中会经历片长删减、字幕重配、画幅裁切、片头重制和修复调色。同一部片在电视录像、影展拷贝、DVD 与修复版里，镜头长度、音乐进入点和字幕用字都可能不同。拿今天的修复版逐帧讨论当年的剪辑节奏，要特别小心。
 
 能查到什么就写什么：看片头片尾、放映记录、修复说明与发行资料；查不到时就写“本稿依据某版本观看，其他版本待核”，不要用印象补齐。
+
+## 从四问走到可复用清单
+
+四问不是只用来读这一页。真正查一部片时，把它拆成“看前查、看时记、写稿核”三段，每段只留能拿出来复核的记录；查不到的项目写明“待查”和下一步去哪查，不用印象补齐。
+
+| 阶段 | 要留下的记录 | 合格标准 |
+| --- | --- | --- |
+| 看前查 | 片名与别名、导演/美术设计、制片机构、片目分类 | 能说出这条信息来自片目、厂史还是资料馆目录 |
+| 看时记 | 片头片尾字幕（截图或时间码）、片长、画幅、字幕语言、观看载体 | 同时记下观看日期与版本来源（电视录像/影展拷贝/DVD/修复版） |
+| 写稿核 | 年份口径、岗位署名、工艺线、版本说明 | 每条“第一”“唯一”“开创”都有出处；给不出就降为“据常见叙述” |
+
+<figure class="article-diagram" data-media-id="china-animation-timeline">
+<svg viewBox="0 0 960 260" role="img" aria-label="中国动画档案时间线：1920 年代万氏兄弟短片、1941 铁扇公主、1957 上海美影厂成立、1960 小蝌蚪找妈妈、1961 与 1964 大闹天宫上下集、1979 哪吒闹海、1981 三个和尚、1988 山水情、2015 大圣归来" style="width:100%;height:auto;display:block">
+<title>中国动画档案核对时间线</title>
+<line x1="46" y1="130" x2="914" y2="130" stroke="currentColor" stroke-opacity=".28" stroke-width="3"/>
+<g style="fill:var(--v5-teal,#258B82)">
+<circle cx="60" cy="130" r="8"/><circle cx="166" cy="130" r="8"/><circle cx="272" cy="130" r="8"/><circle cx="378" cy="130" r="8"/><circle cx="484" cy="130" r="8"/><circle cx="590" cy="130" r="8"/><circle cx="696" cy="130" r="8"/><circle cx="802" cy="130" r="8"/><circle cx="900" cy="130" r="8"/>
+</g>
+<g fill="currentColor" font-size="15" font-weight="700" text-anchor="middle">
+<text x="60" y="104">1920s–30s</text><text x="166" y="160">1941</text><text x="272" y="104">1957</text><text x="378" y="160">1960</text><text x="484" y="104">1961/1964</text><text x="590" y="160">1979</text><text x="696" y="104">1981</text><text x="802" y="160">1988</text><text x="900" y="104">2015</text>
+</g>
+<g fill="currentColor" font-size="13" opacity=".86" text-anchor="middle">
+<text x="60" y="86">万氏兄弟短片</text><text x="166" y="178">《铁扇公主》</text><text x="272" y="86">上海美影厂成立</text><text x="378" y="178">《小蝌蚪找妈妈》</text><text x="484" y="86">《大闹天宫》上下集</text><text x="590" y="178">《哪吒闹海》</text><text x="696" y="86">《三个和尚》</text><text x="802" y="178">《山水情》</text><text x="900" y="86">《大圣归来》</text>
+<text x="480" y="232" font-size="12" opacity=".7">起点与代表作核对线，不是完整片目；每格都按“年份口径、署名、工艺、版本”四问复核。</text>
+</g>
+</svg>
+<figcaption>中国动画档案核对用时间线：节点只放常用于定位的年份与代表作，便于回到“年份、署名、工艺、版本”四问逐项核对。</figcaption>
+</figure>
 
 ## 把四问排成写稿顺序
 

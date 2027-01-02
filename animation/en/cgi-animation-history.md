@@ -79,6 +79,22 @@ Toy Story (1995) runs about 81 minutes, roughly 117,000 frames, made by around 2
 - [ ] Knows rendering and rework costs
 - [ ] Can distinguish stylised and photoreal CG
 
+<!-- data-animation-section="cgi-animation-history" data-segment="3" -->
+<p class="v5-eyebrow">Part 3 · 3D pipelines, TV and game outsourcing</p>
+
+## Where this page sits
+
+CGI history is often told as “starting with Toy Story”, but three decades of graphics research and shorts came first: Sutherland’s Sketchpad opened interactive graphics in the 1960s, Catmull and others pushed rendering and texture in the 1970s, and Pixar’s shorts Luxo Jr. (1986) and Tin Toy (1987) rehearsed character and shadow before a feature in 1995. Separate technical feasibility from performance: rendering and simulation solve the first, while storyboarding, timing and animators solve the second, no matter how fast the renderer gets.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **Luxo Jr. (1986, Pixar)** — a lamp as a character performance; check official restorations or extras.
+- **Tin Toy (1987, Pixar)** — an early Academy Award winner for animated short; check the Academy’s official records.
+- **Toy Story (1995, Pixar / Walt Disney)** — the short-to-feature pipeline test; see [3D animation pipeline](../animation-3d-pipeline/).
+
+
 <!-- SOURCES_START -->
 ## References and further reading
 

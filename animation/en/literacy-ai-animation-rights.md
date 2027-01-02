@@ -23,7 +23,7 @@ diagram_caption: 'Follow the arrows for AI animation style and rights boundaries
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
-source_kind: experience
+source_kind: commentary
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
@@ -71,6 +71,22 @@ Set-up: 15 seconds, 24fps, 3 evidence layers, 1 reverse search. Recalc: 15 secon
 | Check 4 | Output lists at least 3 differences from existing characters | Pass / fail, with date |
 | Check 5 | All 3 evidence layers sit in one pack with at least 3 files | Pass / fail, with date |
 | Check 6 | Gaps name an owner and due date with no delivery before closure | Pass / fail, with date |
+
+<!-- data-animation-section="literacy-ai-animation-rights" data-segment="4" -->
+<p class="v5-eyebrow">Part 4 · Web animation, AI, copyright and authorship</p>
+
+## Anchor read: craft, cost and judgement
+
+Start Part 4 here: separate style from rights before judging an AI animation. Style as such is generally not protected by copyright, but training data, scanned drawings, character designs, voices and music each carry their own rights chain. Whether an output is protected depends on human selection, arrangement and revision supplying original expression, and rules are still moving across jurisdictions. Before release, do three things: name the models and source assets, keep prompts and human revisions, and check character likeness and voice similarity. This is not legal advice; for commercial release, have a lawyer review contracts and platform rules in your target market.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **WIPO public materials on AI and intellectual property** — use official publications to compare jurisdictions; verify the current WIPO text.
+- **China’s Interim Measures for the Management of Generative AI Services (CAC et al.)** — obligations and labelling for services in China; check the official text.
+- **Keep reading: [Exaggeration in animation demos](../literacy-animation-claim/) · [3D animation pipeline](../animation-3d-pipeline/) · [Chinese animation archive questions](../china-animation-archive-dossier/)**
+
 
 ## Same-site next reads
 

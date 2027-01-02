@@ -79,6 +79,22 @@ A 24-minute TV episode at full 24 fps would need about 576 frames; limited anima
 - [ ] Knows what a production committee does
 - [ ] Can separate auteur studios from TV volume
 
+<!-- data-animation-section="japan-anime-history" data-segment="2" -->
+<p class="v5-eyebrow">Part 2 · Studio era and national styles</p>
+
+## Where this page sits
+
+Japanese TV animation’s key choice was limited animation: fewer drawings per second, held mouths, layered moves, repeated shots and sound carry a weekly schedule. Tezuka’s Mushi Production launched the Astro Boy TV series in 1963 at a budget that could support weekly broadcast; Toei’s feature tradition ran alongside TV. In the 1980s and 1990s the production committee brought broadcasters, publishers, toy and music companies into one project, sharing risk and splitting rights; Studio Ghibli took another route with long-cycle, high-finish theatrical films. Read style together with financing, scheduling and outsourcing.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **Astro Boy TV series (1963, Mushi Production)** — the start of limited animation and weekly production; check official restorations or archive records.
+- **Nausicaä of the Valley of the Wind (1984, Topcraft / pre-Ghibli)** — the long-cycle theatrical route; check official release records.
+- **Your Name. (2016, CoMix Wave Films / Toho)** — production committees meeting global distribution; check official materials.
+
+
 <!-- SOURCES_START -->
 ## References and further reading
 

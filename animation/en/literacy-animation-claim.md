@@ -23,7 +23,7 @@ diagram_caption: 'The diagram lays out Spotting exaggeration in animation demos:
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
-source_kind: experience
+source_kind: commentary
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
@@ -71,6 +71,22 @@ Set-up: a 30-second demo claims 3-second generation and first-pass success. Reca
 | Check 4 | At least 1 failure example or boundary case is found | Pass / fail, with date |
 | Check 5 | Verdict lands in only one of two levels | Pass / fail, with date |
 | Check 6 | Log includes one recomputable number such as 720 or 240 | Pass / fail, with date |
+
+<!-- data-animation-section="literacy-animation-claim" data-segment="4" -->
+<p class="v5-eyebrow">Part 4 · Web animation, AI, copyright and authorship</p>
+
+## Where this page sits
+
+This page is a checklist for watching demo reels: who made it, how long it took, which assets and models were used, and whether failed versions were kept. The usual sleight of hand in AI animation is swapping a single-shot sample for a finished film: a five-second shot can be cherry-picked, but a 30-second film has to solve continuity, sound, captions, pacing and clearance. When you next see a one-click claim, ask three questions: can they share the project file, what are the runtime and frame rate of the full film, and is there a failure and retry log? If not, judge it as a sample, not a film.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **Keep reading: [AI animation rights and style boundaries](../literacy-ai-animation-rights/) · [From cel to digital paint](../history-cel-to-digital/)**
+- **AI Video pipeline evidence grades L1 / L2 / L3** — apply the same scale to demos and full runs (ai.tvcn.org/pipelines/).
+- **Festival and competition submission rules** — check whether the current rules require disclosing AI use.
+
 
 ## Same-site next reads
 

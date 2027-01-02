@@ -80,6 +80,23 @@ Do not equate 3D animation with rendering: rendering is the last step, while sto
 
 For example, a 90-second 3D short at 24 fps needs 2,160 frames; if a 12-frame test shot renders in 40 minutes, 180 shots of the same length would take about 120 hours on one machine, so render a test before committing the full shot list.
 
+<!-- data-animation-section="animation-3d-pipeline" data-segment="3" -->
+<p class="v5-eyebrow">Part 3 · 3D pipelines, TV and game outsourcing</p>
+
+## Anchor read: craft, cost and judgement
+
+This is Part 3’s anchor: 3D animation is not 2D with volume; it splits a shot into modelling, rigging, layout, animation, lighting, rendering and compositing that can be handed off in parallel. Pixar’s Toy Story (1995) proved a fully CGI feature could reach cinemas and brought render farms, asset libraries and versioning into film production; Square’s Final Fantasy: The Spirits Within (2001) showed how photoreal lighting and hair could push render cost so high that spectacle alone could not secure a return. Watch what each station delivers, who checks it and where rework lands; the same logic sits behind local AI pipelines that sign off keyframes, shots, sound and edit separately.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **Toy Story (1995, Pixar / Walt Disney)** — the industrial milestone for fully CGI features; check official production records and extras.
+- **Final Fantasy: The Spirits Within (2001, Square Pictures)** — cost and payback lessons from photoreal CG features.
+- **Avatar (2009, Lightstorm / 20th Century Fox)** — performance capture and virtual production inside the 3D pipeline; check official behind-the-scenes records.
+- Keep reading: [CGI animation history](../cgi-animation-history/) · [AI animation rights and style boundaries](../literacy-ai-animation-rights/)
+
+
 <!-- SOURCES_START -->
 ## References and further reading
 

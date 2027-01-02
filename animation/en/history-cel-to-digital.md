@@ -23,7 +23,7 @@ diagram_caption: 'Follow the arrows for From cel to digital paint: 3 shifts in a
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
-source_kind: experience
+source_kind: commentary
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
@@ -80,6 +80,23 @@ The failures below cover the most common ways From cel to digital paint goes wro
 | Check 4 | All 3 fixed checks have concrete actions | Pass / fail, with date |
 | Check 5 | No unverified title dates are stated | Pass / fail, with date |
 | Check 6 | Reader records 1 checkable workflow change | Pass / fail, with date |
+
+<!-- data-animation-section="history-cel-to-digital" data-segment="1" -->
+<p class="v5-eyebrow">Part 1 · Pre-cinema, optical toys and cel animation</p>
+
+## Anchor read: craft, cost and judgement
+
+This is the anchor for Part 1: treat cel, scanned paint and full digital as three handoff systems, not three visual styles. From the 1930s to the 1980s, transparent cels were stacked over painted backgrounds and photographed layer by layer; a multi-layer shot meant several sets of drawings, cels and exposure sheets. Xerographic line transfer cut hand inking, but naming and layer order still broke handoffs. Around 1990, Disney moved scanning, paint and compositing into the CAPS digital pipeline: The Rescuers Down Under (1990) was painted and composited digitally throughout, followed by features such as The Lion King (1994). The deliverable changed from stackable cels and exposure sheets to correctly named layers, frame sequences and a compositing project; the checks stayed the same: layer names, first and last frame, delivery specs.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **The Rescuers Down Under (1990, Walt Disney)** — the feature where digital paint and compositing went fully into the pipeline; check official production notes or licensed extras.
+- **The Lion King (1994, Walt Disney)** — a mature CAPS-era case; match its layers and compositing against official production records.
+- **Library of Congress National Film Registry** — use its entries for preservation notes on animated features such as Snow White; it is not a viewing link.
+- Keep reading: [Animation principles](../animation-principles/) · [CGI animation history](../cgi-animation-history/) · [3D animation pipeline](../animation-3d-pipeline/)
+
 
 ## Same-site next reads
 

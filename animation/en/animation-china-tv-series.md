@@ -82,6 +82,22 @@ Do not treat Hulu Brothers as an accidental low-tech hit: a 13-episode paper-cut
 
 For example, Calabash Brothers (1986) has 13 episodes of about 10 minutes each, roughly 130 minutes in total; airing 2 episodes a week finishes the series in 7 weeks.
 
+<!-- data-animation-section="animation-china-tv-series" data-segment="2" -->
+<p class="v5-eyebrow">Part 2 · Studio era and national styles</p>
+
+## Where this page sits
+
+From the 1990s to the 2000s, Chinese TV animation moved from studio-made films to a sum that included broadcasters, companies, toys and licensing. Journey to the West (1999, CCTV Animation), Blue Cat’s 3000 Questions (from 1999) and Pleasant Goat and Big Big Wolf (from 2005) represent three routes: a large institutional production, a very long educational series and a young-audience comedy IP. All faced capacity and payback: broadcast fees were limited, so series length, merchandise or overseas sales had to spread the cost. Separate high output from mature per-episode craft when judging this period.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **Journey to the West (1999, CCTV Animation)** — an institutional TV animation feature; look for CCTV records or licensed collections.
+- **Blue Cat’s 3000 Questions (from 1999)** — a very long educational series and merchandise model; check publisher and distributor records.
+- **Pleasant Goat and Big Big Wolf (from 2005)** — a young-audience comedy IP across TV and film; check the rights holder’s public records.
+
+
 <!-- SOURCES_START -->
 ## References and further reading
 

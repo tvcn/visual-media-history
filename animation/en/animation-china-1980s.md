@@ -82,6 +82,22 @@ Do not dismiss Three Monks as a children’s fable: its repetition, music-driven
 
 For example, three Shanghai Animation Film Studio works from the early 1980s run about 20, 25 and 90 minutes; programming them as a 20–90 minute block lets a 3-film retrospective fit one evening with a 15-minute introduction.
 
+<!-- data-animation-section="animation-china-1980s" data-segment="2" -->
+<p class="v5-eyebrow">Part 2 · Studio era and national styles</p>
+
+## Where this page sits
+
+The 1980s were a fork for Chinese animation: SAFA still produced craft-summit works such as Feelin’ Fidelity, while television needed weekly or daily series; Calabash Brothers and Black Cat Detective compressed paper-cut and cel into a pace for home screens. Do not read TV production as simple decline: it changed budgets, runtime, reused shots and cast size, and the real tension was output versus craft precision. For anyone making a series today, this page is a historical case of lowering specs without lowering finish.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **Calabash Brothers (1986–1987, Shanghai Animation Film Studio)** — paper-cut style meets TV series pacing; check licensed collections.
+- **Black Cat Detective (1984–1987, Shanghai Animation Film Studio)** — an early hand-drawn series with genre storytelling.
+- **Feelin’ Fidelity (1988, Shanghai Animation Film Studio)** — the craft pole of the same decade; see [Chinese ink-wash animation](../animation-china-ink/).
+
+
 <!-- SOURCES_START -->
 ## References and further reading
 

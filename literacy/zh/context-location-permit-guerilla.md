@@ -22,7 +22,7 @@ diagram_caption: "看场地许可 3 级：公共街道、商业场地提前 7 �
 authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
-source_kind: experience
+source_kind: commentary
 depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]

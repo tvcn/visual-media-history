@@ -22,7 +22,7 @@ diagram_caption: "看赛璐珞、扫描上色、全数码 3 个阶段：分层�
 authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
-source_kind: experience
+source_kind: commentary
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
@@ -85,6 +85,23 @@ timeline_node: false
 - [ ] 3 项固定检查均有具体做法
 - [ ] 不把具体作品年份写成未经核对的数据
 - [ ] 阅读后有 1 条可复核的流程变化记录
+
+<!-- data-animation-section="history-cel-to-digital" data-segment="1" -->
+<p class="v5-eyebrow">第一段 · 前史、光学玩具与赛璐珞</p>
+
+## 锚点深读：工艺、成本与判断
+
+这一页是第一段的锚点：把“赛璐珞—扫描上色—全数码”当成三次交接方式的变化，而不是三种画风。1930–80 年代，透明赛璐珞片要逐层叠在背景上拍摄，一个镜头跨几层就会产生几套稿子、几张片子和一份摄影表；静电复印上色把描线转到复印机，减少了手工描线，但分层和命名问题并没有消失。1990 年前后，迪士尼把扫描、上色与合成搬进 CAPS 这类数字流程，《救难小英雄：澳洲历险记》（1990）全片使用数字上色与合成，随后《狮子王》（1994）等长片沿用。变化在于：交付物从“能叠在一起的片子和摄影表”变成“命名正确的图层、序列帧和合成工程”，检查点仍然是分层命名、首尾帧和规格。
+
+## 延伸看什么
+
+下面只列片名、年份、制作机构或馆藏线索，不给非官方播放地址；有正版、馆藏或影展入口的，以机构官网当期信息为准。
+
+- **《救难小英雄：澳洲历险记》（The Rescuers Down Under，1990，Walt Disney）**——数字上色与合成进入长片的节点；查官方制作资料或正版幕后花絮。
+- **《狮子王》（The Lion King，1994，Walt Disney）**——CAPS 流程成熟期的长片案例；对照官方制作纪录看分层与镜头合成。
+- **美国国会图书馆国家影片登记表（National Film Registry）**——可查《白雪公主》等动画长片的馆藏与保存说明，不提供盗版片源。
+- 站内继续读：[动画原理](../animation-principles/) · [CGI 动画史](../cgi-animation-history/) · [3D 动画管线](../animation-3d-pipeline/)
+
 
 ## 同站延伸
 <a href="../history-stop-motion-evolution/">定格动画技术演进：从逐帧摆拍到数字合成</a> · <a href="../literacy-animation-claim/">动画演示里的夸大识别：3 个问题拆穿效果示意</a>

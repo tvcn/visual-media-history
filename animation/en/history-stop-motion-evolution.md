@@ -23,7 +23,7 @@ diagram_caption: 'The diagram lays out Stop-motion evolution: from frame-by-fram
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
-source_kind: experience
+source_kind: commentary
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
@@ -80,6 +80,22 @@ The failures below are the ones that most often break Stop-motion evolution; eac
 | Check 4 | No unverified film dates appear in the text | Pass / fail, with date |
 | Check 5 | All 3 checks give concrete actions | Pass / fail, with date |
 | Check 6 | Ending states 1 conclusion for current production | Pass / fail, with date |
+
+<!-- data-animation-section="history-stop-motion-evolution" data-segment="1" -->
+<p class="v5-eyebrow">Part 1 · Pre-cinema, optical toys and cel animation</p>
+
+## Where this page sits
+
+Stop motion is often misread as a cheap substitute for cels; it was a separate industry from the start: camera, set, puppet joints, frame-by-frame motion control and post compositing all matter. Follow three shifts on this page: rear projection in the 1930s put giant creatures and live actors in one frame; lighter puppets and replaceable faces enabled features in the 1980s and 1990s; after 2000, motion control, digital cleanup and compositing joined the pipeline, but every frame was still posed on set. If you try it, shoot a three-second move at 12 fps and check heat, tripod bumps and frame labels before building a character.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **King Kong (1933, RKO)** — stop motion paired with rear projection; look for the official restoration or archive records.
+- **The Nightmare Before Christmas (1993, Touchstone)** — feature-scale puppet replacement and sets; compare against official behind-the-scenes material.
+- **Laika official production features** — see how films such as Kubo and the Two Strings (2016) combine physical puppets with digital cleanup.
+
 
 ## Same-site next reads
 

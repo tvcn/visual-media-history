@@ -83,6 +83,23 @@ Snow White and the Seven Dwarfs (1937) runs about 83 minutes, took roughly 3 yea
 
 This overview of Disney animation history: from shorts to features and the 3D turn synthesises the public sources listed below; confirm specific years, people, figures and definitions there before citing them as definitive.
 
+<!-- data-animation-section="disney-animation-history" data-segment="2" -->
+<p class="v5-eyebrow">Part 2 · Studio era and national styles</p>
+
+## Anchor read: craft, cost and judgement
+
+This is one of Part 2’s anchors: Disney turned animation from a short-film shop into a studio industry through research, storyboarding, layout, character models and distribution working together, not through one author alone. Snow White and the Seven Dwarfs (1937) proved a feature could carry a theatrical release; the multiplane camera moved foreground, midground and background on separate glass planes, later replaced by cheaper perspective tricks and digital compositing. Postwar television became a new outlet: the Disneyland TV programme from 1954 put the park, new features and behind-the-scenes production on the same screen. In the 1990s Disney partnered with Pixar and acquired it in 2006, merging hand-drawn features with 3D production. Read for the cost or distribution problem each stage solved, not just the dates.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **Snow White and the Seven Dwarfs (1937, Walt Disney)** — the feature-production and multiplane milestone; check the National Film Registry entry.
+- **Fantasia (1940, Walt Disney)** — Fantasound stereo and the music-led sequence; look for the official restoration or archive screenings.
+- **Walt Disney anthology TV series (from 1954, ABC)** — how the studio put its backstage and releases on television; use broadcast archives or official records.
+- Keep reading: [Shanghai Animation Film Studio lineage](../animation-china-sfm/) · [Japanese TV anime history](../japan-anime-history/) · [CGI animation history](../cgi-animation-history/)
+
+
 <!-- SOURCES_START -->
 ## References and further reading
 

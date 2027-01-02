@@ -22,7 +22,7 @@ diagram_caption: "看 3 层证据的先后：输入素材、工具条款、输�
 authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
-source_kind: experience
+source_kind: commentary
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
@@ -79,6 +79,22 @@ content_type: historical-analysis
 - [ ] 输出与既有角色列出至少 3 个差异点
 - [ ] 3 层证据装在同一交付包且共至少 3 份文件
 - [ ] 缺项写清整改人和截止日，补齐前不交付
+
+<!-- data-animation-section="literacy-ai-animation-rights" data-segment="4" -->
+<p class="v5-eyebrow">第四段 · 网络动画与 AI 带来的版权和作者问题</p>
+
+## 锚点深读：工艺、成本与判断
+
+这一页放在第四段的开头最合适：AI 动画先把“风格”和“权利”拆开，再谈作品。风格本身通常不受著作权保护，但训练数据、原画扫描、角色设定、配音和配乐各有权利链；生成结果是否受保护，要看人的选择、编排和修改是否构成独创性表达，各国判例与登记口径还在变化。发布前至少做三件事：写明用了哪些模型和素材、保存提示词与人工修改记录、对角色外观和声音做近似性检查。这里不是法律意见；涉及商业发行时，按目标市场请律师看合同与平台政策。
+
+## 延伸看什么
+
+下面只列片名、年份、制作机构或馆藏线索，不给非官方播放地址；有正版、馆藏或影展入口的，以机构官网当期信息为准。
+
+- **世界知识产权组织（WIPO）关于人工智能与知识产权的公开资料**——用官方出版物核对不同法域的争议点，以 WIPO 官网当期文本为准。
+- **国家互联网信息办公室等《生成式人工智能服务管理暂行办法》**——面向中国境内服务的义务与标识要求，以官方发布原文为准。
+- **站内继续读：[动画演示里的夸大识别](../literacy-animation-claim/) · [3D 动画管线](../animation-3d-pipeline/) · [中国动画档案四问](../china-animation-archive-dossier/)**
+
 
 ## 同站延伸
 <a href="../article-animation-sound-sync/">动画口型与音效同步：把 24fps 误差压到 1 帧</a> · <a href="../case-stop-motion-ad/">案例拆解：15 秒黏土定格广告的 24fps 交接</a>

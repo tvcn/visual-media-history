@@ -83,6 +83,23 @@ Do not call all Shanghai studio films “ink-wash animation”: its output spans
 
 For example, a small Shanghai Animation Film Studio crew of 3 animators, 2 inbetweeners, 1 colourist and 1 director making a 10-minute short at 24 fps handles about 14,400 frames and usually needs 3–6 months.
 
+<!-- data-animation-section="animation-china-sfm" data-segment="2" -->
+<p class="v5-eyebrow">Part 2 · Studio era and national styles</p>
+
+## Where this page sits
+
+Shanghai Animation Film Studio belongs in Part 2 not for another studio name, but as a case of one state-funded studio keeping several craft lines alive at once: ink-wash, paper-cut, puppet and hand-drawn cel. Founded in 1957, SAFA made hand-drawn features such as Havoc in Heaven alongside ink-wash experiments such as Where Is Mama, The Cowherd’s Flute and Feelin’ Fidelity, plus paper-cut and puppet films. The so-called Chinese school was not one style; it turned folk materials and painting traditions into separate workshop processes. As you read, match each title to a craft line, then ask why television and market reforms in the 1980s began to loosen that workshop system.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **Havoc in Heaven (1961/1964, Shanghai Animation Film Studio)** — hand-drawn feature with folk-inspired design; check official exhibitions or licensed restorations.
+- **Where Is Mama (1960, Shanghai Animation Film Studio)** — the start of ink-wash animation; compare its craft with the dedicated ink page.
+- **Nezha Conquers the Dragon King (1979, Shanghai Animation Film Studio)** — widescreen hand-drawn feature; use official festival or archive material.
+- Keep reading: [Four questions for Chinese animation archives](../china-animation-archive-dossier/) · [Chinese ink-wash animation](../animation-china-ink/) · [Chinese paper-cut and puppet animation](../animation-china-paper-puppet/)
+
+
 <!-- SOURCES_START -->
 ## References and further reading
 

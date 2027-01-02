@@ -80,6 +80,22 @@ Do not treat the twelve principles as “must look like Disney”: they describe
 
 For example, a 24-frame walk cycle drawn on twos uses 12 drawings for 1 second; a 3-second action needs 36 drawings, and holding the top pose for 2 frames makes the weight read.
 
+<!-- data-animation-section="animation-principles" data-segment="1" -->
+<p class="v5-eyebrow">Part 1 · Pre-cinema, optical toys and cel animation</p>
+
+## Where this page sits
+
+Put this page at the start of Part 1: it explains why animation reads well as trainable motion rules rather than style history. Split the twelve principles into two groups: squash-and-stretch, anticipation and follow-through are about weight and timing; staging, appeal and exaggeration are narrative choices. Do not turn them into a checklist. Pick two for a five-second action, then return to the cel-to-digital page to see how layers and frame counts support them.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **Steamboat Willie (1928, Walt Disney)** — watch how early sound cartoons sync music and gags; use an official restoration or archive screening listing.
+- **Snow White and the Seven Dwarfs (1937, Walt Disney)** — see how motion rules serve character performance across a feature; check the Library of Congress National Film Registry entry.
+- Keep reading: [From cel to digital paint](../history-cel-to-digital/) · [Stop-motion evolution](../history-stop-motion-evolution/)
+
+
 <!-- SOURCES_START -->
 ## References and further reading
 

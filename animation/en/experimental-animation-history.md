@@ -82,6 +82,22 @@ A 2-minute sand animation at 12 fps needs about 1,440 frames; the same motion at
 
 This overview of Experimental animation history: materials, abstraction and craft synthesises the public sources listed below; confirm specific years, people, figures and definitions there before citing them as definitive.
 
+<!-- data-animation-section="experimental-animation-history" data-segment="2" -->
+<p class="v5-eyebrow">Part 2 · Studio era and national styles</p>
+
+## Where this page sits
+
+Experimental animation is too often reduced to a list of hard films. Read this page by material and procedure: Len Lye drew and scratched directly on film; Oskar Fischinger matched geometry to music; Norman McLaren institutionalised frame-by-frame photography, optical printing and sound experiments at the National Film Board of Canada. Together they show animation need not start from character and story; it can start from film stock, paint, an optical printer and a sound waveform. Today’s abstract motion designers still inherit those productive constraints.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **BFI and National Film Board of Canada official archives** — use their current pages for experimental animation screenings, restorations and director interviews.
+- **Annecy Festival official selections and retrospectives** — check experimental short-film strands and awards records.
+- **Balance (1989, Wolfgang and Christoph Lauenstein)** — puppet animation as abstract fable; check the Academy’s official records.
+
+
 <!-- SOURCES_START -->
 ## References and further reading
 

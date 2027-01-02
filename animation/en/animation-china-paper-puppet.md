@@ -82,6 +82,22 @@ Do not treat paper-cut as simply “flat animation on paper”: it requires comp
 
 For example, a 5-minute paper-cut animation shot at 12 frames per second needs 3,600 frames; if adjusting joints and lights takes 1 minute per frame, the shoot alone takes 60 hours before editing.
 
+<!-- data-animation-section="animation-china-paper-puppet" data-segment="2" -->
+<p class="v5-eyebrow">Part 2 · Studio era and national styles</p>
+
+## Where this page sits
+
+Paper-cut and puppet films are often lumped together, but their bottlenecks differ: paper-cut relies on flat jointed cut-outs, openwork and layered moves; puppets rely on volume, rigs, sets and lighting. The paper-cut film Pig Sticks (1958), with Wan Guchan among its makers, turned folk paper-cut decoration directly into character design; the puppet film The Magic Brush (1955) connected puppets, sets and frame-by-frame photography. Notice the shared limit: every frame is set by hand, so longer shots and more characters mean labour that cannot be compressed.
+
+## What to watch or check next
+
+Listed below are titles, years, studios or archive leads only; no unofficial player links. For licensed, archive or festival access, check the institution’s current official page.
+
+- **Pig Sticks (1958, Shanghai Animation Film Studio)** — an early paper-cut landmark; check official exhibitions or licensed collections.
+- **The Magic Brush (1955, Shanghai Animation Film Studio)** — an early puppet landmark; watch how puppets and sets share a shot.
+- **Calabash Brothers (1986–1987, Shanghai Animation Film Studio)** — paper-cut style moving into TV series; see [Chinese animation in the 1980s](../animation-china-1980s/).
+
+
 <!-- SOURCES_START -->
 ## References and further reading
 

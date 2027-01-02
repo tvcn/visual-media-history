@@ -22,7 +22,7 @@ diagram_caption: "看 10 天 5 阶段与 3 项素材登记：来源、许可、�
 authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
-source_kind: experience
+source_kind: commentary
 depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]

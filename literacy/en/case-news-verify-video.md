@@ -23,7 +23,7 @@ diagram_caption: 'How Case breakdown: a 3-source verification flow for a 60-seco
 authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
-source_kind: experience
+source_kind: commentary
 depth: deep
 deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]

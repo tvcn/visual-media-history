@@ -22,7 +22,7 @@ diagram_caption: "看 3 个问题的检查顺序：画面来源、时间范围�
 authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
-source_kind: experience
+source_kind: commentary
 depth: deep
 deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
@@ -81,6 +81,22 @@ content_type: historical-analysis
 - [ ] 至少找到 1 个失败样例或边界条件
 - [ ] 结论只落在可参考或风格参考两档之一
 - [ ] 记录包含 1 个可复算数字如 720 帧或 240 帧每秒
+
+<!-- data-animation-section="literacy-animation-claim" data-segment="4" -->
+<p class="v5-eyebrow">第四段 · 网络动画与 AI 带来的版权和作者问题</p>
+
+## 这一段该看什么
+
+这一页是一套看演示片的追问清单：谁做的、花了多久、用了哪些素材和模型、有没有保留失败版本。AI 动画演示最容易偷换的是“单镜头样片”与“完整成片”：一段 5 秒镜头可以靠抽卡得到，但 30 秒以上的成片要解决镜头衔接、声音、字幕、节奏和授权。读完后，再看任何“一键生成”的宣传，先问三件事——原始工程能不能给、全片时长与帧率是多少、失败与重试有没有记录；给不出，就按样片而非成片评估。
+
+## 延伸看什么
+
+下面只列片名、年份、制作机构或馆藏线索，不给非官方播放地址；有正版、馆藏或影展入口的，以机构官网当期信息为准。
+
+- **站内继续读：[AI 动画的权属与风格边界](../literacy-ai-animation-rights/) · [从赛璐珞到数码上色](../history-cel-to-digital/)**
+- **AI 做视频站的管线证据等级 L1 / L2 / L3**——用同一把尺看演示与实跑（见 ai.tvcn.org/pipelines/）。
+- **公开竞赛与影展的分类规则**——查官方征片条款里是否要求披露 AI 使用范围，以当期规则为准。
+
 
 ## 同站延伸
 <a href="../literacy-ai-animation-rights/">AI 动画风格与授权边界：交付前要查的 3 层证据</a> · <a href="../article-animation-sound-sync/">动画口型与音效同步：把 24fps 误差压到 1 帧</a>
